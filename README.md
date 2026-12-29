@@ -40,7 +40,7 @@ About 55 minutes of what's left out are songs. The [outline](outline.md) goes th
 
 You don't need Plex. If you have it, FansCut can put the movie there.
 
-**Choose the language first.** FansCut takes the first sound track of each file, and for this show that is often the Japanese one. For English, set **Audio language** to `eng` in FansCut's settings before you build. I checked every cut with the English sound. With the Japanese one a line can end a little early or late.
+**Choose the language first.** FansCut takes the first sound track of each file, and for this show that is often the Japanese one. For English, set **Audio language** to `eng` in FansCut's settings before you build. Every cut was checked with the English sound. With the Japanese one a line can end a little early or late.
 
 ## Make it
 
@@ -71,7 +71,7 @@ If a cut feels off, or a scene should be in or out, [open an issue](https://gith
 
 ## Fair play
 
-This repository has times and notes. It has no video, sound or subtitles from the show, and please keep it that way in a copy. You can use the times and the notes for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). Leaf comes from my own watching, and isn't copied from another fan edit.
+This repository has times and notes. It has no video, sound or subtitles from the show, and please keep it that way in a copy. You can use the times and the notes for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). Leaf is its own cut, and isn't copied from another fan edit.
 
 If you like it, buy the show.
 
