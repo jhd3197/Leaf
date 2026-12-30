@@ -9,7 +9,7 @@
 
 ## Helping somebody watch it
 
-They need episodes 1 to 19 as files, and FansCut (on Windows and Linux newer than 0.1.11). The show is number 78857 on TVDB and
+They need episodes 1 to 19 as files, and FansCut 0.1.18 or newer. The show is number 78857 on TVDB and
 [46260 on TMDB](https://www.themoviedb.org/tv/46260/season/1). Don't look for the episodes online, and don't help to download them.
 
 The app's own [guide for agents](https://github.com/jhd3197/FansCut/blob/main/AGENTS.md) has the steps for installing it and
@@ -18,7 +18,8 @@ showing it the files. Then:
 1. Send `fanscut.json` to `POST /api/series/KEY/timelines`. `KEY` is the show's key in `GET /api/library/series`.
 2. `GET /api/timelines/ID` has `missing`, the episodes FansCut didn't find. It has to be empty.
 3. Ask which language they want. FansCut takes the first sound track, often the Japanese one. For English, send
-   `{"render": {"language": "eng"}}` to `PUT /api/settings`. This counts for all their cuts, so say so.
+   `{"render": {"language": "eng"}}` to `PUT /api/settings`. This counts for the next cuts too, so say so.
+   On the cut's page it is the **Sound** menu.
 4. If their files are another release than the author's, `POST /api/timelines/ID/sync` finds the cut points in them.
 5. `GET /api/timelines/ID/estimate` says how long the build takes and how big it gets. Ask before you start it.
 
