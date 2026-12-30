@@ -1,78 +1,93 @@
-<p align="center"><img src="assets/poster.jpg" width="340" alt="Leaf Cut, volume one, The Hidden Leaf: three young ninja and their teacher walk over a wooden bridge, with the village behind them"></p>
+<p align="center">
+  <a href="#i--the-hidden-leaf"><img src="assets/poster.jpg" width="39%" alt="Leaf Cut I · The Hidden Leaf. Four travelers cross a wooden bridge."></a>
+  <a href="#ii--the-chunin-trials"><img src="assets/volume-2.jpg" width="39%" alt="Leaf Cut II · The Chunin Trials. Three students look across the forest toward the tower."></a>
+</p>
 
-<h1 align="center">Less repetition. More story.</h1>
+<h1 align="center">Leaf Cut</h1>
 
 <p align="center">
-Leaf turns a long show into movies. The first one, The Hidden Leaf, is episodes 1 to 19 in one piece.<br>
-It is 5 h 35 min long. The episodes are 7 h 16 min.
+  <strong>Less repetition. More story.</strong><br>
+  The first 80 episodes in two movies. Start on the bridge or head into the forest.<br>
+  Volume II is a draft.
 </p>
 
 <p align="center">
-<a href="https://fanscut.com/community/jhd3197/leaf/"><img src="https://fanscut.com/badge/open-in-fanscut.svg" width="196" height="40" alt="Open in FansCut"></a>
+  <a href="https://fanscut.com/community/jhd3197/leaf/"><img src="https://fanscut.com/badge/open-in-fanscut.svg" width="196" height="40" alt="Open Leaf Cut in FansCut"></a>
 </p>
 
-<p align="center">
-Leaf is made with <a href="https://github.com/jhd3197/FansCut">FansCut</a>, a free app. There is no video here, only a list of times.<br>
-FansCut reads it and makes the movie on your computer, from your own copies of the episodes.
-</p>
+[FansCut](https://github.com/jhd3197/FansCut) makes each movie on your computer from your own episodes.
+Leaf gives it a list of scenes and the times to cut between them. The original files stay as they are.
 
-## What it's like
+| Volume | Episodes | Original length | In Leaf | Recipe |
+| --- | ---: | ---: | ---: | --- |
+| [I · The Hidden Leaf](#i--the-hidden-leaf) | 1–19 | 7 h 16 min | 5 h 35 min | [Volume I](fanscut.json) |
+| [II · The Chunin Trials](#ii--the-chunin-trials) **Draft** | 20–80 | 23 h 07 min | 17 h 54 min | [Volume II](cuts/chunin-trials.cut.json) |
 
-- **One story, from the attack on the village to the name of the bridge.** No opening songs in between, no recaps, no title cards.
-- **The quiet parts are whole:** the talk at the ramen shop, the names on the stone, the two boys in the woods, the snow.
-- **The jokes stay** when they tell you who somebody is.
-- **You see things once.** When a fight stops to show you the last minute again, Leaf goes on.
+You only need the episodes for the volume you choose. Times are rounded to the nearest minute.
 
-| | Episodes | As files | In Leaf | Left out |
-|---|---|---|---|---|
-| Team 7 | 1 to 5 | 1 h 55 min | 1 h 31 min | 0 h 23 min |
-| The land of waves | 6 to 19 | 5 h 21 min | 4 h 04 min | 1 h 17 min |
-| **All** | **1 to 19** | **7 h 16 min** | **5 h 35 min** | **1 h 40 min** |
+## I · The Hidden Leaf
 
-About 55 minutes of what's left out are songs. The [outline](outline.md) goes through the rest, scene by scene, with the reasons. It gives away the whole story.
+The team meets, takes its first mission and crosses a bridge. The quiet scenes have room to breathe,
+from the talk at the ramen shop to the two boys in the woods. The jokes stay when they tell you who somebody is.
+
+The opening songs, recaps and title cards are gone. When a fight stops to show the last minute again,
+Leaf goes on. The ending song from episode 19 closes the movie.
+
+| Story | Episodes | In Leaf |
+| --- | ---: | ---: |
+| Team 7 | 1–5 | 1 h 31 min |
+| The Land of Waves | 6–19 | 4 h 04 min |
+
+[Scene guide · spoilers](outline.md) · [Full cover](assets/poster.jpg)
+
+## II · The Chunin Trials
+
+**Draft.** The next 61 episodes follow the team through an exam, a forest and a tournament.
+One opening song plays after the first scene. The rest of the story runs in episode order,
+with one ending song from episode 80.
+
+This volume builds as one long movie. The five stretches below can help you plan where to take a break.
+
+| Story | Episodes | In Leaf |
+| --- | ---: | ---: |
+| The exam and the forest | 20–37 | 5 h 06 min |
+| The first fights | 38–50 | 3 h 46 min |
+| The month before the finals | 51–59 | 2 h 45 min |
+| The finals | 60–67 | 2 h 25 min |
+| Back in the village | 68–80 | 3 h 52 min |
+
+[Draft recipe](cuts/chunin-trials.cut.json) · [Scene guide · spoilers](outline-2.md) · [Full cover](assets/volume-2.jpg)
 
 ## What you need
 
-- **Episodes 1 to 19** of [this show](https://thetvdb.com/?tab=series&id=78857), each as a file on your computer or server. Discs and streaming apps don't work.
-- **[FansCut](https://fanscut.com/install/)**, a free app, version 0.1.18 or newer.
-- **Free space:** the 1080p movie is about 7.5 GB, and making it takes twice that.
-- **Time:** with an NVIDIA graphics card mine was done in 15 minutes. Without one it takes much longer. FansCut tells you before it starts.
-
-You don't need Plex. If you have it, FansCut can put the movie there.
-
-**Choose the language.** If your files have more than one, there is a **Sound** menu under the button that makes the movie. For this show it often starts on Japanese. Every cut was checked with the English sound. With the Japanese one a line can end a little early or late.
+- Your own files of [the show](https://thetvdb.com/?tab=series&id=78857) on your computer or server. Discs and streaming apps won't work.
+- [FansCut](https://fanscut.com/install/), version 0.1.18 or newer. Plex is optional.
+- Free space for the movie and a working copy. Check FansCut's estimate before starting, especially for Volume II. Our local builds came to about 7.5 GB for I and 27 GB for II. Your results will vary.
 
 ## Make it
 
-1. [Get FansCut](https://fanscut.com/install/). If you already have it, update it first.
-2. Show it your episodes. It finds Plex and Sonarr by itself. For a normal folder, go to **Settings**, then **All**, then **Sources**. The show needs a folder of its own in there.
-3. Press **Open in FansCut** above. You can also open **Community** in FansCut and paste `https://github.com/jhd3197/leaf` into the search.
-4. Choose the language under **Sound**, then press **Make this movie**. Your own files stay as they are.
+1. Show FansCut your episodes. It finds Plex and Sonarr on the same computer. For a folder, go to **Settings → All → Sources**. Give the show a folder of its own.
+2. [Open Leaf Cut in FansCut](https://fanscut.com/community/jhd3197/leaf/), or paste `https://github.com/jhd3197/leaf` into the search box in **Community**.
+3. Choose **The Hidden Leaf** on the main page or **The Chunin Trials** under **More from**. Each movie builds separately.
+4. Check the episode list. If your files have several soundtracks, choose one under **Sound**. The cuts were timed in English. With another track, a line may end a little early or late.
+5. Check the estimate and press **Make this movie**. To inspect a join first, import the recipe into a new timeline and run **Sync**. Picture and sound fingerprints help FansCut find the same scene in different releases.
 
-If an AI agent works on your computer, such as Claude Code or Codex, give it the link to this page. [AGENTS.md](AGENTS.md) has what it needs to know.
+If you use an AI agent on your computer, give it this page and the volume you want. [AGENTS.md](AGENTS.md) has the steps.
 
-## Good to know
+## Tell me what needs work
 
-This is the first draft of the first movie.
+[Open an issue](https://github.com/jhd3197/leaf/issues) with the volume, scene code from the matching guide, language and what felt off.
+Both guides give away the story. A written description is enough.
 
-- **Other releases:** I timed it on my copies. Every cut point has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours.
-- **The ending song** is the one from episode 19.
+## More to watch
 
-## What I want to try next
-
-None of this is in Leaf yet.
-
-- **Scenes from later episodes** that belong this early in the story, such as an old mission of the three as children.
-- **The next movie,** from episode 20 on.
-
-## Tell me what's wrong
-
-If a cut feels off, or a scene should be in or out, [open an issue](https://github.com/jhd3197/leaf/issues). Use the code from the [outline](outline.md), like 10C, so I know which scene you mean.
+[Took](https://github.com/jhd3197/took) follows one book through three films.
+[Waltz](https://github.com/jhd3197/waltz) brings together 25 musical numbers in five short volumes.
+[Open FansCut Community](https://fanscut.com/community/) to see what you can make from your library.
 
 ## Fair play
 
-This repository has times and notes. It has no video, sound or subtitles from the show, and please keep it that way in a copy. You can use the times and the notes for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). Leaf is its own cut, and isn't copied from another fan edit.
-
-If you like it, buy the show.
+Leaf is an independent fan edit. The original times and notes are shared under [CC BY 4.0](LICENSE).
+The second cover was illustrated with AI assistance. Please keep video, audio, subtitles and frames from the show out of this repository and its forks.
 
 [![Back to FansCut](assets/back-to-fanscut.webp)](https://github.com/jhd3197/FansCut)
