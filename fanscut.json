@@ -2,7 +2,7 @@
  "schema": 2,
  "kind": "timeline",
  "id": "jhd3197/leaf",
- "version": "0.2.0-draft",
+ "version": "0.3.0-draft",
  "title": "Leaf I: The Hidden Leaf",
  "series": {
   "title": "Leaf",
@@ -18,7 +18,20 @@
   "Volume I: episodes 1 to 19, in the order they were made.",
   "The cut points were checked with the English sound."
  ],
- "extras": ["cuts/chunin-trials.cut.json"],
+ "extras": [
+  "cuts/chunin-trials.cut.json",
+  "cuts/fifth-seat.cut.json",
+  "cuts/a-promise-to-keep.cut.json",
+  "cuts/road-ahead.cut.json",
+  "cuts/hot-springs.cut.json",
+  "cuts/shrine-race.cut.json",
+  "cuts/trail-goes-cold.cut.json",
+  "cuts/white-warrior.cut.json",
+  "cuts/fallen-star.cut.json",
+  "cuts/village-on-alert.cut.json",
+  "cuts/paint-and-ash.cut.json",
+  "cuts/an-old-debt.cut.json"
+ ],
  "sources": {
   "S01E01": {
    "duration": 1375.541

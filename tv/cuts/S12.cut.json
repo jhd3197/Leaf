@@ -1,0 +1,189 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s12",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S12 - The Siege of the Leaf",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S12.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E12. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S08E01": {
+      "duration": 1391.017
+    },
+    "S08E02": {
+      "duration": 1390.995
+    },
+    "S08E03": {
+      "duration": 1386.771
+    },
+    "S08E04": {
+      "duration": 1386.899
+    },
+    "S08E05": {
+      "duration": 1387.988
+    },
+    "S08E06": {
+      "duration": 1386.814
+    },
+    "S08E07": {
+      "duration": 1386.899
+    },
+    "S08E08": {
+      "duration": 1386.899
+    },
+    "S08E09": {
+      "duration": 1388.072
+    },
+    "S08E10": {
+      "duration": 1388.03
+    },
+    "S08E11": {
+      "duration": 1389.929
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S12 - The Siege of the Leaf",
+      "segments": [
+        {
+          "src": "S08E01",
+          "start": 0,
+          "end": 553.97,
+          "desc": "152 · Before the opening"
+        },
+        {
+          "src": "S08E01",
+          "start": 644.018,
+          "end": 1266.06,
+          "desc": "152 · Main story"
+        },
+        {
+          "src": "S08E02",
+          "start": 0,
+          "end": 51.051,
+          "desc": "153 · Before the opening"
+        },
+        {
+          "src": "S08E02",
+          "start": 141.058,
+          "end": 1266.02,
+          "desc": "153 · Main story"
+        },
+        {
+          "src": "S08E03",
+          "start": 90.048,
+          "end": 1266.31,
+          "desc": "154 · Main story"
+        },
+        {
+          "src": "S08E04",
+          "start": 0,
+          "end": 371.955,
+          "desc": "155 · Before the opening"
+        },
+        {
+          "src": "S08E04",
+          "start": 462.087,
+          "end": 1266.85,
+          "desc": "155 · Main story"
+        },
+        {
+          "src": "S08E05",
+          "start": 0,
+          "end": 302.01,
+          "desc": "156 · Before the opening"
+        },
+        {
+          "src": "S08E05",
+          "start": 392.017,
+          "end": 1206.87,
+          "desc": "156 · Main story"
+        },
+        {
+          "src": "S08E06",
+          "start": 0,
+          "end": 171.088,
+          "desc": "157 · Before the opening"
+        },
+        {
+          "src": "S08E06",
+          "start": 260.969,
+          "end": 1266.77,
+          "desc": "157 · Main story"
+        },
+        {
+          "src": "S08E07",
+          "start": 0,
+          "end": 387.012,
+          "desc": "158 · Before the opening"
+        },
+        {
+          "src": "S08E07",
+          "start": 477.018,
+          "end": 1266.89,
+          "desc": "158 · Main story"
+        },
+        {
+          "src": "S08E08",
+          "start": 0,
+          "end": 83.0,
+          "desc": "159 · Before the opening"
+        },
+        {
+          "src": "S08E08",
+          "start": 173.006,
+          "end": 1266.85,
+          "desc": "159 · Main story"
+        },
+        {
+          "src": "S08E09",
+          "start": 0,
+          "end": 86.044,
+          "desc": "160 · Before the opening"
+        },
+        {
+          "src": "S08E09",
+          "start": 176.009,
+          "end": 1206.96,
+          "desc": "160 · Main story"
+        },
+        {
+          "src": "S08E10",
+          "start": 0,
+          "end": 283.992,
+          "desc": "161 · Before the opening"
+        },
+        {
+          "src": "S08E10",
+          "start": 373.915,
+          "end": 1207.0,
+          "desc": "161 · Main story"
+        },
+        {
+          "src": "S08E11",
+          "start": 0,
+          "end": 168.001,
+          "desc": "162 · Before the opening"
+        },
+        {
+          "src": "S08E11",
+          "start": 257.966,
+          "end": 1266.89,
+          "desc": "162 · Main story"
+        }
+      ]
+    }
+  ]
+}

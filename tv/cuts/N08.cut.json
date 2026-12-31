@@ -1,0 +1,665 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-n08",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut N08 - The Invasion",
+  "series": {
+    "title": "Leaf",
+    "tvdb_id": 78857
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/N08.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Leaf, the original edition",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S01E08. The original scene edit, adapted for the TV edition. Check changed joins before building."
+  ],
+  "sources": {
+    "S02E33": {
+      "duration": 1370.375
+    },
+    "S02E34": {
+      "duration": 1369.577
+    },
+    "S02E35": {
+      "duration": 1371.37
+    },
+    "S02E36": {
+      "duration": 1370.953
+    },
+    "S02E37": {
+      "duration": 1369.327
+    },
+    "S02E38": {
+      "duration": 1371.037
+    },
+    "S02E39": {
+      "duration": 1370.202
+    },
+    "S02E40": {
+      "duration": 1370.911
+    },
+    "S02E41": {
+      "duration": 1370.953
+    },
+    "S02E42": {
+      "duration": 1369.702
+    },
+    "S02E43": {
+      "duration": 1361.11
+    },
+    "S02E44": {
+      "duration": 1359.108
+    },
+    "S02E45": {
+      "duration": 1361.235
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut N08 - The Invasion",
+      "segments": [
+        {
+          "src": "S02E33",
+          "start": 107.689,
+          "end": 772.979,
+          "desc": "68A · It was never about the exam. Orochimaru takes off a face",
+          "anchors": {
+            "start": {
+              "a": "a1:VWxZLZzNUldY2oqlKN27tUzmnaUpKlyscWrMDamq1oZVvFkyxt1NcmTbqG/bFtVW3nbpUcRAqZSqJIS0VjCm9ausau15tuslZItLmtZqqtRzamamyZW2tJXNNlNhbVYqJfXSqWRrcKmjlU6pNSk23LtVVUrnVqlKrY0SrllMk62QtktJm6OM1dMlVRS61bVlmpu3bITzRSzdbb0piQ2riqvam1WZLxM22vXylqmpqyakXTVSrmyYZrBLSOpO1VbUliVaVRnaxaaruyfLNJleVRFptTJ1QoVqpquCUTUkQqRK1UlHKpmqaupVGlTVt1WZRFsmy3apYiowjVbZRUhprGTWnes0y6J6I01apctCktVpGtWq1NSSdteqShaptrWlKxYnWdzUtWRrKrmSXU4Z7S123PtaVcrDNqnKzUxS0Fqsjq2x1Mqv2qKZVUM1PVmmWbWju4qnaZq3x0qdJWlNLkjLTMrai3iarSNs0tDW1qmZqVojWlFWrm1Y4xyA",
+              "v": "v1:XVm7tpqU9r5dWbu2mpT2vl1Zu7aalPa+XVm7tpqU9r5dWbu2mpT2vl1Zu7aalPa+XVm7tpqU9r5dWbu2mpT2vl1Zu7aalPa+XVm7tpqU9r5dWbu2mpT2vl1Zu7aalPa+XVm7tpqU9r5dWbu2mpT2vl1Zu7aalPa+XVm7tpqU9r4AAAAAAAAAAGWxsbDgcWEqZbGxsOBxYSpksbGw4HFhK2SxsbDgcWErZLCxsOBxYSt0MLGw4HFhKXQwsbDgcWEpdDCwsODxYSl0MLCQ4PBhKXQwsJDg8GEpdDCwkODwYS10MLCQ4PBgLXQwsJDg8GAtdDCwkODwYC1wMLDQ4PBgLQ=="
+            },
+            "end": {
+              "a": "a1:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGuTmyllx5kkpVp0qZtKxOlWbUqqZZqyMaRLLUiVVOjVM7rPEqqBsu5UotyQ6aVFfTwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKtI+Mspx3EqtE7YldZTSGoqNKa02eq2MkrnZS1ouhijshVlSlxNNZZVdZbrSJy+axEaaiVMBu2Gh1J60hUizqnNTS6utyNJFk0ZSq9RTTNSq4op29VZllMspX3GVNqSmLafIq1pRuWFuqRti7F7UlU5bYVjTEmeG3ORG11mIyT5hRVVLbKqLOpoUOvqkuyvVZ3c2appO5huozWI1VsUWxGblSo6JKubVoiY9SV2GWV1mqfMqJ8mnpt5SRBhzRWraZWWGtC0asIdTXDlqtA",
+              "v": "v1:pLWysrKyk5GktbKysrKTkaS1srKyspORpLWysrKyk5GktbKysrKTkaS1srKyspORpLWysrKyk5GktbKysrKTkaS1srKyspORpLWysrKyk5GktbKysrKTkaS1srKyspORpLWysrKyk5GktbKysrKTkaS1srKyspORpLWysrKyk5ElJiYmdSk5MCYkNi5lZXkwBi0uLmxlWXnuLCp+TG1JeuwOamZMbEda6YxIZk1Mb1vhzEhuTU3rS+HMCE5NTetLocwMTm1N60uhzAxObU3rS6HMDE5tTetLocwMTm1N60uhzAxObU3rS/nxNzb28ORB+fE3Nvfg5EH58TM39+DkQQ=="
+            }
+          }
+        },
+        {
+          "src": "S02E33",
+          "start": 947.069,
+          "end": 1265.471,
+          "desc": "68B · Snakes at the wall. Teacher and pupil on the roof",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:m6taTapzZqSylKKleUlVVGVshUzlY5JaqJNKJ7FWSrDWI6exY7qXpNq61DFqu1WQYbKVVq5OdaqstM8l46Km9mNUxSy2czqrSjTiKThpVSOsytWYU3kbkK101F2KtpNLarUq9LTntSSyVVQqrK00VFBlKGqplVnGJpaqNa/lHV54ccrq2Xliq5KWmolcnVqhc/PyseJXmZRV9WE4EzNuqDRqqRxaklYsS6NPVMunICYnTVVW0UyoatUkYZquOK/VVF0pTpmWRpjpNK7LasbNpSWdWplM1ju1nDdXd1W60Kc2ueThXjS6NgtKpQrzuG2rNXdy3VD5pV6Z1dqLf4y+WmgpGai1WlPNDBQ7UzNWHlKmOwKh0XOWhIYxYzto6Kq0pM10iWsy3kUjVUzCNM5rPNaraLoOlXjCfa0sPFiSx+hpQslWWVq9NsVaVvaqtJyVy0eKnSElV419AmbhxpyFisoOOPkr80cB7dvWHpNJlSWReROZVxRy2KspOpKA",
+              "v": "v1:mYGEhISUFg6ZgYSEhJQWDpmBhISElBYOmYGEhISUFg6ZgYSEhJQWDpmBhISElB4OmYGEhISUHg6ZgYSElJQcDpmBhISElBwOmYGEhISUHA6ZgYSEhJQcDpmBhISElBwOmYGEhJSUHA6ZgYSElJQeDpmBhISElBwOmYGEhISUHA5LS89v+fn5P0tLz+/5+fk/S0vP7/n5+T9LS8/v+fn5P0tLz+/5+fk/S0vP7/n5+T9LS89v+fn5P0tLz2/5+fk/PD8ZODmytpw9PRk5ObmxmTY2FjY1tracMjYWNjOztpYyNhY2M7O2ljI2FjYzs7aWMjY2NjMztrYyNjY2MzMmtg=="
+            },
+            "end": {
+              "a": "a1:VlWqq2rO1UFZ66TqarXU1Jx02lG7ZVorLmSKrNDXMkPxM0yNJYyeFxOjW2bpEUol++KhklXVHWrG2qpypca5jaj4pSdfHWbOJKU1XVpm08iS0mkrI6I2yKdZVuPTJWqiZJxK06bKjLJV1LW8yqq401izrXZZFNVXXtU1qdWmkqzY3YqpLXClch2Ln02VPcoduyibkTtqUwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAESGmtVpzQiVpdqbsapqMa9bSWuSRrBU0wauZO1WNtTJ2qb3bM3asa7Zm7VNo3LtaZ1G29kqqq22ot9StMHNUplKdZKkvyytWqza8Si1WzNZWmqU16Zk2tcq2rVpq9h5bJSDlI2rVNaXnlSpoxtVqWtmtYpUq8SWpU1SlUlKil+LBtXasmTI0rdZwZKlaZPWvXJq1WhlVJW49s5vaWyFWK2rWZjJ2lJhKZIltGTVbEshuyqZtqpoUiJKWXEkxLXSRLGJUkRPJ7W8A",
+              "v": "v1:FzMzcfBwcHEXMzNx8HBwcRczM2nwcHBxFzMzafBQcHA3MzNp8FBwcDczM+jwVHBwNzMz4PBUcHAzM3Pg8FRwcDMzceDwVHBwMzN58PBUcHAzM2nw8FRwcDMz6fDwVHBwMzNp8PBUcHAQMGjw8FRwcAAAAAAAAAAAAAAAAAAAAAA4ULiYwKgIaDhAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJhoKES4mMyokOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKiQqChEuJjMqNCIKES4mMyo0JgoRLiYyKjYmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E34",
+          "start": 130.42,
+          "end": 598.429,
+          "desc": "69A · A mission, and a small dog. Mud against mud",
+          "anchors": {
+            "start": {
+              "a": "a1:aXLnSRaHJWya6GclRpahqitpvXZ44sqtelSg0ltlrUxNjIqtHglSaXrOCNVC9nbVikrcbMSuqKzMqSrY7t3JRZpYurdVtUyM2rG0eTEqMmsx5tMlSmGJNjaTA3a3SW4MzVwSsHO1vLtHrMFetFYprIkqrQlWYq6bWmytmq1Sjj1ZBu1ectVKrYbMjK5a16XI1MWMjUrW5T1XUZzVzVrFlevbszGeWpMqyqnaq0U1spSpD01N01aZJaHNiXpOyBFS08xaWZm6S4qSNXmW1jVo09EvVqrzppdrUuHjJs4ds1Sk2zVRiRTVSuKqaqWqqdIlSpVbMlF8uV42ppzKlby8lbKpJt2tgWZPqeMojZTKIaEk2dI3SVWtVH2jjRslTVsqSr4POmuRLB4/lKNVxa45wqmvDXpKVuwZHm1ewY6U2rxHnEdZvXlN6jczWM7RK6KN2bVDtJrqrKLdShPrtSsTy1mJhreVwyJXkqrexmc1qIWqyclqWTibslmibIuA",
+              "v": "v1:Q+amJaS0gZJD5qYlpLSBkkPmpiWktIGSQ+amJaS0gZJD5qYlpLSBkkPmpiWktIGSQ+amJaS0gZJD5qYlpLSBkkPmpiWktIGSQ+amJaS0gZJD5qYlpLSBkkPmpiWktIGSQ+amJaS0gZJD5qYlpLSBkkPmpiWktIGSQ+amJaS0gZIWM3Fx0PDw7JaWc3Fx0PBplpZzcXHQ8WmWljNxcdBxaWYea06OzupoZh5vTg6OmnBmHmtujo7MWGYaa06OzspgZhprTo7O2mjGPs/OltbeWthYaWxOTkzIxjrLzo7OymjGKsvOjs7qaOYmH84eCgcDyjp5eHg4ODzKenlpcHRweA=="
+            },
+            "end": {
+              "a": "a1:k/1uVMO+w9SphLksl71RBtHpcyxvbVCTWtDLJSqbYstNsrStUxtB8XSCtrRveoVO1m81vR0vmLUzHG65fsK64Zaqq7blWo5zVNu01ZlXRmFF9q0RpM1OdqZibLUq3MTSTj85cSsprkn4NlFZyTE7DWyar3Kam5praUtH1kaylhWWm3iQbOU1VbeNtdqdus0tLlTVmisdoT0nCdSHaZZSla1bYZWdPl2mkylSs0krr6cpM1R0hRLjEKWjZSwSy85dyVlq92hLMvKm0dqmxGpc0tERTruFJXjZDKi7M0+SS3pUm9FaWprbhNarpxVKk0dLVpqjcTSqlNNT2PXTNKq1SbCy1Vww0yjVMi1pVpph7tMoypfaWtMseELTeJqzMrUbTxSsyRvbtSGjmyjvWtsUcad2tWNM4paTwm1irc46wzalJNpJMcyjKVW2VSpU2lZNo2okratqp1qlLteMzMUyUbKaLmzpVQ5zE+m2lWVW2Spa6wVXZSN5NRdG1FLA",
+              "v": "v1:+fn5+fn5YXP5+fn5+flhY+n5+fn5+WFj6fn5+fnpYWPp+fH5+elhY8nx8fH56WPj2fHx8fHp4+Oz8fHx8evj47Ox8eHz4+Pj8/Hz4/Pj4+Pz8fPj8/Pj4/Pz8+Pz4+Pj8/Pj8/Pj4+Pz8/Pz8+Pj4/Pz8/Pzw8fn8/Pz8/PDx+cDM0kPBgcHYQMzSQ8GBwdhAzNjDwYHBmEnkzNLBgYGYaeTs+uGhoYhp4OSqo6GhqOmh5KqjoaGomKHkqKOhoaG4oeSso6GhobipoaSqoaGhuCmhpKqhoaO4CaGkqqOjo7kYIaSqo6OjuRghtbgjI6O5GGGxuCMjo70YaTGwIyMjg=="
+            }
+          }
+        },
+        {
+          "src": "S02E34",
+          "start": 696.736,
+          "end": 978.225,
+          "desc": "69B · Two coffins open",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:oamyYldDa8u2tVNT8jKmVrapNS8lVnara11SdWpaqyTmlbIOtiLC5Zds5b0zS1VndHWqzk1pZZ2ckh8rVMaOWmrJDafllZXtoudPSYtWTOlLTpQui11c7KSbmUV1RLerik9paRo3KoyjdXJQakTC0LWSSQkjlGVlcoVrqsjtWi/pKdFq1dknLLVbZlLKhUqNuml4lFI0UsctJNZ2T+q1qrvnySstJs2KnXamyQyzakpK2IUkLNLFM0xadx2rdds0pybOSqGOLRgzGuUXXEyrTi0bG5SIayRt1nXrUPDisXSuSOdiWo2sVjptDtz6LvXMzdVcmrhjK1Qs5MzijZ3aNUddHhSu3oycjWjHhoKlRMyNRa6ZmectnVI73klLLMU6WamVWoS7k3StFXGNuNUq5tt56vhs7R6boPGSqnSGJknXl8xYlb4dcKJLbIDlzKETEd2TXF28eM1ammjZmps5jk7aNRLduZZBqZz3NyrQ4de2GWuFq2aWHxwzXalA",
+              "v": "v1:kfFpafEzZyWR8Wlp8TNnJZHxaWnxM0claTkkwkNxGFJtNTBCY3EYUm01EEJjMRhSZTQSRGM5GFIkFBJEYTgIeiQUEkUhOAwrpBSSwSE4jCm0HpChIbiMqbYamKExmIypthqIorGcjKmSComisJyMuZIKiaKwnISVUgqJ4JCcxpQxsbGxubi4ZjGxsbE5OHjmM7GxMTk4aO4zsTExMXho7mEjIzFxeGjOYyMjcXV4+s5jY2NxdXD6zmNjY3N18NqOY2Njc3XQ2o5jY2Nz9dDSmkPDa9PV0tLaw8PL0/fy0ljDw8vz4/LyUMPDy+LisvJQw8PLoqqi8pDDw9uqqqKysA=="
+            },
+            "end": {
+              "a": "a1:jZOYqtk3JTWnGxapK1yjOYlZdqGrEzJpSNnIuS5YkRtqWLiPFku26zKlB88NyV5WPxYja8DibM6Wh0OrMOz8Ns7lS+K+lV1VQzRzO2kZZc6zonKKo1LI7ksVyZblZWTUpMSTawVcilpqSSWFrJaa5cSLJpOMlVttk2z8xVst5qrS3NHtKUqVSW0a6Yyx0zrdlXVjVsZqqrqEi6oraItmZaUdQRFVMBSTauor8rNSqxeqW0VXNzUqtO4mktHKIvCe0ZRJZRKZMq1MtLaS0yonKxEOm41Ut29ZVqSKyTVMzTNmSqFrdJtMroqqZBq0c1WmTUxKnkuTMaowVMzmB0WalzFWujK2beqtRCq6LWS1JkRlT06tIyNInVIERsZHGtILXY6ctabrjxkUqZjPmSoM0asyVVuHw7tVTQ8FNqKcXkhFjtvM+eNRmYrV6OqzVY5xkY4znOUYyk1QoxAHj4Dm2MHLnROzwcO05jXo10uzJZg5qOEuMzJVOqgvO1RA",
+              "v": "v1:szMzsqKMqmmzMzMi4oyqaTMzMyLijKppMzMzIuCMqmkzMzMi4IyqaTMzMyLgjKppMzMzImCMqmkzMzMiYIyqaTMzMyphjLJpMzMjK2GMsmkzMyMraYyyaTMzK2tpjLJpMzMra2nMsmkzMytracyyaTMzKWlpzLJpMzMpaWnMsmnycwMDAobP6XBxAwMTxu/pcDEDAxPGb+1xMQEDE8Jn7XkxAQGDwmflOTkBAYnDZ3Q4OAEBieO3dDgYAAGJ47N2OBgAAYnhs3a8HACAwOGzepwcAIDE8fs6nIyAgMTx2zucjICAxPDZO96MgIDgcNm7zo6AwOJw2b3OjsDA4nj9nQ=="
+            }
+          }
+        },
+        {
+          "src": "S02E34",
+          "start": 1041.288,
+          "end": 1264.72,
+          "desc": "69C · What a rainbow means. The first and the second",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:C7RVUjyVHNSlMXvKum8ha5T70mcKVXdG25WtEsvLho8q1qHOCtLWoaTkVLVkRNK1lVE6rKGDpnVb6wrRQxvN5csmNEtUsmNsqeraK2NWKzcibVsk1pNgt1uvesupXN03KWuDVhbNXIwsXZUT6lg7Kg1KrZmrtNTZu1+s0VIsDU11XUgcnLykWLrbKoe3XJVKlsypWtWlslalhKRF2vpopka1aY5s4RU0nGXlIljFaHmllYpUczKo5vrI5ymU27kynDVdWmNYqIhZMaaqEuZ2zZV7EwjaVWZlWbSKCqtcka5YXrMmTUTlnUOkviU2NHBkaUx47YcKbW88HjmrGJthk1QpLUXSJVzaixRqe5Jdu2qoXDs63kDHJNJWX88SZKX8YjZ0tljqPOlMqh6UIL78HxwZlVCeu3Mu2VWtK6ChhyJzBZ4MzUR2eKE+lWrjFTqLpotLVI5Xcuux0HTSsWHOtzVpgxw2ZuNLZaGqyVrfJnY+UvtUtZZVtx85B70A",
+              "v": "v1:eU0JmZqLzYx5TQmZmovMzE1NDZiLyczMTWWNmIvJzMxNZY3Ji8nMzE0ljMnLzczMZCWcycnNzMxkBNzJyczGzGUE3MnJzMbMZQTMyc3ExswkFMzJzcTGxCRUzMnExsbEBMzMzcTGxsQWzMzNxMbGxBbOzcXExsbGVs7NxMbHxsaXs7Oqg8mJyZOzs6qDyYnJszOxq4PJiYkzMzGrg4mJiTMzOWuDiYmJMzM5a4OJiZkzMzlrg4mJmTMzOWuDiY2ZMzM5a4OJjZkzMzlrg4mNmTMzOWuDiY2ZMzM5a4OJjZkzMzlrg4mNmTMzOWuDiY2ZMzMpa4OBjZkzMylrg4GNmQ=="
+            },
+            "end": {
+              "a": "a1:UZaPyLmxNQ2ZMoqtsZYtBCvFuHKkbSoyU0qsLWZmRSZWTJ5RS8xrVKzTHLdSexRqZay20bfHHJYaZ0mNJmWqxpDklXnx0yYsU825aapmazJWTUiVVmsqJxe4qphNrqVT2Rtt1kkq0sUquVK2bXVKbTOpa1a1V1XajRWanmHPrrOsmdUopTZJLXbDTJdLvEsSW1OaMu0xjir0nrM1lmUlUOhUpYkyqbVqMqVQAAAAAAaVsVKuY6kStNpjojFtZvfIay1eyNaaquQxjZWqwYqZO1TaNRoy3TnbNXaopKp0rVMRnKslWSS2lEqqKU2pstUtdHJUJmSdK1WbSi1Wq2Ysai1SitTMuiStW1q2tVqmrVKyZpKVLSOU40rVNmXjlShoRbVqitmUdKkqVimrU1S5ctKrFs69H1aqGTIUrVZwZ6pMVJ2tOZKzDhnUJW6Qu5OVeyMZK2pKJDJUlsyEzIll5W1bFslrimVJ2lZEmJKa3MkxLHit5OaUmxrJqU6A",
+              "v": "v1:XpLZ21LVscQektnbVtWhxB6SydPW0eXEHpLJ09aR5MQWksnS1pHkxBKQyVLWseSEEpnZUtexxAQSmdlS1bHEBBKZ2VLVscQEEpnZUtWxxAQSmdlS1bHEBBKZ2VLVscQEEpnZUtWxxAQSmdkS1bHEBBKZ2RLVscQEAghAAAAQJAA4QLiYwKgIaDhAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJjoKES4mMyokOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQiChEuJjMqNCIKES4mMyo0JgoRLiYyKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E35",
+          "start": 198.363,
+          "end": 397.145,
+          "desc": "70A · Nine behind them",
+          "anchors": {
+            "start": {
+              "a": "a1:InnFlmWm84V40VHGnLGsXHGqRtjQ4ac5TFhrRqVarDjvLq68fmbid0Z8yUdVXxrs7ibzJVlqqvNXRUZ38ybKhpRw5yo5JeXNVS14i3MSWmXn5w9mBNmaNizJ42fpI+XIzpRawzZlZYmnZMmaNKOlzm3LBwzZ0zNyau5k5uHdHrY6DDV0RLQYYmXGnN5+7Ys7tPz4JsyY42vdPSpUWSqinLNow20xLizVlSUmWXIoyxJNSZNlbpLGxc7cQIWaFhGmZO1Jqy3I0UkpakyzU1lEwjJVaMNUtKbSzZKTrXXSJTUGrsrUmYluxSkrJa6yqqRaos1KhXNHHnUStlSO5Y9WwrFLNdZEmmVyWqk61yuWmWtoJZVeylraq6hWSEqKMha11tU2hnTV0zEvrqGpoqV2SZNtZvVQ7PNOtMkpaqSpslRy0bJbWtStJLc28qoxZLWsSyK2plZW1K3NNNM1OVqiOmuKa1LrxaaTN3ZQN3K02dVyqyJy7mJWpJSmVWdA",
+              "v": "v1:aJmo4OLmZGNomajg4uZkY2iZqODi5mRjaJmo4OLmZGNomajg4uZkY2iZqODi5mRjaJmo4OLmZGNomajg4uZkY2iZqODi5mRjaJmo4OLmZGNomajg4uZkY2iZqODi5mRjaJmo4OLmZGNomajg4uZkY2iZqODi5mRjaJmo4OLmZGODG1JbDZm5LAObUVMbjbl5B4MbUlsNibkFA5tRUxuNuYUHgxtSWw2JiQUDm1FTG42qhQWDG1JbCYuhBQObUVIbl6iFB4MbUlsXi6kFA5txUl6XqIUFgxtSXB+DqQUDm3F4XpeohQeDG/BcH4upBQOLw3hel6iFBYOH8Fwfi6kFAw=="
+            },
+            "end": {
+              "a": "a1:ZlRJVPO45bmHhmgtVi0hHDJc2G4eE6nzGj52ws6QNMWj1442Iu7MMkxlUTDhI7TAT7jwzSuVU+UqFsEeGMrvoPRqkeepw5kswHI+cTnhWBkzaWOwMOqp6QOHMNbYPxjMqL2w5K1gcwONHVGtsWNI03hTRp3Z2TIzWbsaon2bvDBHFqlwo2OUtsYuZyZZk27Dry2tDxpXktLhzVIaadGaqzSweGu1VjmZmmulVF5PL65Z8RNbqqjGpmtF2S9a0B3cVWbGLIqKl4dJNLpMyUVF9JkwbY6SLt1c7KjtrjnZs2dIo8NUTUVdOLTrWXJyonberVWt1BpWrvYiGTtVlacY/ORnlxYSiIkK3AdM2qqJs8jZk3xyzZZXkWL1izIWaA01U6pmSvNTaE0tKqaVNuRp1VLpqVZxyh2iVDrtaUkktM7Zsq4GynpiTA6ctNFMxVrVStOFmSqayeDVO9Gjl4tVcrhcsSg3cz1iUiM+OGaPJmNarZVGDxZlSoj8PdqA",
+              "v": "v1:iKy0oWHm5gccbHRhYGZmRjA8sCFh58aGdGxgYWFnx0ewmGhh4GZEhsjoKOlh5kZNLKio6WBmRoxYqKhpZMZGDSgoqEnkx82MfHxxYWJj58ZonLT0omJmhhxsdGFhI2ZHoCy0YWFjZoag7LShIKYmJyAsqGHgZkaGDDwo4eHkRgcPy87Oqrr6/IvLzE7a2pq8i8vcztrauuSJydrXXR2NtI/b2s6vPZ20j8lKTm5JbXwNS8rOrvtp/I/LTk7a25u8j8vOzpr6O1xry8zOmjq6vAvL1NZaOjpsC9vUTtq6mtxKW9TOWnra+Jqb3Mzampq4Gh/czBr62mibm5qOSllNdA=="
+            }
+          }
+        },
+        {
+          "src": "S02E35",
+          "start": 468.633,
+          "end": 1266.472,
+          "desc": "70B · Shikamaru stays. The ordinary life he wanted",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:rvXVTQSTZ6VHnlUvagu1omZK4yamStXDaWPmhiRlg4Us4xN2WvdmSVHjplM3WtRmZ5M0ajaFxspobSG5TgY87ODEXllsmufSLk5apybZR7TstlrOlXZsuqEuTVL1WOjUjbVJdPu7OopcMzrjXDwy0cWStzGU0k2PWrjP8XFcoYfIatJ06rhepPaYP3q1dVVs9/w3Hh4xaisuXOTbFCeDMr5zZgxslsLmN20gayXOVIKc5c7JCFuL3azYzZKsOdbLpZlEr01ZMhimFTOSqUKGOWWtZ4ZSqyzn5ypJVEdO2vtpZqi18qjqxlQzUlnNODVGNGSLOi+NGgue2WLawx5Ji5TJillRHTMT2ZNsiNaUK9k1tx0ild0taky7qQvjWWqaSqXJS0nB85qEwlJlSlNYx0ba7daDivaTkPDOtG2nixlkPD4/Re5KS24KHwZqs1q+1tTu17ssUM2NXsz5TxqVVHjuKKXJWtKnyiq1VweO2tI1ZdZVZ2rElKWOWcOA",
+              "v": "v1:UEmYmhHFYelQScyakaGxuVBMDM4RoRH5UEyMToGh0fMak5WMXnpa+JqTlZyesro4GpeVnJyyctiO383cvDayeI7dzdx0tjpoC5vezlpaWnxbW9TOWnra7Jub1M6auro8G5vUzpr6Wnha25TOmjo6OBqblJZeenpYGpOVzN66Otg0MHgwdHh11TEw+PB0OHVVMTB48LS4sZUwMHiwdHhRFVAw+PD0uJiVMTA48HQ4OTUwMDj49Hh51TEw+Ph0OHlVMTB4+LS4nJUwMDh4dDhVVTAw+Pi0uJWVMDj4fHR4VUcwMHgwdHh11TEw+PB0OHVVMTB48LS4sZUwMHiwdHhRFQ=="
+            },
+            "end": {
+              "a": "a1:MoS5UVRNGUyiujpXGqOVcaUpRr5lWqsxalqlNWbLak7bSdno2Xc3ktKUzN0pfRMpUNVZssqralM5lRy06zLVLUTTyajNbVGyukrEqMlO1ErRtY6lZXRypKlKtTpdULJKLWaqRpPGrNFw1dZS1dKUV7S1KvRqaGrVqNQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASy47LZKaGCtFpDcjVpdrerawnOytKaCuQxj5Wow4uZO1WWtTIyqTFTM3apNKo8rVMptLMaWxW2lEqqqU2pstUpdHNUpkSVa1WLWy9Wq3asai1SyNTMuqWly1m2tcq2rVK4dpqVLaDEY0rVMVGnlSpuRrVqitmRZY0qcympU1SpWlKrVsSZG1aoGTIUrVZ45apa5N2tGZK3TplVJWy0uxOVeyMYK2rcJDJUlJxYbIlljWVTFslLymRJaRoUmJKe/MkxLHSN5OaUuZrZrW6A",
+              "v": "v1:xLS0tJSMhMjEtLS0lIyEyMS0tLSUjITIxLS0tJSMhMjEtLS0lIyEwMS0tLSUjITAxLS0tJSMjMDEtLS0lIyM0MS0tLSUjI7QxLS0tJSMjsjEtLQ0lIyO0IS0tDSUjI7QhLS0NJSMjtCEtLQ0FIyOwIS0NDQUjIbAgIAAAACAAEA4ULiYwKgIaChAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjEqJjoKES4mMyomKgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQiChEuJjMqNCYKES4mMyo0JgoRLiYzKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E36",
+          "start": 91.047,
+          "end": 198.405,
+          "desc": "71A · Through the trees",
+          "anchors": {
+            "start": {
+              "a": "a1:mTMoo64jZmzQkN5s+VFFVaJqpA3ExFXKOrEGdWrGZKzqxRTxq1EVJiteKlzUuWpWu5NyVuW2CYHzrRhzCgXLJ5k4O7dnI5Hlb+Tdjole41mrzvJsiUzciFmbOMkwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEmqJKJ7JrSmXK6ZRu0zVU0tZhXNmsTSm6zbWnm5CtKMNQwS1pSZsBq3qiuntK6sGVxXNNbJYi5VbzrWZIylmxUWjMcUZsmblTWJNkxNM1TJurltmqtrSyuuy2iq0iVSmlkYVlJV2qPPHNq7E0KtXVa03pWUM6rRSyq7JNM4ryRZmmtc0q62LWmqlZRpSVXOJx5b1Y08aqO5VyXVlVKjeVVqA",
+              "v": "v1:sGBgMICIgIAwoGA4gIiAgHDgwNCAiICAcODg2ICIgIBw4ODAwIiAgHDg4PDAiICAcODgwMSIgIBw4ODwwIiAgHDg4MDEiICA8ODg8MCIgIBw4ODAxIiAgPDg4PDAiICAcODgwMSIgIDw4ODwwIiAgHDg4MDEiICAcODg8MCIgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwYGJiSPj4vPDwYmJiSPj4vPBwYmJiSvj49ElyYmJmSvj4TUkwYmJiSPhlTUkwYmJiSGZ1TUkyYmJmKXZlTUlwYmJLaWRlTUlyYkpPaWRlTUlySkpPaXRlTUnJSkpPaWR1TQ=="
+            },
+            "end": {
+              "a": "a1:ho0NQc0t1EjOgyVMihhKaMpeVLZqTVey/BpbBwc2RI6XFNWamRvhpNVFK0wtW4uPEGS0lZ6bZlrqZZlTIyzJjGrMdQqVourlmI9U1UtxnCXqMZpNnarGUOmJVHiWz5pZxbYcWCYFZ0yNpUs2mLVbOpSlirbYZJ2qk5GNSVUhnoTJUrVt21qmmIqEyI01KbKiu01VXNbLCvC9ZRanqpqVZek9HykoWPUyFuGdNWdLVLhrCrWJaNqWOyVatUdlOaSlk1JqzWiSIdWLrLR+drbdLUzt8WSsnM00S29zjS25ra3LcsmrE9bJmG0lhitRXEOoUdt4uci0qNCT0WlRJS2KJqLcEndDMiFNqPx0Mgrr87JqkU7HZSaaW7M1qqLmZmrHFNAzK+VBpq5Vq0tbNPHmuzKrbUrklU1rlWIy2mrUzSilBaqWkQc+TYPZGn6bmaukqXVlmtLpo1mRLUpq8cTRHXWRizBUlTgmaooodEWUqoOPdudsThjsXty8ZrRA",
+              "v": "v1:V8dnJ/784OZXx2cn/vzg5lfHZyfe/ODmV8dnJ9784OZXx2cn3vzg5lfHZyf+/ODmV8dnJ9784OZXx2cn/vzg5lfHZyfe/ODmV8dnJ9784OZXx2cn3vzg5lfHZyfe/ODmV8dnJ9784OZXx2cn3vzg5lfHZyfe/ODmV8dnJ9784OZXR8SUxsTh5ldHxJTGxOHmV0fElMbE4eZXR8SUxsTh5ldHxJTGxOHmV0fElMbE4eZXR8SUxsTg5ldHxJTGxOHmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5g=="
+            }
+          }
+        },
+        {
+          "src": "S02E36",
+          "start": 204.411,
+          "end": 669.083,
+          "desc": "71B · Three leaders, one roof",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:VRtqxX40tbNPXGMxKrbVrmlU1pvWI22mKUzSitBSqSlYc+TcfZEnSbuaukqXXlmtLpp1ixLVoqcUTRFFXQy3BUlDgmaqooPEWWqoOHdudsThjtXNy4ZrRhCww0XqSeTq0eazMDNi1cvFzaxrEoabKOk0Cu5VbmjVGVhbVbFG6FTcsoMWeqsxDFakZV1Shk2SM4mkqqjayjPRS7FTLV0UVXWcplSq4kpdSmqszXCFXZybrpstGi59MpkZmdUtde1akyPKIpGkSqhDlovVJyrNI1Fe1apG2KlkbTLa1iCsdZwKZSquXLbpTpuFdktMx5dqSrQTauaxbgGjVOmuUtYrckmKCsaUkpWUdrFbpbzp1rW4iic6xUxJFbWlpNNitKmunM2o8365rWn1xFpIWHSnoVpS6E22rKJYqm1qtMyjaWq62alyVqmzdlZRG50bJKYbtilknfOzu24zpVBKvoJ4sZJymWMcTSZBMzmYzRLRsVTuuhvpnImqtSOsTiVA",
+              "v": "v1:V0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OZXR8SUxsTg5ldHxJTGxODmV0fElMbE4OYDAxNLy8vJidNTk5tLy8mJQ0tjo6PHgYlrayN31+flhSsnJ3NT0+GFCyM3U1PT8YELJzNTU/PzgQs3M1Nr67OBCzMTe+vpsYErMxMb6/HRgSsTE1Pz0dOFCxMTU9PTwYUbGxNT09PFgRsbE1PTxc2BGwsTU9PNyYkbCxNT083JiQ=="
+            },
+            "end": {
+              "a": "a1:GylpGiMnWZp9goRQUZbzYprSif0ZKqprOrLVVNRmonpWkF3m6p0gdFUUxT7c5rWtfZWVtr9BKzktfDsxTtU6yuqURsNMTK2KFqXWjKxYSq0p1aF9UltKWrmjWUlAI1MmUiTO6tjM+VmxYtDpresZLlNqpqpOstxNWk9hrG1s93TCTO3KbU2aS5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC0tkq8UMsasmqVLyRVhqjaUTYVKspSpXSQxJlI1zS1pUqtZKmyVis9arLEHq2pN7lLlhM3RSnpuykZZeMTEdoJSpdOmnryI4yI3OZuwZCSx1tFBc2XTZK9mKaeL1lpqsyckqlEmWaa3cWXhKZLhxkLKIFmSrxm1Ksb4kh45tZKa6HUCLzOwzl2NtwcStkcmHHaC03IiqqXywkctJjBFzNSsA",
+              "v": "v1:NmRNrIiT0Nk2ZE2siJPQ2TZkTayIk9DZNmRNrIiT0Nk2ZE2siJPQ2TZkTayIk9DZNmRNrIiT0Nk2ZE2siJPQ2TZkTayIk9LZNmRNrIiT0Nk2ZE2siJPQ2TZkTayIk9DZNmRNrIiT0Ng2ZE2siJNQABAAAKQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOHhwcAAAAGj4+PD48BCg6Pj48Pjw8KHo+Pjw+PDwoej4+PD48PCh6Pj48Pjw8Kno+Pjw+PDwoej4+PD48PCh6Pj48Pjw8KHo+Pjw+PDwoej4+PD48PCh6Pj48Pjw8KHo+Pjw+PDwsTEzMzM6MzaxMTMzMzozNg=="
+            }
+          }
+        },
+        {
+          "src": "S02E36",
+          "start": 709.999,
+          "end": 1266.054,
+          "desc": "71C · The Monkey King. A face that isn't his",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:wpStNYyV4SsmFyqNZ5ilq1pac0ucinU1vROYmmJJtRU7KZa3K1IsUSq5EBjHPVMRRKkvoyaM9I2avHjG25309IsZG4gs9VvNHVmXW3U8atYEyVKZyk0bJlC2TMqkqOrKq009p1JZll525JP77RrUt6TeXaytuPmKGfZ1UplhTUwu07iGO9UG+MbmbJb8uplRKtGkqs7FTR2ambm6bZHSdLJZ0JHS5oyosq3LO9KthK0sXW2LWkSl2WRractBm7ZveDqueblZsZ8vu5NxhpFS82mJJdW2WTyiyHY7iUjtZt4WoMwtOe4Vyza2rPTXaUzHqlqhMh9EokDpIxZERZqajM1semOU7qjUsQjZ/mxaqzUomVjK60tM13E/Xs6c1nxcnXaLpcbWXWziTapVWGpzBarYNmYOJMxSJwtRvYtlUqXbMmtti1LGWGXL0N3aeJaVnrTsKzkMyOuly5stR1obwYhmOVaBWm0XsP36Riul+pVMWxbCVuxydAyomNHA",
+              "v": "v1:cMDo4GBkfGRwwOjgYGR8ZHDA6OBgbHx1cMDo4GBsfHVwwOjgYGx8ZXDA6OBgbHxlcMDo4GBIeGJwwOjgYEh4YnDA6OBIWHhicMDo4EhYeGJwwMjgyFhianDAyMDYeGJpcMDowtJwZGlwwODSsGVqa3DA4PDxZWpqcODg8OJuamlw4ODi4mRqaHDg4OTMbGhocODg5MhsaGhw4uDkyGxqaHDi5MTIbGpocOLkxMhsamjjw8aLkdTU1uPDxouR1NbWY8PHjciS1tZhw8eNyJLQ0GHJx4XImtDQYcnDh82KWtBg6cHWjMha2mDo4dKkzYrKcOjh06bEiUhw7ODDo8SNSQ=="
+            },
+            "end": {
+              "a": "a1:iis3NqtbNRLGMm9HLcy0kimlKlmQQ0qkrzdcWs2RttSHZUNkjuWSXLS1aWSa5UjCeks9KkySzKlVlkrVK3actVdLcXrcq1EtpVotLLKWimlpdXPHS0yGpNbWnSYkkNWsxSRo5ahrSPToWbJCRK2mVzZVXM11qum5dktJqrTa2RZZSjJsTNi1NcmLHDaLTso0ORqak6skUzSlRkinAAAAAAAAAAAAAAAAAAAAAAAAAAYy8jJBMaGitFpHIidoczdoagqMydKSWuUxiJW0w6uZO1WLNTIyqbm7MXasInJm7VMdFLtaRyS29kqq6Q2pttUpMHNUplCVZK2LUy9Wq2a8Si1SzNTUuqUl6Nm2tcq2rVqqd5qRLSDFI0rVNyXnlSpsR7RqStm7YI0qUy2pU1SpGlKiFtLRHVasmTIUrVZw5ataZtWtWJq1Gpl1JW68c5uYWyVYK2pcZjJ2lPRIZIllmWVbEstOyqZtiBoUiJKSzMkxLHWVLGJUmZPJrW6A",
+              "v": "v1:1lRc7MZSGTjWVFzsxlIZONZUXOzGUhk41lRc7MZSGTjWVFzsxlIZONZUXOzGUhk41lRM7MZSGTjWVFzsxlIZONZUTMzGUhk41lRc7MZSGTjWVFzMxlIZGNZUTMzGUggYVlRM7EJACBhCRARMAgAACAAAAAAAAAAAAAAAAAAAAAA4QLiYwKgIaDhAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJjoKES4mMyokOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQqChEuJjMqNCYKES4mMyo0JgoRLiYyKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E37",
+          "start": 179.976,
+          "end": 435.308,
+          "desc": "72A · Sasuke and Temari"
+        },
+        {
+          "src": "S02E37",
+          "start": 456.663,
+          "end": 1258.672,
+          "desc": "72B · What Orochimaru did underground, and who let him go. A home, and its pillar",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:qw8023lWTMzTuuqR5sF11kvMsbaVjKjzMdbT6bqxCtFYWWqVtkicdtau0tpbm421ASRHVaqs0ceJhWEuHRlCxtHbVaN5wlyLRrLYiZtTFZ8aqW2guL2Cj6ViNVMaub2Iycj2daHXxXkpneqOlSl6otc6dtfCbLU7RY3DDnarFm4HQ2Bqvk5NleZFsi5+dR6D3TjyfGamDymRmU8akqNlNlkadooyOZJnTZazFWYrPxpxRtlnMsrNM4e4krSrpiqVRqWsUy64zXmRS8VxTON1jdM7MtqZpp3SKKu8cTaNHXJqxBc5bK01UqzkVuqzWkU6GWUUWOVWVzajpsyjrEtMppNsvNpqMzIQ1UWTKRDW6zNWqabgiyiVtVo0OVxiFcJlqxUlrzrLerpWazVqSK9bVjU1cpUiWqr10nJbmhUs8JW0qbWilTPjaqUr3U1s10yo0r5rGZnsbKKrVZiyLodKLldVM1xUrUHq14sitzfEuUpoh+k4ZVslqNDdvHBA",
+              "v": "v1:mTAxHpiZl5OZMDEemJmXk5kwMR6YmZeTnTAxHpiZl5OZMDEemJmXk5kwMR6YkZeTmTAxFpgRF5OZMDEWmBEXk5kwMRaYEReTnTgxFpgRF5OdODEWmBEXk504MRaYEReTnTgxFpgRF5OdODEWmBEXk5k4MRaYEReTnTgxFpgRF5OyMyNi8IbrabKzK2Lw0KJpsrMra+DwomOysytr4PCiY7KzK2vg8KJjsrMra+DwomOysytr4PCiY7KzK2vg8KJjsrMra+DwomOysytr4PCiY7KzK2vg8KJjsrMra+DwomOyoytr4PCiY7KzK2vg8KJjsrMra+DwomOysytr4PCiYw=="
+            },
+            "end": {
+              "a": "a1:VPVlPhyskXVSzq0qoxGsjSqmndljVdIttIuubZiabKi5gaxZZTKhXJyUmzxLkSk3eeKppdEknTtVshEXaZqvKQuXvwbjLtGFomovNRT8VkycqVaXU6muHyFsxVi/cjhInnLu1TLddOXs3KZjRm2qitbM3BUngWZZMTD3TMSNIacXjVO6qk0pr/nwI8q4RItHGWaSatCnAW2wqVsVtlRVKn41z0oej6p6o1aDPNfDpkJ7HVKmkaa0VPr1EcEptdhlyuxVKcinmA1OrNBCjV1ZcqWKJSapcwMy3LNuSSr0qKKyNa1yJvE0vW3Vlqk2oWUp2S1PTddIaBuPMEp+S9KyHHbjxTYULlnRRw88G0uvvnI6OrXixYaXrQlPVxXK1W9F2Ypyrass2aaiLp0XFRMfilNjNkODN6ipgVqveRrpUydLub4LThFdWb0y0THkUMyqKZGpEqksHgblV1V8SZXQLrHHa7GponDZ3kOi49u5cFNouIzwcHiQmiDweyEA",
+              "v": "v1:521sTEwPSQ7nZWxMTA9JDudlbExMD0kO521tTEwPCQ7nbWxMTA9JDudlbExMD0kO52VsTEwPSQ7nbW1MTA9JDudlbExMTwkO52VsTExPCQ7nbW1MTE8JDudtbExMTwkO521sTExPCQznbWxMTE9JHOdtbExMTxka521tXFw/OTbOzs7Mlpay8A8OMLDUlpKwDhhz8JSWsvAOOPPwlJay8DJwyPFxcXKzMnDI8XFxcjIycMhxcXFysjJwyPFxcHIyMnDI8XFxcrIycMjxcXFyMjJwyPFxcXIyMnDJ8XFxcjIycMnxcXFyMjJwyfFxcXKyMnDJ8XFxcjIycMnxcXFyMg=="
+            }
+          }
+        },
+        {
+          "src": "S02E38",
+          "start": 128.96,
+          "end": 133.59,
+          "desc": "73A · The seal",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:MNeolRqoipU8pxqyasFZXXXGmi0zXZUq2sarbhmJF1paiZRpVJfR26qJlUPTuS2aOrk1Wzpx6NNLki1eLks2Om5S1atMlM7edt5NckUk3T5qyuzXCrQlKitkZvwZ6Z2asWpwRqV8rV2PbLpXatjbXUlMmRVULNmUqp1I7KpyoU2JCOlKuR41I2LUGnpfVTLV82q4ro5m3J0o6JFA00RNZI2KXM+VebdejT+Txt3FqhjTjYqssVZY2tMmqtmVbKsljZBxVnObKmRqRbVamsTNKzUvV0kW0ZqMyhctUzKZqlIy5SlULJnyWVv2dW6Sl2qcFrW2VrLtMmIkqYk1R6lF0tYfUlC87UPe1CD2g7l0XOmk5q96pHrXtqVaTKa8RjeGaSSU1X6mNipyc6IsZLoNZrKrNTVRSmVqFlZq6lUkqlq2Zwi2lVbrYlaVKvrVKWaidbSxTVTYo0LkWAlWNuiulmRsSZA+bMpVJMyFlKmeFurFI2Ql2atazKsWOrQA",
+              "v": "v1:521sTAxPDQ7nZWxMDE8NDudlbEwMTw0O521tTAxPDQ7nbWxMDE8NDudlbEwMTw0O52VsTAxPDQ7nbW1MDE8NDudlbEwMTw0O52VsTAxPDQ7nbW1MDE8NDudtbEwMTw0O521sTAxPDQ7nbWxMDE8JDOdtbEwMTxka521tXBx/OTbPzs7MjpaS8A8OMLLUlpKwD5xxsNSWkrAOGHPwlJaS8DJwyPFxcXIyMnDJ8XFx8zIycMjxcXDzMjJw6fFxcXMyMnDI8XFx8zIycMnxcXFyMjJwyfFxcXIyMnDJ8XFxcjIycMnxcXFyMjJwyfFxcXIyMnDJ8XFxcjIycMnxcXFyMg=="
+            },
+            "end": {
+              "a": "a1:i7Sk5LJn2WVO2V26aF2udVpEmVpZtUmNmK+kzD6lC0lazVzC47UPa8ip2s6kuPGglpjdaJHJXtqFbTe6oSnamaSSUmX6NN2JyeyMqZLodLLMatR9zdmUqkkYuS3GkKlq2ZbCilVZrahaVIvjdeSaqZBThSVRYolrkUwmUMqiuljbkSpI6bMpVJU61lqW+FmJlJ2Z1ialaxOtXOrUtrMlGpxayty06q2VPSjOFrZLStStWa5VLPN21sWqcttqq0zpvJtUMyTSjarEXYyXpUJq1W1M7ynOa6vcmhpZakiYtVEVjidzq1TVXec7K0t7WnO0syRmlnbQ6NS0lTDlidgivWlapaMk7NqZU8jItTYibZfkLMjC1Y8kNsuxLuy5rLPiSVSZu1x2PSsTRoor5SaPE43VlVqSti5JjTQ4qsPVqTa1GasSuWS+VrekVt1zNFDtJrJha5atLEac2zFKXfmnZp3qXbQkSoxbY0mVapFSUqdpN1TJUlU2ptjUW1TA",
+              "v": "v1:DhhzsJSWkvAy8MjxcXGzMjJwyPFxcTIyMvDI8XFxs7IycMjxcXEyMjJwyPFxcXOyMnDI8XFxMzIycMnxcXFysjJwyfFxcXIyMnDJ8XFxcjIycMnxcXFyMjJwyfFxcXIyMnDJ8XFxcjIycMnxcXFyMjJwyfFxcXIyMnDJ8XFxcjIycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMA=="
+            }
+          }
+        },
+        {
+          "src": "S02E38",
+          "start": 139.721,
+          "end": 886.884,
+          "desc": "73B · The old man says sorry to his teachers. The jutsu that takes two lives",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:fMtXMSDynF6sqnTVsypYWKzUVBatSfWq3ViW2zfkjN0itoqZoqZp9Zua1K3pKzNkmYoSzUg5patS7akiVGLTCUqa1c7ZtStVuoJKk+n2H0ag2qa61Lu0ZTDUaNzPCa60KeaatmhNidVth1H1xbpSs2qLVFa5bMTZNGLXUbaZV0qkmMw1EcmlkOqzjBSrQlfR2ZNuLserZsTkvpOnrUC4t29ki6eUamFVZeTs7aXIirvKSXGrc6y7ZzZ6T2JdbJVc3XZZlNLHTm04lkz1GpycqqUrKZTdpmTjreRc0UUqmKESS40lZLrnFVM5tttypW6blqkXqrSrVSnWJqTZKlRtSnM7pJbS6kq1S1idIIskUlZVc0VeDUOXeqartV7tRailsZlF8nOlaEn4aypSqO6TZsuVVnJmdTQ0ki3raiS0TLQ9kcUaUuFsLO0bjLjTkcUY1wZqk/hevbCpqbsTaXBO8utreBuHu1a4whdWSFWVy6SrL86dqkx/srVEWNoA",
+              "v": "v1:MnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI4LDwMDAycEjgsPAwMDJwSOCw8DAwMnBI6LDwMDAycEjosPAwMDJwSOiw8DAwMnBI6LDwMDAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAACAAEBEYGgYGICA0EJg+RgYg8DIRmD5GBgD0NhGYPkYGAPQ2EZg+RgYA9DYRmD5GBgD0NhGYPkYGAPQ2EZg+RgYA9DYRmD5GBgD0NhGYPkYGAPQ2EZg+RgYAw=="
+            },
+            "end": {
+              "a": "a1:RWJszPNTLNxmQuyFXs4tsUqXpPZtyYRTdjDIckwmxp2qt68pc7bETsXdT0hKGTKm4pTS6MSSpat1ZbsNOkzLPU5IksGtlhZOysbUbbObTKaqykTlKZgXlMsmSqatRhmqtMHXLpVmW6pc9qCMyc06Jqt07SSV3SySWUhYtFktqhtN5DiLEira1JW8VWuZk6ZK5KWwzKp6i6lk91mZVQjCFVMYlTKaqNqRSzpJFTWmtrqFSssGki2prVUFTFRVM+YctUs3qoIiqzVrTSphoR2yZO0g3s7VWWNJNu87KpXVqpNWWo1VDtTKOduVpr2NpGymsjOzV1FdzB5ddjclbrOo7aWri2ZbSgVhSlxi0bLU3OejbqbpsY3URJ1C2SVKqrHg6qVsvspg3VGpItVqa9M2XVNXsm1NzpapIounYqBqzNyVWGbQY2X9U0bMo5lFrhkkkOaOJaLy6V27be7vEXJWnOZypKxmy4K2pJlMbWnPVNnBnNkrqRsxeu7UxFeA",
+              "v": "v1:NZWZaWkpaY9VnZ1tJS0trVKcnGUlpaWlWticJbW1paVa2tw0tbS05RrKTLS0lJTHOs5ONpKWltYozk4ykpLS0iluThLa2lJSLW1uGtpaWnINZSYa2kpaYx1nJxtJS0trFCcnGUlJaSkUNycJbW0pKZY2tw1tLS05hjKTDW0lLTlCQrTkxMzAwNLSJOzMyICAxsbpycjIgIDGhunJyJiAgYaEyYmYkIABjYzSk5CQAAGNjFKSkBAAA50YUhIwIAEDmRgmJiAgAAMbGCQkICABBzo5JCRgQAEHMjhMTEBAAwciIElJQEADDmYxSUnAgAYOdFCZmYGABg5UUZOTgIAGHA=="
+            }
+          }
+        },
+        {
+          "src": "S02E38",
+          "start": 930.594,
+          "end": 997.578,
+          "desc": "73C · Every second counts",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:Kd5iZKjZbKKJSZcHIm1ZMk5mk5mmSlKU8mWWpySNcsWUT1WpK1lfCVNLqpqpVtMao0qhZVWFk4abbZuLZuqpjbnlk20TSq0q2SoaTN1rqlVZcNtTVuXLVNuhrSiGkLpqs73RSlrU180Uk1mxJUmto+2aqpnZiWJZSTLLtVaYiIpn2mi2UmpklZnbUoZNprdiRqjZkSSL+dWqSLVel1s8oxzslk1LtZdanSYsxtWSmbTamKHlOKSoldsOmRorU6YsUL1XlVOr8q1rTLUoi2q0UUzClOinLMBxb2jak7Ro9VbtOKLKtbN6xVpn600UJJkOFWqjNtPpVWgtnLTC8VRSGq7yCYUo8u6uNvVHM/KrrlSlp0hy4tVicVeFIXDSqpSJ5Ji7a7eRlQSs1RLbEjU584VlTirlG1c5tyiqZUdUU5qTtW7JSTlOSrKDy2jlWlqq0tan+tKpU16FXRzVCrhkVeKU0aSqqp2HbnyVqLllTzWsIn6+rQxGyUc+Tw8A",
+              "v": "v1:6HhzYvDw8OToeHNi8PDw5Oh4c3Lw8PDk6HhzYvDw8OSuzZ+fna2l1Uvf30+tpZuPHh4WLCwGAyQPLS1fW01J0Sw1NjY2Nk4e142tqbNr48sdVR2VjY2t9Uvfmw9FzSupLAYeFg4MKSAvS5vbXy2lEQ4fHh4uJFYeyZ+fnS0lc8+Xc3PhYFhRc5PR+fCwqbmo09H58PChuajT0fnw8KG5qNPR+fDwobmo09H58PChuajT0fnw8KG5qNPR+fDwobmo09H58PChuajT0fnw8KG5qJOz8+Hg6ZHhl3Nz4WBoUXOXc3PhYGhRc5dzc+FgaFFzl3Nz4WBoUXOXc3PhYGhRcw=="
+            },
+            "end": {
+              "a": "a1:JqrpK1L7MbNSpUZY2zeM1KUqrxnK0KEqw6TBalWxPFzRm1FpiSSUqnKapduirN1Nlq1VEohUstnqs7xI6lXPjLWys0ORKVSkgypMtLaJ3VLtLQXojZSxSyoV1GZYXGuxz2O1qTOWxr9ZNMRzKLqrnPRPSq2tpKI9W10szMpRRmlinJoZzs3WcqY7VWU3ruSq6mZPYqTiZKTNmdbNWyVcRGg9STLSkjPaGsqoatIksXhu1SVRNNGqTrKZQjbYrxE7FotUm1Ytlti1IitcqMV6xaCfa3SGlp5KpY2eJqUlNTTXhKJ62YjrfS0lrcWo1GvJnqGKTUzqyOJM2YVCzQkMzUUmVJlmmtqbLkYqafs1SrF22w6jlWkkqhdalJpqsSovTVarFSpecza1YyqhKypUpKdkoiLNVRpF6i1i5LZewi0WyXSqThS2jPZCrYopTsU1ad2q4k6VEtHBI1sNVGZMs0qjrXPS5OlOiapZRMw1tIlaJN0q2b15qlHJM0oA",
+              "v": "v1:/87tZWVmdjb/zu1lZWZ2Nv/O7WVlZnY2/87tZWVmdjb/zu1lZWZ2Nv/O7WVlZnY2/87tZWVmdjb/zu1lZWZ2Nv/O7WVlZnY2/87tZWVmdjb/zu1lZWZ2Nv/O7WVlZnY2/87tZWVmdjb/zu1lZWZ2Nv/O7WVlZnY2/87tZWVmdja52bh4dHRhYrnZuHh0ZGFiudm4eHRkYWK52bh4dGRhYrnYuHh0YGFi+di4eHRgYWL52Dh4dGBhYvnYOHx0YmFi+Zg4fHRiYQL5mTh8dGNhhtm5OHx0Y2GGWbk4fGRjYIZYuTh8YGNghti5OHxgY2CG2Lk4fGBjYIbYuXh8YGNghg=="
+            }
+          }
+        },
+        {
+          "src": "S02E38",
+          "start": 1079.785,
+          "end": 1266.18,
+          "desc": "73D · Shino has a fight to finish",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:spS6aqpGKtKrM7KlXmVa1lblYTW05KpIFLmp8Wl0telOy01SUKpGKSp11XKrZqjcro91ayllcSic7dTbZiVKZqNViuqcmraq5UlqqlVyvJXUZKlalWspdDmylRValedblFqbEos+q1R4kS6XcrXXHZK1sdJWZlUtam00CXTlKyrTSpReSYyaU5tRq9U7lOnrRzKSvESmMytZVU9NtQztblMy26rC1qHDZLKrXytxVoTeom4sVSlHUtS0qXcVDIpU6ridlVqje7rSqVVVbajVssk2VVl2KlkYubxbomg4ZdSrNlipWNbulhq50woYi9jMDBWXmYJWsVqKs4l3hSlUjCLlED9Oaflh6k1Wx1barFmKZVKa1Fbkm847qqrJFqSgRxZNEdSUaqWtmiW9qlKEnlnLX8xqM0a3RcnNgU6arsrBZ7i4RdqJ9jTksEkTlijxiCcuWGja4cbafekLjTTzlcvNOCpUGpqIeKjVOqZUjNWpzhCcrSXWichYy6UA",
+              "v": "v1:pjaycDRk5eOmtrKycGRg47OmNrJwNGThs6a2srJwZGAxs6Y2snA0YHOzpraysnBkcrGztjaycDRycbOmNrIwcDZzsaa2srJwMnKxs7Y2snCacnGzpjayMNJyc7OmtrIy8jJzs6a2srLyMnOzpraysvIyc7OmtrKy8jJzs6a2srKZjNrYzGxMVJmM2tjMbExUmYzq2MxsTFSZjOrYzGxMVJmM6tjMbExUmYzq2MxsTFSZjOrYzGxMVJmM6tjMbExUmYzq2MxsTFSZjOrYzGxMVJmM6tjMbExUmYzq2MxsTFSZjOrYzGxMVJmM6tjMbExUmYzq2MxsTFSZjOrYzGxMVA=="
+            },
+            "end": {
+              "a": "a1:ZXZ3JWu03mRVpWpmoTpCSJdsbKIlrDr5VI1qrNVnCUWNOKxMwZpnobu5G6vOpPsnSc1ZOUTRFQ5S6ZCq01wtSi2S9Jy51K0nXtqWpimoHOlrZUWVpHI9gZ8bYg5AnldXKqz0aqllMGY2iSQmuwnaaTdOVKtlZluc5qkayalOjrKJE0Y7NRJOzOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIS47IsMaGStNpjYjVtZvfpaw2eSNKaquQxjJWoxouZO1WatToyqTWbM3aoPK58rVMpFLs3W0W21Eqq6w2pstQtdHNUpmKVJ1WbQy1Wq2atKi1SitTMsiUl21u0tUq2rVKyZpKRLaLGY0rVNmnnlShuxrVqytmXZI0qU2WpU1S5clKrVsSZH1aqmTIUrVZw5apa9J2tOdK3DhlVJW4Ys1qRSyMYaWpqJDJUlNRa7IllW21bNstLymRJShqUmJKa3M0xLHSdpGJUmxLJrU6A",
+              "v": "v1:jMRkLMRMqMiMxASMBEzoyIzEBIwMTOjIjMQEjAxM6MiMxISMDEzoyIzEhIwMTOjIjMSEjAxM6MiMxISMDEzoyIzEhIwMTOjIjMSEjAxs6MiMxISMDGzoyIzEhIwMLOjIjMyEjAws7MnMxISMDCzsyMzEhIwMLOjIAEQAgEQAAEA4ULiYwKgIaChAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjEqJjoKES4mMyomOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQqChEuJjMqNCYKES4mMyo0JgoRLiYyKjYmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E39",
+          "start": 182.347,
+          "end": 336.209,
+          "desc": "74A · However small the opponent is",
+          "anchors": {
+            "start": {
+              "a": "a1:W5qzxeba3aVjqDHVqOokkNVq5Uo+hdpBHXSvGE5HDPjSppa1TYnlQxg6tmWlKkmk+q6rESlLVdTZO5pNfKsa0oiLS7ETBk7hm0me0sw2NrBEWtLdlSZO5qc2KPcTKa7F5MViNVUps0hGWDXwhCrlWyvc8i0aJ2IdWvLYhSVKpmt0S5QQvUtotE7Qa7tcuyK1UaWkunkWrRNxSu1prLKapVOinRTaiU6Rtbpj4JqxHFrFu7tScjO8ug+WaLE2tLZ1SdM5auWarW1WuxXbMJ1lpKltK6tiyW9mj2VnTlpeZs74MfYycrKuzGTFTJCnNrvVbc9pSzSqTLGEmM1bU8rEmuI0jV0qSmVEphq1TZ03XYqLOmSVNVhmqI1E05VJK6c3qNhGTrk0q8llM3yfK0YayUhSrTaqkfRl3Rk7FWKlUpubRIuakrJwKzmnM2BTZWk2R2NPm1qMtitS5xGmzZbq05bStOmxRWWaV7Ga2zRpG8JJlOFttrstcqLE6O5A",
+              "v": "v1:amvpY8nj4fBaW9lb8fPx4Hrb+VvR08Hg8mNxc/Hj8eDFZehK2pqEtMVlqEramoS0RcWoSpqepLTFqEqanqS0tarSmoyktLXL0pqMpLStymiahLS0i8pxM4S0tI/KcTOWlrXLSjOTlo40nAlNR00sHsfj2dEZS8eSU2FpaIktQ1t1LGxK5qajvFVNTMLGboK8UklM1sZOhnpqWdiUzExGeOpbmJSMzQV4oJuZrI2dDfTUsrEtmZ2s8NS2MSmZm4rwVDYxGRk7G/HpZGNbGztb6alsY1MzMxbhqGxiEzN2NuKSSGa3Nna20lPIxqZmZrTCU9jEJmZsKMYlkMRmbOxtpA=="
+            },
+            "end": {
+              "a": "a1:FKRaqqYpUqK8R2Kuq1lTYZUUVdrbi5SqqZStKy8km5muauitRWlTY5KY1NVme3gqOrRUmawlZltVGpVoha8ta7LtKrSpZcpVaqzVTRSzYYlGqqVLmq5dVZm3STUrM2bSrGknZtNpUm7FpVvM2ilKd5StGmanLcZxz2lVxWLMo2puLDtcqUhkVLM2Vk6zUisYrV2TKjTUmbxS7GqxlNbE5FhMtN08lXWmenyOyS3diaSbNw8U0dlCWozpI6zUiS7qWtWMRzVKtRlNdpRmp3dtnetcrsuiTaZZmYNeqjZjQ41TJs229SZGqRtG9G1abijMixb2cIlYtplZk7FtY2M3m1DcpSkWrnrGVqUkre9J4WVT3IFy6txq6DBj4TTaIUK80V+OIeMnWnEixVy27ukqkwW9UjetOda1VTnbqGu5d5U1bzItoSram2DhnEdWQeUa02QubMjaoFhh1lJN80aKlUo0TWabqG7NMzLuZsr2LZjvglUs2OVWr2vbx/YA",
+              "v": "v1:mx8ePmW2NzcbHz49ZzY3Nx8ePm2mNjc3Hx4+ZbY2NzcfPj9lNjc3Nx8+bec2Nzd3Hj5ltjY3N3cePmW2Njc3dz4u5TY3Nzd3Pm23Njc3d3c+Zbc2Nzd3dz5ltzY3N3d3PmW3Njc3d3c+Zbc2Nzd3dz5ltzY3N3d3PmW3Njc3d3cOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw=="
+            }
+          }
+        },
+        {
+          "src": "S02E39",
+          "start": 342.173,
+          "end": 704.493,
+          "desc": "74B · The same eyes",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:MnS3knxNix5kkKM2Vd0k2VKVKlZ2rLqWuZNtStb3Jto3re+0TFXodXYeGZ2yaNyiTWoFxRllBD8c8I7YI0zWaarGiZV3LmDsr2JczNwPpqOOTEqyfoy61PV1aNbVNk6bLqJqSpVppWbFstVmVMljuass2pWr6VKRWjdKRbWAZJSkqqXMyRiMWamvbQW3ZJkdSoxdZl01qedYmNxpWqTK6ZEqkZSUatWs2YqpmziFtk40jxmZWytpHap3VNKxCpqa07lWzLaJep/VGLNqsPs0ntGOspU605c3qxA1TWanFVwqjcO9aMpZMWmKlUlNSxVpGZJdJWZWyUl7D1IlWGRm7kkDmkiXTB43RWqZtFZUoinTuKpVGWZGhmNKkduWlio3LrcyTNTXWSVdY1UWyV6qSpVaWjZpvFuFd1mKtlRGMxpVSerbdVqtbLLC69zEVmLXRpV27Tis7K4wz269NUlEqlzmsplVsVRONRLcxKkqpbqs9R2hgl1SWWpKSJ6A",
+              "v": "v1:DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3NzcOJbeysjc3Nw4lt7KyNzc3DiW3srI3Nzejw0/LDw4HB4PDT8uPDgcHg8NPz4eOBwejw0/Pjw4PF6PHS8+PDgcPo9NLy48PBw+D00vLjw4DD5PTT8sPDgMPg8NPyw8OBw+Dw0/LDy4HB2ZsXlpbfX07Znxccnt9fTtmfFxycz11PUZ8HDIxNXU9RHy8sjM0tT1E/Lywt7S0NQ=="
+            },
+            "end": {
+              "a": "a1:latpVjJy1Nq2sKlQ0pVzMqKTMsx4vKRqOxRg6rTUG6VGlzMqSS9uLtTW1rEXFtJzRnbstq256ZBN0uYkTc1JzMm62tNjbspRaOjdlJaz0rSVqV1MqKU0qIlVItviSo9rFRXatWISapXXVanq1Sy3p1Vpqy1Y0ZttoaKqZ5JCzPDoVpVxcDSVduppTiSjkrUsaDRWStpKe5U2StTsJki21hTUpt0NUlSMtKOsrd1o6zODrTS31Uqa1tOZkXc9piKQ9qCRXatpKeYwVHVbrolRyttlFuqSUcHpmtOyyiVhZyVZWpGlTPEyem1K1tyaStg9NlZJsG1MhVNbmya6lNs1TU9ztbLXGC35KpFqyHmUlIYqrB6p1d6jzatW0U1VLJmBcsuRpKzqi2uRUbGRq2YOWyp2pZmze2VX1tpWJnsSltpKpa3VK0kjtKGRlXLKrTOabYzJWao8aVmy6Jbl2uUTrNo7Vp1mLIxh10qtUqeNdWHUtbKTa515amrVCSoA",
+              "v": "v1:sNnp09SyMrO4menT1LIzs6iZ69PUsjOzuLnp09SyM7O4uevT1LIzs7i569PUsjOzsmBgcWFZSOKyYGBx4VlI4rJoYHHhWUjismhgceFZSOKyYGBx4VlI4rJgYHHhWUjismBgceFZSOKyYGBxYVlI4rJgYHFhWUjismBgcWFZSOK0tuqWHkrq4ra26pYeSuriNrbqlh5K6uI2tuqWHkrq4jay6pYeSuviNrLqlh5K6+I2ouqWHk7r4jai6pYeTuviNqLqlh5O6+I2ouqWHk7r4zaq6pYeTunjMqrqlh5MyeMyquqWHkzJ4zKq6pYeTMnjMqrqlh5M7eMy6uqWnkzt4w=="
+            }
+          }
+        },
+        {
+          "src": "S02E39",
+          "start": 796.21,
+          "end": 1169.124,
+          "desc": "74C · Insects and a puppet",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:ambnaoh2VZXV11Zs5LVXKbNrqgNiV5kqvk0zm3Lq6qG6xRRLWZdj1LU2ZOurYxTp10olrNbUFUupiWilJSL1aw1LW0jY6kt2pvFWrtqp0m2Tq2SbLU9lTNZZEVHMq1aWTMGloqyp4kutpFWtsVvU+lO7TK6VUbDWrLaK1SRZbZVu9Kktyq5tElmqbI1VSl5Eqa4ZMpk3bJJUom7XUWYRbY2UjbdXTK4ma1rdqkkmno9WXFLdXHI4ZJX0pYj1zmpJInOkz0JalUie3VGqlKaqHd6s2aUzV7GVSsypRqg5sbKJGdYtXHZjTZgVsNaqSyo+cs9Q9SZlVtFXDLaMuC8tluSikYsllUdnVKdh8cuVTMbCtPQmWamZqsmkyzTVZp2zbKLbatq8ipjNe21VMS5Rqlw0XrMEuytWYnKn7QZY6lLqGHV1qdo0zKamEttOzVEvTMg1ZQ7S1IGqOJ0NYpGAdLSNJ5+NcF2d3lTRQy0tyXbOWhqMqmzLUYlslZaA",
+              "v": "v1:mIyYSEpkvsyYjJhISmS+zMHgxIjCgIiCweDEwMKAgILB4MTAwoCAgsHgxMDCgICCweDEwMKAgILB4MTAwoCAgsHAxMDCgJCCwcDEwMKAkILBwMTAwoCQgsHAxMDCgJCCwcDEwMKAkILBwMTAwoCQgsHAxMDCgJCCwcDEwMKAkILmxsXMzMvKgcTGzczOy8mBxMbJjI6LmYHEzMmMjpuZgcTMi4iMm5WBxIyKiJyTlYHMjIqInpOVI4yMipiclpUDjIyaGBwWNwOIjJoYHBY2Q4icEhgcNjJDiJgSGBw2MkOIGBYQPDYyQxgYFhA4JipHGBgUMDwmKkcZGDQwOC5qRw=="
+            },
+            "end": {
+              "a": "a1:hCiVXkyGrm9smK5Mlo0V1sU1uWkWNSoLTExqmbdRAzJXKo6cRqxiOFSlO0elh2FEhz7sm15N4ZI9xffHVZNkvCmSiun0yLLTrSkRlaZYStYilSVLybUiyuK0nTuyVlErE1TcqZl0vbMrEjVpT106bQkeXpVqEVuKqyxbpg2aWrFxLkotMWpIkLlqNqnlY7rNVJSbcptMmupyQrUtSqSVWbJZDwSqmqt4nTN1WaWqVLZTTak2c4fiVqemKs1ZrmrtCj1RyVpKqZFLqtjZudSWcTVi4aTXS1SrStXGSV1lqsaxO1aUhNjsqRhFu5onJU07ZTVKlZ1WSq2jrOqk2yuqT8VZd1yVJ1dSHiNWmqSUyVql5SMSt5tprorVbnJdNStSNLItZudStjtWuyM2Jk3tlSVOnajrKp1b7tVtGJJFatKxNOTZyckvGyjyrtUieuTL0htdVTWqdyqkSg8UsqtVDSllQ6WJlRcGi8NLdJmZ4+JrRGbKEauMlLR2VtVA",
+              "v": "v1:/Kk5lYePq9n8qTmVh4+r2fypOZWHj6vZ/Kk5lYePq9n8qTmVh4+r2fypOZWHj6vZ/Kk5lYePq9n8qTmVh4+r2aCyuqCwcGy0oLay4rBwbLSwtpLqsHAktLC2kuqwcCS0sLaS6rBwJLSwtpLqsHAktLC2kuqwcCS0sLaS6rBwJLRwqoyZmZH4YHivjJmdk/hweK+MmZ2T+HB4r4yZnZP4cHivjJmdk/hweK+MmZ2T+HB4r4yZnZP4cHivjJmdk/hweK+MmZ2T+HB4r4yZnZP4cHivjJmdk/hweK+MmZ2T+HB4r4yZnZP4cHivjJmdk/hweK+MmZ2T+HB4r4yZnZP4cA=="
+            }
+          }
+        },
+        {
+          "src": "S02E39",
+          "start": 1191.98,
+          "end": 1265.345,
+          "desc": "74D · What Gaara turns into",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:ejKnVKj1yVWqWYuS4nWlqsu7Vt1ZlzZkMKJVlq1NHJcs6hw2rGXa6cWrneeXNNWaWlzlZIt1y4yLlpwx9qHZSNTtQ6aLKaFhmRoiZNGlssjJclKXYSKkLWytW1mv3Zm6ZtypR1KtKKGLVmRPDiXdcEZM2qpp2bUsr3/wRFVc2MGJT7NjkjKObIQ4moybXLGwslX4ZYnEloks2ZhsJpmZL6WKprRKlnUNStWrF7KUyzGSZUqQ8jEjbyHqRkNUtLiSZK1hV2S6rOEdtVNFYjaYla5S56ojWqZVVdi87LN3GhT1Vi5sOOkyfK+wQqdlXgRWLGrgkPBTFMbJ504lLzxmmebdoW4tacNORZq0ierPFUzS9M6NbJxVDqaNEsxFTt2vTuaJVTT6RlWqSoTduhUKJRIdZ+XKtSptUy2DlDdKliNpaG2oyauw0acyWppNblGVPXJ1qp2CyWa1TxKmRTQvtUuHrF8xtw1cINrZpqzG1CtNWrW1tlMMtO7qzqtA",
+              "v": "v1:McnJgaY4OBoxyciBJjg4GjHJyIEmODgaMcnIgSY4OBoxyciBJjg4GjHJiIEmODgaccmIgSY4OBpxyYiBJzg4GnHJiIEnODgaccmIgSc4OBpxyYiBJzg4GnnJiIEnODgaecmIgSc4ODp5yYiBJzgoOnnJiIEnOCg6YYGAASU4KBruy206PBxazO7LbTo8HFrMMh0eD8eHsvEmgpKxMOzs3AJCkzE05u7dAoORELSm7tyDg5EQsKbu3IODURCwpu7cA4FRkLCm7twDQVGQkrbu/ANBUZCStu78A4FRkLq2/vwBCVGQuqb+/AEJUZiqp9b+aOroljVzeXls6viWNXN5eQ=="
+            },
+            "end": {
+              "a": "a1:syZEpSo28pqOFXwqbiq5LWzFVvjLDG412o1KaqOM1UrRRtRKxoSrjKt3aGTu3GXJtQsfLp5qTtM5SS7ViN01U7Spa6lvKYybabJFSrlcU00YptuW9plrzXUrHFSxUjPWS1m7c0YqdPYWrtexrq5zRWylpEtqHMzGlqz1qrNSUZzEVSmjDVWzMzyqatLVOtMJqouOpFGVoRhRmVJYxWtTpQyaqqrG1a6UsaWNDKsa6ZtHwbutU42StVijIjVpZufpag1OSNaaquQxjJWoxpKZO1ScpRIyqTG7NXaoJO54rVMZNKs3W2SmlFqqaQ2pstQtdHNUJkSVK1WbSi1Wq2asai1SitTMuiQly1G2tUq2rdKSVpKRLaLUY0rVNSXnlShsxrVq2tmTZY0qWi2pU1S5clKrVsSZH1aqmTIUrVZ45apa9N2tOZKzDplVJW60uxOVWyMZa2pMJjJ0lJwM5IllzWVTMspJymRJSBpUmJKW3MkxLHSNtOaUmZrJrU6A",
+              "v": "v1:0fFxcXBw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8HBw8PDw8PBwMHBwcHBwcDA4ULiYwKgIaChAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJjoKES4mMyomOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQqChEuJjMqNCYKES4mMyo0JgoRLiYyKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E40",
+          "start": 91.047,
+          "end": 101.558,
+          "desc": "75A · Come out",
+          "anchors": {
+            "start": {
+              "a": "a1:mTMq56ojZmzRkNZs9VFlHKJqpAmGxFXKurMCdWrKZKzqzVxxq9UVJgtfKlzUsXpWuZNy1+22OYH3rhhzAgzLJ4l8ebdGI/HFb8XcjplY41kajvLpiVrcmVOStMkwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmzK3LZbkWqfRKJsVq2Xxpqkjf01VKVMm3NdTamOqStazbcSU41bkXWWvMIGOzLKdbkzZUjnOTKtUmwpNOk055llcys2Mo3qJK6qL3GTZYqqWKVlR+IZDEWVUpciqdgmq0zqSaRnYXiRay7M5GlmxZiWN1UNRZcqZWsVtDh6lq1nlriSpk1N1TFKRaU1zHfKpmE21K1Ii0k7Ydmq8CZbN1SS3rBRXTx23WlqNNClSbLLKKq6lA",
+              "v": "v1:sGBgMICIgICwoGA4gIiAgHDgwNCAiICAcODg2ICIgIBw4ODAwIiAgHDg4PDAiICAcODgwMSIgIBw4ODwwIiAgHDg4MDEiICA8ODg8MCIgIBw4ODAxIiAgPDg4PDAiICAcODgwMSIgIDw4ODwwIiAgHDg4MDEiICAcODg8MCIgIDR0OPE7vraIvHy48TM+NIi8ebjzMz40iZx5sHMzPjSJmjy48zO+NImYGLjzM760jboduHszPLWNPBmY+zc8ta1+GRhxNzy1qX4cmPE3PJWpfh2Y+Tc8naluHZh5NzycqWwN2PU3PJyqbC1YWTY8nKL+LJzZPjycov0szNk2PJySw=="
+            },
+            "end": {
+              "a": "a1:0V5JLsp0jaTWmaeEm1S2ayhorTFoZZFFV1RnWEs3S226pNaac1izsmKjVYTNxAKZZp19Z6SlutuuZ2VKp1ar0VyPcUtVHG5kS9JSuypXiy5K5NKy3JVzJR9CVzZyOKSjWxppnLJKpZ0R6KxzWpm3VKkUs21DItEC2rVRtBJpYZpzRYSIvLMNarnaJ3KMyR2Gyt0GW2Z36NKY461L11PuJkjUtpFW0ZvnMnWMrTVWg7nm4bWpSRMy0raPbT1FbVTVK20qXaLC40rGThJdWrt2ZLJSpquPGNl0va1S1VXTssmrHk6SksqxmTVF9aaW2oegOk22NgteipaJdZyZLQOWtJMlly2t6ZffKz1bR84skySvllkq1rKJ7RNtVbfbVqiR2RKtxiyYMHpNudoOWKN1zF4ZuUhWzFJyINzJiVTVxZM2qrQO3FqkpJg5tV0Flztl8KcYvybqTwMbRZH2fsVkfuTZk+F0ZpS1xi1Kyan+chorKt2KtGJVkheeUzOA",
+              "v": "v1:B4+PDyc3MyMHj48PJzczL4+Pjyc3MyMvj48PJzczIyOPjy8nNzMvI4+PJzczMy8rjw8nNzMjLyuPDyc3MyMrK48PJzczIyMrjw8nNzMjIyuPDyc3MyMjK48PJzczIyMrjyc3NycvIzePDyc3IysrM48PJzczMyOrjw8nNzMjIyuHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjqw=="
+            }
+          }
+        },
+        {
+          "src": "S02E40",
+          "start": 108.023,
+          "end": 1266.054,
+          "desc": "75B · One time too many",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:StbJmVRaDy42EnYcnNqmtIoxsnpVjXtTcWfRiabAqysjohtmXunAPjNIWtC25WV91y0Ilb3/ZRphCu0LmSsZwnYOKsLafEzYlV6lyRE20rpF3avOGs2JdtUeWxbyRJzEzibL3Jm8DaWZvVCVXz1pNEeypNg/i61J2S+gNG3WH1N8kqUpFo5oZIazjadqF7VW22+sNK2lF8lprYqlCbYDW7LC3VxdSbWZ9psQ+pOmVounHymPMG6qTaf5mldpw7lFBu2KSZbN2fmi5q5vonu269qA9QWBpX01jtKU8itZbKmGNrLU7bJbs0195md0hMEo1SBJqaOn5MveXktimXvV2KyS/LHK3WEaeY1NJQ255Lpol00x2nE2OClCX0tLrNEs5EXaSZmJXWbbLGzo1tiY2my04wxfjG1oTKcytuuO0M9OXshjm6RSpKy06uZQfNN9CmoqLtxLPSUc20zVRKSX0wpprBJonUVTrZItuKrHVRu2tUUmm50MAslTKxpA",
+              "v": "v1:h5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6uHn/i386Mjq4ef+LfzoyOrh5/4t/OjI6s5eXk83U1uezl5eT2dTW56OXl4PZ1dTnq5eXg9nd1eenl5eD2d3dxaefl4fZ3d3Np5+fh9nd3c2nnY+X09ndzW+Nj5dT2dnNb42Pl1Pb2c3vj4+XU5vby++Pj5dTm9vL74uLn1Oa28vri7ufV5Lby+uLvp5XltPD64++1leW1sfg=="
+            },
+            "end": {
+              "a": "a1:lTwpWXlFV5W0RStuXiqbaaUvK2MyRqxNQcTprGpqlO5KTOlkqc5RlrZknc0ybXC1qCZnWxtlSsq9KZ1GZTOyyXKVil2Vpa0pdlOlaU2toqpLSlK1aVYpWTWQk1S2lrOkTu3LlaqdHVlIXWysjL9UyWra0qpXi4rpqkw6tXJUtVtWURJLQyqstVmUcmWCsOtLTSpK5NUpdRFQVMiyVGrJmWYAAAAAAAAAAAAAAAAAAAAT85KucYETtNpjIjVtRrfJay0eCtaaquQxjJWqxwqZO1SepRoy2TnbM3aorGp0rVMRlLMnXRW21Eqqqz2pstUtdHNVJmKVK1WbSy1Wq2Z1am1amtRMuiSty1q0tVqmrVKyZpKRKaKUY8rVNmXjlShoTLRqmtm2ZI2qUW2pU1S5YtKrVsiZG1aqmXIUrVZw9apY9N2tOdqxHhnVJWSxkxOVayMZa2p8JDJUlJRS7IllL21TNslpymRJSBoUmJKa3M0xLHyppOaUmxLJjU6A",
+              "v": "v1:dNba2rx0mpt01travHSam3TW2tq8dJqbdNba2rx0mpt0ltravHSam3TW2tq8dBqbdJba2rx0Gpt01travHQam3TW2tq8NJqbdNba2rw0Gpt01travHSam3TW2tq8NJqbdNbS2rwkGpt0ltrSvHQamwQCAAIcIAKLAAAAAAAAAAA4ULiYwKgIaDhAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJjoKES4mMyomOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQqChEuJjMqNCYKES4mMyo0JgoRLiYyKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E41",
+          "start": 91.047,
+          "end": 99.973,
+          "desc": "76A · Just in time",
+          "anchors": {
+            "start": {
+              "a": "a1:mTMqo6wjZmzYkNZs+VFtVaJqpAnExFXKOrEGdWrKZKzqxVzhq1EVJitbKlzUsWpWuZNyU+W2GYHTrRhzAg3LJ5k4O7dnI/HFb2Xdjplc41kryrJsi8zfjFCbeI0wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAByN2qtbFmtm1LyN8NVSmytS5k1XulYqrMLqpNTEkzWKkMvURYkNyds72duntnOTypibNiyVZWZqmk2sk0pdmdYqUrbZKqe3LrTkVyVmWdLiDrVyrVZMUlk0Zcs2dkurhuqpdLcun1ZRLFmcqmXeNauVW847Vza6t3ZujKtuZKw1NlbttNlaTK3HCqSStXqZScxK9J0QsSqVWrVE1E04qYlUzpVSpPObNUlKp6ZplSV12jIzVKA",
+              "v": "v1:sGBgMICIgIAwoGA4gIiAgHDgwNCAiICAcODg2ICIgIBw4ODQwIiAgHDg4PDAiICAcODgwMSIgIBw4ODwwIiAgHDg4MDEiICA8ODg8MCIgIBw4ODAxIiAgPDg4PDAiICA8ODgwMSIgIDw4ODwwIiAgHDg4MDEiICAcODg8MCIgIAAJAQEICAAAayshNRmYmMHHCwEVGZiY0f8rCT0ZuJiRsKsBdHj42NGGCShHVk4ZFbpFp/dzMLjtB5/a/HEDQyJ5wcVNSbG353nBxU1JcbenOcPFTUmxtqc5wcVNyba1pznBxU3MmLtnMDgaGhlYWGnhIRqaGVlZafA6GhoZWFhJQ=="
+            },
+            "end": {
+              "a": "a1:yunFWVGTJMi1VG5VipMspUzcaaTFKth3ROpri0WsyxSW0kpadTVsVxHl6VqSWgs67quuNlrV1mTqtFXdQ0ZdombVXrHpyzqlC3L5I1SasvKSq9dq3aa9XFarKTKjdajlG0rNl1U1ejlNSnrUyzpbKUjajJtYDGWrM5bR14zVB95pWjkeSqTt7GqXSlObBrVO62bbicu2YuUypWSo6VrnVNQrdUrlZhhVcqnVTWKuulXcylV6rVpFUR0pnKyzVIqxrOLbo6pI1LRVWRw02VRUnNu2uJGbbMEutaSxpRstmFULSqVmWpeVyZSrtKlqZ1epGt67sSlaTFK0VrSOFRk61MidxrS9ZrWaXJrdrCe2MjFJxk2sjUvVtTE8zKciUQkUi0EbSU1yF06okWQGjNrozeDm9cqD5cjUGF4eN6yjwcz48tacJMzPYDtMH963HizO0nYPmJGqsrdxdLUl8M2pXAcHOiKCPBxtSpfrwm8dVM9MvMuh3L5Ryi5WStmA",
+              "v": "v1:I2dpw9HTkeFiZmFDW1MjYSJmYWNbUyNhImZhY0tTY2EiZmFjS0NjYSJmIWNLY2NhIiYhY2sjY3EiJiEjayNjMSI2MSMrIjMxIjYwIysiM7EyNjIjKyIzsbI2MiMrMhO5sjIyIyoyE7CSMjIjIpISuJKyMjMikhKYirIwNzKSEtiasjCQkJCS2JqyMJCQkJLYmrIwkJCQktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2A=="
+            }
+          }
+        },
+        {
+          "src": "S02E41",
+          "start": 105.979,
+          "end": 230.019,
+          "desc": "76B · Sakura stands in front of him",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:VSB0Zo8aQHjNroyfDm9WkD5cnUOFoedyxjwez48t6YJEzPYHJIHzy3nyzM0n8PmJGisbdxVLUj4M2pWBcGMiKCrBztSp9rwm8dVs/MvMuh3L5Rii5WStmbqN4IqNJWtdGZ0SmmWkTMiWqqKKRLRqYemM5FVFnZU81pMTWrSYSlSrhKm8o9WpX/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADVqy1KQytEujO8yU9IN3VSrbNi8sXHUyLlaRNTQxjY5q1mlVPVOqqIrSV3rbstqlVFVVsti10TiVxNi2yiCdGvlY6XkcqqFarbnS1rseMVVy1zoTNvULpTDrZhcqyeis3EmSUqUqVN6UhJs5pjlpctvFrTWzdWazq7aSjTtnbqpVeb1xdarSqaSaWKVMljq0lMkXHIxSnaSlW61UiUuWmZkZs6STq5olnq1VZEmkq0NLyZXEq+Ropdsz2FlnRXKEVVzaNNyac6oLk0qq1TKJijGVA",
+              "v": "v1:mrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSkthqiqpTszkyEJW1lTNr3IyIatrKmzfu5kbVLXJFm/PzkSlbKaJmOTkIlK2EWRMenARvxsZECY9PgbJxwqqGQxPAyarrxcPRifF0ZX3m4GiG+DsWPmu4tEM8zIqeFdzaIB8mxU8KL2YQD1MipweXk4iHKZFTA0vJRMMUSKmBpWQiYQ=="
+            },
+            "end": {
+              "a": "a1:pWzbIGYrIr1QeW5I01Rn1HUGmN0Y2o+nNL6KYPu5HozhY02ZHetzOgJ1hG6YX4wadVfgO2DDN6hF1o76bBGs2ypC7XkGXW1oarFW1apu4tlnVVpurMvW7Xm6Uq3Uxiaq5F5zprVKjSkWTN7OIm6IHdpXh9QkVUd3zMzPZ4O2FKrLFa5qUiVxJuStnrlDUycMUpmsT4y65nKp2K2aReFRXy8N24lpn+weNNJD0x1iXYeOibVNqZcDhslFxZOemC6vJcZ4lI2UrMWsxmFikaXpxsSlDNZ1ZUZfHXVNazy8OPLEadp5zdVLtk2M3mlRym0sVW44ynR7aHowGCJOfmQeYlx8NTx0+M1o1WoqCu9pqxbKTpLNBXAMOTFAcjB2UsryZsypn1Z0qVQfty5tDYK+fFqXHQ0ZtYw3oqtZFwN21LKHLNmaS6BjJmWXU10K+rFSM6ZojrbiZnUx2aVWycQwMmNzsblHBqnPXXZWu7UakybNZto/qjWp6LN1awrA",
+              "v": "v1:tGxsVFRWTgy0bGxUVFZODLRsbFRUVk4MZEZa6OxwsdBkRFro5PCx0GREWujk8LHQZERa6OTwsdBkRFro5PCx0IERcXByceHngRFxcHNx4eeBEXFwcnLj54ERcWBy8+PvgxFxYGPz48sSE3HxYWPz4xITMbHxYfLzEBFxseFxcfMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXETE2Hh4fFxcxMTYeHh8XFxExNh4eHxcXMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXETE2Hh4fFxcRMTYeHh8XFxExNh4eHxcXETE2Hh4fFxcQ=="
+            }
+          }
+        },
+        {
+          "src": "S02E41",
+          "start": 270.81,
+          "end": 1266.054,
+          "desc": "76C · A boy who couldn't be hurt, and the only person who was kind to him",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:kyVVk1V2tXbpa2VqudiM6tZ+GlKqSQnVjHSqU7TTNlhZ6WalprMoMWsc2XphU2UxWLCurMqFamKjXJitVQ0kNWd1OpiozO3ta2JYrbWVRNVkanJjim3M7U1VYnY7NsdsjLlornZnD3WqSN26SarWpOypUa0J19r6smy5TK1KyTqUvT4V0a5IbGWqXZpXp0VJjvZhTJTU+0KsWYD2Y9Kq50flpVGctFu21vlFRWrFJY9JamzqqptuUU77UNzWUZWzUq4tFCqNmbmjNzbH06bTLZmhvaHkum0UR2nVXEix7ZTqss1Yyu8prUjazlJLnrXYnWrcWGqO1dUQrZpaqoNZzKmZjSl21HTqEs0qvFtkaq59i1u7UT6WslVKW661KJOOOSpNtIFSVJtpBzQZjT1rUw62WdoKMYbRWqnOLqmdVXqUSplY1U2pErLUp1Sk3UvLaiUyiaWFSuS005yOtc3ps1dZbLFojuxJ8l40mbEensla2mIWqss6xJmaVfaA",
+              "v": "v1:ZuNiYuTMzCZm42Ji5MzMJmbjYmLkzMwmZuNiYuTMzCZm42Ji5MzMJmbjYmLkzMwmZuNiYuTMzCZm42Ji5MzMJmbjYmLkzMwmZuNiYuTMzCZm42Ji5MzMJmbjYmLkzMwmZuNiYuTMzCZm42Ji5MzMJmbjYmLkzMwmZuNiYuTMzCabjk6XO9PGxpuOTpc708bmm45OlzvTxuabjs6XO9PG5puOzpc708bmm45OlzvTxuabjs6XO9PG5puOzpc708bmm47OlzvTxuabjs6XO9PG5nFgUPLyw6fjcWBQ8vLDp+NxYFDy8sOn43FgUPLyw6fjcWBQ8vLDp+NxYFDy8sOn4w=="
+            },
+            "end": {
+              "a": "a1:c1mmF14XWbUmtrLSb2qTbBG7bUlU9dWSnu6Uss1qpjm3WeVkozQrVuY6ONMqRXNdMpVVV4pTRaqdtI1rVadqkrbJSthKQtKVNIlm1Ny+9vOoNZfKwrWrNqqlqyzstXIs2ehNI1nWRVaK1q2eqTW40ulU1qVJR1smaJTa7dVS0LSXF2yipnqs3LHOq5qU5FMarSmIoWqmqMsSlVuJ2RzlalBStasS2LGrVmWwAAAAAA4y0zJDM6GDtFpDIiVpczfIawrOy9KSSuSxiJW0wauZO1WNNTIyqTHLMXasOjJ+7VMZlLtKT3W21kqqyw2pttUtcHNUplKVZI0L2y1Wqna8ai1SzNZMuqU16dm2tcq2rVqqV56RJSDFI0rVNyVnlSpuxrVqStq7YI0qU22pU1SpWlCiFsLRPVasmTJUrVZw5apaZNWtWZK3Cpl1JWa4MxuSWyUcK2pqZjJUlNRKZIllWWVbFshOyqZtqJoUiJKazMkxLX2VJmJUmRPJ7W4A",
+              "v": "v1:zoaGhpispKTOhoaGmKykpM6GhoaYrKSkzoaGhpispKTOhoaGkKykpM6GhoaQrKSkzoaGhpCspKTOjoaGkKykpM6OhoaQrKSkzI6GhpCspKTMjoaGkKykpMyOhoaQrKSkxIaGhpCspKTAgoKGkIykpAAAAAAAAAAAAAAAAAAAAAA4ULiYwKgIaChAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjEqJjoKES4mMyomOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQiChEuJjMqNCYKES4mMyo0JgoRLiYzKjQmA=="
+            }
+          },
+          "audio": {
+            "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E42",
+          "start": 91.047,
+          "end": 127.417,
+          "desc": "77A · All up to him",
+          "anchors": {
+            "start": {
+              "a": "a1:m3EoR64jZmzRkNZs+VFFFKJqpA3MxFXKO7GGdWrGZKxpxVThq1FVJmtbKlzUsSpWu5NyVu22GYHTrRh3Ig3LJ4m8O7dnI7HFb80ZDoles3Ep1vLblYzciTYrSo0wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkzE4bdNnYtTKuJN5qtpycvalVTSk7WUypCiWuiG5IspekWtlxZdRCzK1LFpSKFqhselVLZTj0VZR6S7qry25ctRuhU/AcWMF6tSqS8H2wQ1thNmuNqfwDFnVSugQ5yUlsyOsqlSqvQkrK7V6Jj1lXa3RUdJ/aaRiq7kcS0liRhWuMcFclSpRbq0rlKJcEidqmi2M29m2+qLHUzLPbJWdJ5xYrbOUwwVVK+GPKyOXmRLOxw26A",
+              "v": "v1:sGBgMICIgICwoGA4gIiAgHDgwNCAiICAcODg2ICIgIBw4ODQwIiAgHDg4PDAiICAcODgwMSIgIBw4ODwwIiAgHDg4MDEiICA8ODg8MCIgIBw4ODAxIiAgPDg4PDAiICAcODgwMSIgIDw4ODwwIiAgHDg4MDEiICAcODg8MCIgIBxcvHxsDHQ03FycvGwMDDacXNy8fCwMNBxcXJx8bAwkDFxc3Lx8LAxMXFxcvHxsDExcXFycvGwMLExcXNy8fCwtTFxcXJx8bC1MTFxc3Lx8OW1MXFxcvHx5bUxcXFycvEzsOW1MXFxcuUzMzPw5bUxZVczM7DptTFpVTMzsejltQ=="
+            },
+            "end": {
+              "a": "a1:2tmTlezVMpK8cbo5MShOKufGBDXVLzqXZia8ZU2MzyipUnclDVqKNptaZlZpJsm09yZKNVjqRyDqtuJS1hW4cbO0ciFkqY+ZBamxOzJaSRvNMmVOozsygc0TozaqrHk7Mn8eRX5FdWzcMbpj1JmqdbdWixvUaRmZM6kuN7ZsllcjStE7ZdaWSqaLJmS3Ak2ldLVlikbtSyNTVq9SatxtWtd7ttVHL2TVFYrTGydG3UNdKqiuRi4SrYztnVcqgscMplwlyRqc1ULTnRUsaeaza9bU5dqWS1xtolK0utuSajqWRS23lSahUrlSrOqaq7cU1rUcbVlJV0ejlu0rygs6UrOj5jyNwjeaXcO2JSuMCXMkttD05WvSr06TJaSzLOfAsGZMsinW8Yljva7nm48YWOtUiClVS3HbNNpWoV+cZodQ0EqWpSuRVqVptIrNYeGJAdVhTy1XYBy52urkcmbHrKmLkq7kRiZpps2JTJNFlOJxNWUJ4My0vBFLO2hA",
+              "v": "v1:TelqEnGysjDF6lITcbKyMOHCUjFz8jIw4tISsXNyMjD//vzoyIyIAP/+/OjIjIgA//786MiMiAD//v7oyIyIAP/+/ujIjIgA//7+6MiMiAD//v7oyIyIAP/+/OjIjIgA//7+6MiMiAD//v7oyIyIAP/+/OjIjIgA//786MiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAA=="
+            }
+          }
+        },
+        {
+          "src": "S02E42",
+          "start": 133.381,
+          "end": 256.421,
+          "desc": "77B · Fight for yourself",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:GgyYlgfa7jG8s7XMp2kil1S2nbNMr2oSqoNqVR1iqfhCuR1CVI947dwePJBddhzyNXaF452qrkcmLHpcmBma7URzZlZumNTNNFluIpJeWJQM7UqhJJm2lZc9aU0UbkWRHZizm1wrqsbbNVOtnPpNV8y0qoy2aSqSiYhk1aVtVtldbpSVZqrGUKxEi9WmTOW1azmubVOgZubb0q4s7RatXlJ22KVFLEUqzYUat5VtHWZr1MpqnUqbq41q1KSSbc0S0UuDXSVtkmRbNRxw5qZqabRMUeqPPGUt1wo6OvQXtON7SelXCjSLl6wMsppbKrYhsZxJXGdXM0qiqTG0UWNzwTrVdVJiZKs2iYjJ2xsSNq4TpaxO3GKjEhSpkSVqUswZdr2mm7pqR7V3Wlaqk2sUyNi2olT3XqHbq9sYoY6ktYFL2XlTDSTNZa1qsurKsuduwo1iYdNSdSZExKXpBVsZrK016S54SU7yZFytG1nMkuuudzyvZj1UzRdpKSuA",
+              "v": "v1:H/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiAAf/uTo6IyIAB/+5OjojIgAH/7k6OiMiADwOTmSnNpYTPA5OZKc2lhM8Dk5kpzaWEzwOTmSnNpYTPA5OZKc2lhM8Dk5kpzaWEzwOTmSnNpYTPA5OZKc2lhM8Dk5kpzaWEzwOTmSnNpYTPA5OZKc2lhM8Dk5kpzaWEzwOTmSnNpYTPA5OZKc2lhMBxJ7XXzD2emXOk0PA9n58Q=="
+            },
+            "end": {
+              "a": "a1:ZeyduXVosnpk6ujMzVkSTR4eSt6Q8K0bqqOvOrhVfH9Lw1F4bhWOuqnbm0HFpGYjZhtgmheO9OgwUj21ecW7Q7xTSqWKabiNUvZWvpxtbN1xrj7mqWuMGJRKvSg0+paaeWvkK11WlRshcQZOtkPGjCln2BtMUa3w5sVTVFz1hCtI/ctLIm8aLbVWTDzUom6SMYnk6l+YjZRVHxmaM9kZOzkq24OaczmLlhFSsJHs07qY3qV4lVUmSpRVnYyaJtIvaVWuZZXSkxzXTlONgs+LNZ+g6taSkcPMwNGNTF6ho7qQjRZsys3nGNGVMMuy51xK5NygrPWJ2aBZUn5WZNi0vGTaGlZk7Uy9LYp2lrJODMsuVWz7ttkosc1LkLVS3MYzTSnymHq6VuUhtSs4r4rW1qRLGe0V6VQ00uHoVtppTmqwJbbYRqVPWtJlDZrjki86gMCJenUx8TbSDjjhFqMkYfMtl21sW5UzVAlWi6JSSphrUq3tKSbXU10Wzo6A",
+              "v": "v1:s+OLK2OGGGCz45srY4YccLPjmytjhhxws+ObK2OGHHCw4MDpuVimmLDgwOm5WKaYsODA6blYppiw4MDpuVimmLDgwOm5WKaYsODA6blYppiw4MDpuVimmLDgwOm5WKaYsODA6blYppiw4MDpuVimmLDgwOm5WKaYsODA6blYppg5OVFDIzM3ljExUUElNzeXMTFRQSUnN5czM3NDJSc3lzIzc0MnJyePMjNjQycnJ40yMmNDJycnjSY2ZkcmJy+PhDZmRiYnL4+FJGZGJm8vD4UlZkYGbi8PhSVkRg5uLh+NLWREDE4uH4spbEwMTi4fiytsTAxMPh+LC21MDEw+Hw=="
+            }
+          }
+        },
+        {
+          "src": "S02E42",
+          "start": 276.441,
+          "end": 544.834,
+          "desc": "77C · What his name means",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:RMW1GK1Fmmkclo7KdakqqxT7epZN0ulTUZ0NnaavNJ5alrobYpraNzhHtbwOE21Zcg8zcb1AJmLKOGTjq3HCnjzfWhVQcoy2LNcIy0SqqjOdrhjoVtlUrXipoMMSDjlftWoPNr3xrQ6SsSpcmytKVFY1ZpGgo6NdB1TqWKkJrWehSWHd8vFT0zLUMSe7qHHmOWlE5eyKwmaK6tU4emRtjFLFVWuJLzJlFVWamIlJTTIbKJNKt6nZSpUCykzTn0hRk7KrpYWGN5/POy85OVZY0mxRl4XEldNljJkLi6sYrFUma9HQqrUrvUrCLDZw1cUKUY0xx08mMyLTXB3rWNkjklsysrcOU6dtahyzRDUS1rcmQ0XDPkxKlzZpbLGjZkaapLMrnRVIcmb1BS8LkTYI9haoL3luVZsurDcfPk6VRizcVGlvqlbsup8cbsR6TFy/cZWlqvbXZo81E7CcQawuYE0OOqqdhip5QjILzxfVVjt2Nb0c8OxQZLczM3hA",
+              "v": "v1:Y2dnMzMzMwtjZ3czMzMzC2NndzMzMzMLY2d3MzMzMwtjZ2czMzMzC2NndzMzMzMLY2d3MzMzMwtjZ2czMzMzC2NndzMzMzMLY2dnMzMzMwtjZ3czMzMzC2NnZzMzMzMLY2dnMzMzMwtjZ2czMzMzC2NndzMzMzMLY2d3MzMzMwtg2JgyZITAZGDIiBIwxGBkYNhAGICkYGRg2EAYgKRgZGLIiBIwxGBkYtiYMmSEwGRi2JgyZITAZGLYmDJkhMBkYtiYMmSEwGRg6MmQIKTAZGDImDJkhMBkYtiYMmSEwGRi2JgyZITAZGLYmDJkhMBkYtiYMmSEwGRi2JgyZITAZA=="
+            },
+            "end": {
+              "a": "a1:q3C4kOMmg+cr5ma7FbUurfRHWGaLUwcNS52hWh51m1ujhtOLOpeGNFKZWHbVxbow7YqjGishLk0nHGm90p9R0xQGdg7JHATMXfKbThzNNTY8TpglasmMKythpXNObonT1jFc0LOf2qkxcxup8iBzPFdzO1u1SCZ2c2pzo3DVDlNmk6NyVOhkysTLYbkzUkTK7dy60n9HuOaM+MtZGDLyraq1NZ1alZp6HORrC3kjcGkW04Vna1JS8sk6tDXsKNPg7rT5lKNyZVC5bpVKqyqbMyrLOWHmxjMVg5NOZEqqceZlN0xzZm5VZzhmSOnHUnryrWOct5wgPrxxPUD5WHFtY4cmW7JLEmx2yIPm2Nxk2bNq9WTgxNUi0cOLUasXDx7VVhgxOitjo0bSVIePO9bbR2ZsAaxq6RlN0uJuQ7B2GFM63bw9J3My0xtiZmlbmVOqsrdSM+VS04xXyjKdq2YsNRVGiFHVqzEzq4uj6U1SptPnM3TQ5uoXKODM9npA",
+              "v": "v1:+trY2NnxtZf62tjY2fm1tvra2tjJ+bG2+trY2MnZsbL62tjYyMiws/jY2NjIyLCy+NnJyMjIsLL52cnIyMiwsv3ZyczIyLiy/d3NzcjI+LL9yc3NyMjosv3NzczMzOiw/c3NzMzM6LD9zMzMzMzoMPzMzMzMzOg4/MzMzMzM7Dk+ExmbpLk5GT8VCYuUnTkIF5GJi9TdHAyXmYiJ0lwcDJ+Kjc1KXpwEi8jExWrujobLzMTE6a6Ohs/Exmblr44GzcViYrW3TkNF5mJi9fdHQ2Xm4qL010cDZ+Ljs9LXRwPn4uHx0tcno+bi8fHa06ehorLx0drTo6GisvHR2tODoQ=="
+            }
+          }
+        },
+        {
+          "src": "S02E42",
+          "start": 572.32,
+          "end": 1263.886,
+          "desc": "77D · Why does he hesitate? The hero knows that loneliness",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:krMXRx1KXO1eGbS6mli1WNnKuhojY5adOtWJFzhTczK27Rz0xKUatGjNLi2MpclINplRkpH7J251Tkaqh7Xw5LNHIsNcZM20PK3ziSjjjw6ZHxkcOLIMXMecqombpx2VVlxPmaibmWPNPOMHx52Jkx8GZqzy8s5pWdljzMIz0PXGUQqh65zguLKnOLPha1clPan1ty0YmsJpSjF9RerVi0zIm+tWm+jGqrJfz1RKpZqtStUadOqq1ZbLStWo0ijZFqjkUtoLUdCci5JGlLgVInl9WicW8b69O3biLRc2trWGzTpkqWmTVjIodS4ablUrZj4ldkiNnlLy0zGzNwTVJmVeEeWbm55ihSYLKplKzRkps7nVM1jKUa5mSZcomy/VFzNWbEsyZtVoyquwo4rWdmXDNYY1FStqhWrKty0KgbFyVbsyZMyrUGlJnmr0FmzJdrlM3dldVKypXvi2WbqlnK0TV2sZdrZmWwzJ6oLW1bklRJgpUkSZomKlaM0A",
+              "v": "v1:ODlxYGD08PQ4OXFgYPTw9Dg5cWBg9PD0ODlxYGD08PQ4OXFgYPTw9Dg5cWBg9PD0ODlxYGD08PQ4OXFgYPTw9Dg5cWBg9PD0ODlxYGD08PQ4OXFgYPTw9Dg5cWBg9PD0ODlxYGD08PQ4OXFgYPTw9Dg5cWBg9PD0ODlxYGD08PTz5NQaFi8PFvPk1BoWLw8W8+TUGhYvDxbz5NQaFi8PFvPk1BoWLw8W8+TUGhYvDxbz5tQaFicPFvPm1BoWJwcW8+bUGhYnBxbz5tQaFicHFvPm1BoWJwcW8+bUGhYnBxbz5tQaFicHFvPm1BoWJwcW8+LUGhYnBxbz4tQaFicHFg=="
+            },
+            "end": {
+              "a": "a1:baOqVVrbDzKrJ0lWXqqSUnC15FbDZdtotKlpbEio60maWQ0uZeysqxtKk5OVZWpE1VHa1ZOzKlEyrNa0pgjRUTGalcClJ3K0psMZhzJlqmkmJNUVGdI0uU4zY3qbk0sF1WcimruXha6qqSDjdNRZkalXEQozWiYm6ovJjYnLNpdGbFDNYsyYpLWmRsX+ylHNC1yrY4x59EytaSOk01DLqArOGdM0LaKpoVffhTFXJmmPA07Fhx4Yv2JJV8CczxaJmTZMljHTKVel3rhVza6jIk+16tNcoWVHUtvWTZaaqyJ5RoVqtMYmTtPsDZTVNRiVraw1SqNaKmmBRzJWqx1qZO1TcZZq6VzmZM3aoqs5VrXMZWTslVSW2nEqqFJgpqpcpdjJVJe2VK1WbXiVWq2ZtKm1SmtTMm1rlW1attVsFLZKQZpGRKria48rVNmHqtS1sVLVqkVmUVKmqToUpU1z5atqrVsyZOlbqGHJUrXZw16pMUI2sqpK3HhnFJSA",
+              "v": "v1:4MSEhILCxOTEhISEgsLE5ISEhoSCwsTkhISChIKCxObEhIKAgoLCwsTAgoCCggLCxMKCgICCgYJqaVU3Wc3MISJzSXFNtzPcMnJpaUm1N1kycmlpTbU3WTJyaWlJtTdZMnJpaU21N1kycmlpTbU3WTJyaWlNtTdZMnJpaU21N1kycmlpTbU3WTJyaWlNtTdZMnJpaU21N1kycmlpTbU3WThQuJjAqAhoKEC4mMCoGGgoRLiYxKgYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjEqJhoKES4mMyomOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKiQqA=="
+            }
+          }
+        },
+        {
+          "src": "S02E43",
+          "start": 90.588,
+          "end": 121.578,
+          "desc": "78A · A thousand years of pain",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:oss2JQt6160eVVVZcypLcqFIjyyteOdHmdN42EtVUxxjQPKkeNa2puLBMvxJZxTluVHusw8Ss0NoWJp07atwtE1TVk2HpXJSrS5PKK5ZqzZytdjbZEXK23MrOTSx2aakRtYi01KkqyWkzUxIaYqsJRN4DKjK2ymZVSfi1m9dVxNLVposdtarVJ2o1Tu19na1WqTazMqtGJaZ1VhmNXWjCu3K2psVVyIhM2PKdEaL26AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA6YwWrMrjQiyZnjrOhUttOokJpUF2nWuyBWXTSmqtDdZVl+lHDnMda5GWaTBawsxyUpzqqSq1qLbkVJ2qxxp5pVxdLx6YvdE+NWuMi5TmmYi620tRFlW6ZC2StNKyq6dZb35LtSSxbxMimlKWtyVNKsdxsli03qNozRasmKUa7TFyVK2zaFLKtMq9VrFLKtq01ag32qmk216VaKaTpbdnBENS6szmUInWIyaxtVTVkiA",
+              "v": "v1:UAAIOMjIyDhgcFDQkODIYIAAAAAAAAAAAAAAAAAAAAAAABAYEAAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAAAAAAAAAAE9vLy9vT06Pz28vL29PTo/Pby8vb09Oj89vLy9vT06Pz28vL29PTo/Pby8vb09Oj89vLy9vT06Pz28vL29PTo/Pby8vb09Oj89vLy9vT06Pz28vL29PTo/Nby8vb09Oj8hoPC1vT06PyWwuLGxMTI7LaS4ubU5Ojg=="
+            },
+            "end": {
+              "a": "a1:acqrKjPJc7XTybD1M1Y4+ykrsHpIKt3bkpPVszqk00kXVyXo2TWsKLHa6vNqbDqiXlRZdES+xOGYi55Rq2pOJoxY1NzU6VpE9eXBq6yO5ctWbSicXFm1xSlOTanLgs2ZKqEzj5mbdrydmVVo8cKosmdHSJmlja6WJTh0x1qdgcDEpXtHLNOSG5A+JlFtQkQIszOWizE2Z001wqq0kj2SkqpKrLXNUKdIUtVlVIfiopSI5pMmLKqjZMx5dU6bmGjTm6aKm6qlLNrzlW1llLNK2sq9j7JVWqqqboqWqcUVq5UUmnXVpDUys5mJpNpJIQkNLJDK0b5W20sbyk3k1bnOmSi4PuO6Qb0o5ZtcG0bTGrkuXWePG6EZLT87Vc4gZ5UreRsPMuinVm5rSk8607KZFeSmUuLDlTUZ5aqqB9dnR4Yuyu6gzWFm28HhktRGZMMylJCsWfKo1WhxtbGt1ODfnIrXJGA6w6ZpY9rQ0yrjUvHjUtaRuPWZUrW567SA",
+              "v": "v1:s7a0npqZtLOzvrycmpq0srK+vJyYmrymsrw8nJyarOa2vDm8tLaoZja8OTm0NLhkNDw5ObA0eEw0ODk5uDR4zGQ4Ozm5NHjMZDgzOSk0eMxkODM5OTTYzGQ6Mjk5dNjMZDoyOTF02MxkOjI5MXTYzGQ6MjkxdNjMZDoyOTF02MxsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyA=="
+            }
+          }
+        },
+        {
+          "src": "S02E43",
+          "start": 127.542,
+          "end": 1262.801,
+          "desc": "78B · He has people to protect. Toad against sand",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:jndm5ryk0607WZtmQmUEJLlHUp5SiiBtZulQ4Oiu6LjGdC28HLwtVm5cM2jJSo3/Q5WXhzJRGt1OJPnIr/bOM6lYZpyVvVwl7Hk+HmUtaFoNWWCre547KlajM5Kc5KunuTIZc2ZljGNWZVsxyjpiWU50PCNrOFMixpNUm4E7UY86Dma1OfQ1kvmyxspDatorJZHrJVcyazDTmaiSc6rV4VU8sdkCrzE0tnho43U9U1DLKSVe6bJix5To2ZPZrFeTMqtK3Kmp2DKtsjS0ZjlFDE8Ni7PTOFY3Z2bBqVuwsQhHJuFikl1IjJjaylXJVbTKmc2ZqRWY6jNC1ejVmVuNmWsSvikY+do3gXjbtVabtKuWQnK84Y6lVS3xrZqhSKnV6ppVK3HVSp1bCaWUuzcompqaFondTVst1ZVFl6/IipXNbq2qZptE1uWoUg2ZerSQlzSnamKYMxZFgbWxYlYmOSZMqmlJbtFTJ3pHU7ZqTlVqvUjU1o4hVNaqW0lA",
+              "v": "v1:bDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MhsOrKxsJTYyGw6srGwlNjIbDqysbCU2MjsbBS08PCwMOxoLLTo8LAw7GwguNbwqDDsbCiw1vCwMOxMOKT09LAw7Ew4pPT0sDDsTDik9PSwMOxMOKT09LAwzY2ckpJasjDgoCIj43NT2xMDCxMVRc3jCxyYyMjBxQakhshhLIyOBQiQMz0mBo8GIINj8PhMLQbi0lE5zMzMxg=="
+            },
+            "end": {
+              "a": "a1:ohEqu5nMqgVVpaS3EsNa3WZiqLFupVSVWrJrF0bLVGbFtkVMwxrMy6rGai7KnFyIvFcW41Vc2YjPTUsjVBPrjpXel0ibTLVOnRxEpqqZ2qVMi++uqrxPmlFYiZzFnVF14Bqguq2ULSjWq1eZTRN2T1J2KVqyouuybNSlZlrXs31Wq7aU4mZWcrqM7VmspQp2sTKVKONNZSUXFZmlap2qUVubLbarH3VpyoqZq403VeGbRNCniVaKkWt82GSU7dqg1imqqZYtp+RVLAXIXXI6XHO2pWvJTJHSFNzVK9tZcqmlsqNLqwqWyrjSeU3C0QMvpIlIllqaxaNRa21pFKpxFKpzLVoqa2l2lp1WcwtTGlsqUSaqtfNSLJWVRrfkwyoDb83lbAAAAAAAAAAAAAAAAAAAAAAAAAAAOFM0jmlr+tVdVhqnKYbbJUmarCZLTxXVXUpWvG221qM0RkzXbVLsqu52qUdlIs01hdTVYltrIrnrJdisqjMyUVE4ayiA",
+              "v": "v1:Jje+qmlhYVFhstaOvieytmEw8bLGjjYmYTDxssaONiajS2c3IzJZSctzJxM5MTkuutrG5UFjI/K5yUJGRCXl0rHBQXNypNVj8UFBczL0USPRQ0FzwqZlwwdnRw8Hl5kZFxYnrw9GT08WFqcvTwZPTxYWpydPBgdNFiamJ09LRcdraMjIis5PzQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICAgICCgISAAAAAgACAgIAAgICAgICQgAAAgICAgICEAASCgICAAACAgICAgIAAgAAAAAAAAAAAAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIA=="
+            }
+          }
+        },
+        {
+          "src": "S02E44",
+          "start": 143.475,
+          "end": 492.99,
+          "desc": "79A · Fang and claw. A village that is strangely empty",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:ayPpnKNVZlUrWMtVM6TiilJnVtD0ptDU0xiKs2lwryDUrGGcXRsqPWY+N189Wh27KhNuWwynK0eHO1IynxvNb1ped5qepRoyqRSbJnUdtVcNafssyi662ziuWl22817VuzmVqr0cxXrQyVSq1eXSrOJ81VXNXMiotT3VJHEys57NRtUKtEqrKVGm5Ktu1qylW1yUcUsSrDzrU9VZJjqzmz2VWjJttnbVE9OtWpNzKlyOpLS1GIWWqyKFqm1abZjU1qNlpo5pzMOOOfGtlRXRUlEM1co4yvsosnYr7pTeildaqTGkp2XphY62yVs7SWLMqeGWiJhzF9QOy2tttN2U05TtItNRy7btjW3eWlKJq1lqSaraqrTVTFNWVVOkl1moqp5TpCqlLOcZA2mcsup1LUVqlKURtTVdM2qqZy1rmytKSzqYpbIGVKtXVlHfLWhWoKXIyarrklqlTfso5JESRXqRYsczpKkZmm1ZNFThuVVssp/M2R6EeVqiTSZA",
+              "v": "v1:YTFwc/D08MhhMXBz8PTwyGExcHPw9PDIYTFwc/D08MhhMXBz8PTwyGExcHPw9PDIYTFwc/D08MhhMXBz8PTwyGExcHPw9PDIYTFwc/D08MhhMXBz8PTwyGExcHPw9PDIYTFwc/D08MhhMXBz8PTwyGExcHPw9PDIYTFwc/D08MjKHpnPj48GC5qeHpybhhObnp7czY6HAlmTm84Gm5YTCV+f2cvGxx6Tnp5szo4GD0aOnhycnxZbnUpOGc+PjwYLX5+enJuGk5uWnFzNjwcCWRQazoablpMJmhpZy8bHnpMjszIxMzMxBSMjIyMyMTExIyMjIjIxMTEjIyMiMjExMQ=="
+            },
+            "end": {
+              "a": "a1:2zdK8ezu3ZYyABYiVg9C1cqmLtM2bXclpCza70Xyp1gjS2PMlFL3x6tcaFNiVriUpnZE+GqKZwcwhXDhk+H7x4Znoa/sGLU5HbxyansMYMSrGS3Fu1YR2zZlVU9uLNq7DJ1ZtQfiCw2pA8kGzarhsx8yWnNgPHVk+TcaMkVyfAw2lBXzh2aqiU5MyZv4oPZAddOjzJV0P02Fqmuzk8XSbQWhaubJqWfs9ABrsHtskNKszI7iCK5O2awVTJ3nJ1V07NjvCgWao2KdeV5M6rZt1VSszos2zXKWSyspTO3bJt017OpbK01NmlLossxuShJsrbbbWanWRqkUaWU1iZlaJrYa6lVBrVlS1OmKpPapSVcadcpRZXSVKtqrJYxFtkp5VnVTK2NMy6p2qtWRpxZmqdlWVSy5OMUnSRYq1rtrW1ToLLJPSpUrVl6Us01s6L1qiqqdhVplS3Wa5VUzqWXSSrMtklynMwstrzVU9VK85qJSSkIqpCzTFUVU1JbA",
+              "v": "v1:GAhg0sLTLX0YCGDSwtMtfRgIYNLC0y19GAhg0sLTLX0YCGDSwtMtfRgIYNLC0y19GAhg0sLTLX0YCGDSwtMtfRgIYNLC0y19GAhg0sLTLX0YCGDSwtMtfRgIYNLC0y19GAhg0sLTLX0YCGDSwtMtfRgIYNLC0y19GAhg0sLTLX10dHNENTxOquh0ckZ1PE6q6PRyU1VdTKrI9PJTVV1MTsj09NNVbVzO6OT009RtXK6p5OTT1a3YrKmk5NKXpamsqazk0pOkrbwpqOT2k4StuCmp7KSzpCy4KSlspLOmLExrKezst6cs7Ht57GymIyRsW1nszKQzJGxbWWzMzDcmbA=="
+            }
+          }
+        },
+        {
+          "src": "S02E44",
+          "start": 598.346,
+          "end": 664.836,
+          "desc": "79B · The last of them are safe",
+          "xfade_ms": 250
+        },
+        {
+          "src": "S02E44",
+          "start": 714.962,
+          "end": 1263.635,
+          "desc": "79C · One headbutt. The old man falls",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:cXF6mGI61lWq8nYsrVUltObLo3lmzUpqXeuatXNzVOnaxInK1+UJOqvdjxU2VFsRyI1SzW0mpg1Ta1nKrM7LZ2bJJprozWKW02ySmSOkUqJXFjBF9K1+76Qm6qbWUElCzEpnglVyjN6x9dSWcabq7VSrMvqtZBsp5UqM1iVyNLmdSElFryyNpm0ciZnVsWOZYWtMZB65hazKkrlaaq01auGdtSqUyhfCGp418ZDhLMalNlfCprmdF41ycXqnFmnUsSroUVM605UaqpGPEuasqxS1qVWqq7cmSuiprlotR1FZZhyc2DTS2zGqmQyHK1UsRJKVmkuNFVYv0qvqrTMzk9LrSKXE1M66tSqw57NuariWJapVNJUS1Y1VNjNFaq2o2ElK7aUy4tXGREbFlEx9tSmopm5TaRamaa1RUpJWOpuFNsjzNLo8tTNLJVSPRSdVSytm1qylUsulWgrTVaomM0ydStPcmilVZzNPnJyqSo+NJLMz2JpdcqZEzSlA",
+              "v": "v1:jYkJGysrMzMZHR0rKyszc6TAoZFxcXBwhMAgsXBRYHCA4CQwcNHQ4IDiJDTw8dDQ0OFyYvKwMLIkIKCwMrJgMLOzu7srKwNDZ2dmZmZkJKTDwsLyw8vLw7aDw5KbgpaGEw8Pnp6VTcwTFw8enpXNzBMXDx6elc3MExcPHp6VzcxYlpKS8fExcZaSkvHxMXFzkpLx8TFxc3GS8fGxcXNxaPHxsXFzcWg48bFxc3FoOESxcXNxaDhAeHFzcWg4QHh4c3FoOEB4eOhxaDhAeHjo7GA4QHh66OzMOEB4eujszM2Wjo4UlLUfTZaOjhSUtR9Nlo6OFJS1H02Wjo4UlLUfTQ=="
+            },
+            "end": {
+              "a": "a1:UqiZVxUx205NV7pFuJdLNJLT7MNyWlWyy33WkkmTdJaIFvIrNFzbp6lVSr21Qu6ZUSpWqpYFaZlJXqMWJQw2ak0qGKVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAnflurSsrepVMV1K2aUqTJU6KzqYla1ZVSUpWqi+2arY1Jk7WbVLtquVmKsfnYq21zcVMc1JuIhlpNdioqjEyRXWYyyq5TRWbJYzubpdVzVq1FF3MRlnJnLqFK4uc7WzWWaK4ySkTjlJc0iT1FKlUtSsrlvVtO8FIyNNShajaru3adahhkqFsFWcLMbC0SQRmtai2U9msWhNqNzFVbtyoSqdWmqkySqyK2sVfiZSZo7lcKbLJRVqpuzKeW1gki2phs41U5oxtTHJEWTWq6A",
+              "v": "v1:pxgY2tJycPGnGDja0nJ48acYOMrScnjxhxg42tJyePGHGDja0nJ48YcYONrScnjxhxg42tJyePGHGDja0nJ48YcQONrScnj5hxA42tJyePmHMTja0nJ4+QcxONrScnj5BzE42tJyePkHMTja0vJo+QcxONrS8mj5BzE52vLiaPkAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAA4OhguBgoCA=="
+            }
+          }
+        },
+        {
+          "src": "S02E45",
+          "start": 96.636,
+          "end": 1265.763,
+          "desc": "80A · He knows that feeling. Rain, and the names on the stone",
+          "xfade_ms": 250,
+          "anchors": {
+            "start": {
+              "a": "a1:il3bSUFqqLYrbaVIktIILF0mMl1OWmOQmyLK2pYO6pbSrNV3dLWmuUuVJohpqVJ6pRNXlHNSzVs21bUquapROUOrdKpzRllSwiqpmqmE1Wa91WtaXU9KTylvjGljUrMmUlK1TUqwlpkq1WaMONWqXqlxKk51VOKpGmrKatWKwqaXWrFd11KpVatmp1mjRaKXk85KVTM5VJYqs1KqVW1tx6Wl1jmXi0ruUulWWNVKtXydZVdrS7Gi5rqtYytWWhpGV3VNrWdi6p1yzLNTUWlWrQtuUO1alt01y7ZOCOyprLzpOHkmtdR9ql+SLLpVtSSmGzbRrSE2qytdM5JUUU0herQ1KpG1qqr5rCtaU2c4e5IsaVTXLrpmzTNU9MWbZrXhapMZVldYstyoqbHTstaKnTWtdSFs1TMq0atjVUJKVaKjRKvSpqa346tVxGK0lWrlZtrylctFbKRm2mW1UIzZxos7VbatIrTmmGRbCqkmYut0rbxwl+VbRmJjqxmA",
+              "v": "v1:+PjQ8NHz8cmw8Nr40fPxzLLysPjw87DMUnBx+fCxuI5ycHH5sLG5jrNwcPmxsbmKs7Dw+PGwWFqz8PDocbAYGWNw8enhsLiZYnBxyOGxuZni8HDI4bE5OeLw8MjhsTk54vDwyOGxubny8PDM4bGxuPLw8MzgsbG48nDQzOCwsbjx0OTk4fHR0PH05OXx8dHQ8OTkwfHR0NLw5OTx8dHQ0PTkwfHR0dLQ5OTh8dHQ0tHk5fHx0dDQ0eTh8dHR0tDR5PHx0dDQ0dHh8dHR0tDR0+Hx0dDS0dHH8fHR0NDR0efz0dHS0NHD5/HR0NLR0efi0dHS0NHT5+LR0NLR0cfn5g=="
+            },
+            "end": {
+              "a": "a1:rlKyLlzU107JR3L0NQKlbJXUkus2iSNaOy2IFaoKqVGilRVWipjT1VuoVdiqtVSpmanVdMMM1WmdWlpUiywqbaqoiKZmrrMr101U1U1qLkSleardNmRvu1aNNBtLKyaqxRWmYg6xUpTqWS1Jd3XSOhUo1FLm0iy41eoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAnV1vrRsqepdMf1Kk6VqzJU6axiala1dVTUpWtiq2arY1Wk3WbVLNqu1mKsflYu01hcVcc1pqIjlrNdioqjEzRHUqayiZTRWZOoyubtVZyVqlEpXM5lnonLqFKZs87WyWTaK6ySmTzlpc0i11VKtdNasrlrVoIsFAyNNSxajaNm3aMawhkqVsFUcjNLKmSQVmdSqmU92tWtNqNjFZbtyoSrdLmi0yKqiO2tVfiZS5I9lYKfLIRVqpuXBeWVAsmmpxM6lK5oxtXHZEWRWq6A",
+              "v": "v1:4s7WVsZd89ri7sbWxt1z8+LOxtbG3fPz4s7G1sbd8/PizsbWht3z8+LOxtaG3fPz4s7G1obd8/PizsbWht3z8+LOxtaG3fP74s7G1obd8/PizsbWht3z8+LOxtaG3fPz4s7G1obd8/PizsbWhs1z8+LORkaGBTPiAAAAAAAAAAAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAA4OhguBgYCA=="
+            }
+          }
+        },
+        {
+          "src": "S02E45",
+          "start": 1265.763,
+          "end": 1355.276,
+          "desc": "80B · Ending song"
+        }
+      ]
+    }
+  ]
+}

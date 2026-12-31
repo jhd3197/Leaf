@@ -1,0 +1,120 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x14",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X14 - Power",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X14.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E27. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S13E30": {
+      "duration": 1441.748
+    },
+    "S13E31": {
+      "duration": 1380.649
+    },
+    "S13E32": {
+      "duration": 1388.734
+    },
+    "S13E33": {
+      "duration": 1424.745
+    },
+    "S13E34": {
+      "duration": 1386.942
+    },
+    "S13E35": {
+      "duration": 1769.833
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X14 - Power",
+      "segments": [
+        {
+          "src": "S13E30",
+          "start": 0,
+          "end": 628.378,
+          "desc": "290 · Before the opening"
+        },
+        {
+          "src": "S13E30",
+          "start": 718.343,
+          "end": 1320.69,
+          "desc": "290 · Main story"
+        },
+        {
+          "src": "S13E31",
+          "start": 0,
+          "end": 249.75,
+          "desc": "291 · Before the opening"
+        },
+        {
+          "src": "S13E31",
+          "start": 340.549,
+          "end": 1259.63,
+          "desc": "291 · Main story"
+        },
+        {
+          "src": "S13E32",
+          "start": 0,
+          "end": 96.054,
+          "desc": "292 · Before the opening"
+        },
+        {
+          "src": "S13E32",
+          "start": 186.019,
+          "end": 1267.81,
+          "desc": "292 · Main story"
+        },
+        {
+          "src": "S13E33",
+          "start": 0,
+          "end": 406.239,
+          "desc": "293 · Before the opening"
+        },
+        {
+          "src": "S13E33",
+          "start": 496.204,
+          "end": 1303.68,
+          "desc": "293 · Main story"
+        },
+        {
+          "src": "S13E34",
+          "start": 0,
+          "end": 192.025,
+          "desc": "294 · Before the opening"
+        },
+        {
+          "src": "S13E34",
+          "start": 281.99,
+          "end": 1266.01,
+          "desc": "294 · Main story"
+        },
+        {
+          "src": "S13E35",
+          "start": 0,
+          "end": 176.259,
+          "desc": "295 · Before the opening"
+        },
+        {
+          "src": "S13E35",
+          "start": 266.224,
+          "end": 1593.01,
+          "desc": "295 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x28",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X28 - Childhood",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X28.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E41. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S22E22": {
+      "duration": 1384.233
+    },
+    "S22E23": {
+      "duration": 1384.98
+    },
+    "S22E24": {
+      "duration": 1384.83
+    },
+    "S22E25": {
+      "duration": 1385.364
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X28 - Childhood",
+      "segments": [
+        {
+          "src": "S22E22",
+          "start": 89.965,
+          "end": 1263.93,
+          "desc": "480 · Main story"
+        },
+        {
+          "src": "S22E23",
+          "start": 90.966,
+          "end": 1265.18,
+          "desc": "481 · Main story"
+        },
+        {
+          "src": "S22E24",
+          "start": 90.924,
+          "end": 1265.1,
+          "desc": "482 · Main story"
+        },
+        {
+          "src": "S22E25",
+          "start": 90.966,
+          "end": 1265.85,
+          "desc": "483 · Main story"
+        }
+      ]
+    }
+  ]
+}

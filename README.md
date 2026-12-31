@@ -5,10 +5,16 @@
 
 <h1 align="center">Leaf Cut</h1>
 
+**[TV edition · both series](tv/README.md)** covers all 720 numbered episodes. Pick one of 47 main films or 41 optional specials. Each draft runs under 4 h 30 min. [Episode map](tv/episodes.json) · [Illustrations](tv/art)
+
+## Original edition
+
+The Community button below opens the original volumes for the first series. For shorter films, [choose an individual TV recipe](tv/README.md#season-1).
+
 <p align="center">
   <strong>Less repetition. More story.</strong><br>
-  The first 80 episodes in two movies. Start on the bridge or head into the forest.<br>
-  Volume II is a draft.
+  All 220 episodes in five main volumes and eight optional side stories.<br>
+  Volumes II–V and Sides A–H are drafts.
 </p>
 
 <p align="center">
@@ -18,12 +24,40 @@
 [FansCut](https://github.com/jhd3197/FansCut) makes each movie on your computer from your own episodes.
 Leaf gives it a list of scenes and the times to cut between them. The original files stay as they are.
 
-| Volume | Episodes | Original length | In Leaf | Recipe |
-| --- | ---: | ---: | ---: | --- |
-| [I · The Hidden Leaf](#i--the-hidden-leaf) | 1–19 | 7 h 16 min | 5 h 35 min | [Volume I](fanscut.json) |
-| [II · The Chunin Trials](#ii--the-chunin-trials) **Draft** | 20–80 | 23 h 07 min | 17 h 54 min | [Volume II](cuts/chunin-trials.cut.json) |
+## Watch order
 
-You only need the episodes for the volume you choose. Times are rounded to the nearest minute.
+**Main story · 39 h 05 min.** Watch I, II, III, IV and V. Volume V is a short ending made from three later episodes. It lets you finish the story without watching the side missions.
+
+**All 220 episodes · 68 h 17 min.** Watch I, II and III, then Sides A and B, then IV, then Sides C through H. Stop after H. The scenes in V are already in C and H. For exact episode order, pause III at **5:08:27**, watch Side A, then finish III and go straight to Side B.
+
+Each recipe makes one movie. You only need the files in its row. The tables round runtimes to the nearest minute. The scene guides contain spoilers.
+
+### Main volumes
+
+| Recipe | Episodes | In Leaf | Guide |
+| --- | --- | ---: | --- |
+| [I · The Hidden Leaf](fanscut.json) | 1–19 | 5 h 35 min | [Scenes](outline.md) |
+| [II · The Chunin Trials](cuts/chunin-trials.cut.json) | 20–80 | 17 h 54 min | [Scenes](outline-2.md) |
+| [III · The Fifth Seat](cuts/fifth-seat.cut.json) | 81–96, 98–100 | 6 h 7 min | [Scenes](outline-3.md) |
+| [IV · A Promise to Keep](cuts/a-promise-to-keep.cut.json) | 107–135 | 9 h 13 min | [Scenes](outline-4.md) |
+| [V · The Road Ahead](cuts/road-ahead.cut.json) | 141, 142, 220 (selected scenes) | 17 min | [Scenes](outline-5.md) |
+
+### Optional side stories
+
+| Recipe | Episodes | In Leaf | Guide |
+| --- | --- | ---: | --- |
+| [A · A Stop at the Springs](cuts/hot-springs.cut.json) | 97 | 19 min | [Scenes](outline-side-a.md) |
+| [B · The Shrine Race](cuts/shrine-race.cut.json) | 101–106 | 1 h 57 min | [Scenes](outline-side-b.md) |
+| [C · The Trail Goes Cold](cuts/trail-goes-cold.cut.json) | 136–151 | 5 h 11 min | [Scenes](outline-side-c.md) |
+| [D · The White Warrior](cuts/white-warrior.cut.json) | 152–167 | 5 h 11 min | [Scenes](outline-side-d.md) |
+| [E · The Fallen Star](cuts/fallen-star.cut.json) | 168–183 | 5 h 12 min | [Scenes](outline-side-e.md) |
+| [F · The Village on Alert](cuts/village-on-alert.cut.json) | 184–202 | 5 h 52 min | [Scenes](outline-side-f.md) |
+| [G · Paint and Ash](cuts/paint-and-ash.cut.json) | 203–215 | 4 h 9 min | [Scenes](outline-side-g.md) |
+| [H · An Old Debt](cuts/an-old-debt.cut.json) | 216–220 | 1 h 37 min | [Scenes](outline-side-h.md) |
+
+**About the drafts.** All five main volumes have been built locally. The 430 cut points in III–V and Sides A–H matched the source files in Sync. The new cuts use shot changes, English dialogue timings and sound levels to place the joins. They still need a viewing pass. The guides give the source times for each scene.
+
+The new movies leave out the opening and closing songs and shorten repeated scenes. A title can stay when it plays over the action. Side F keeps the closing interview from episode 202 and skips the countdown of earlier fights. Side H keeps the scenes that play before the opening song.
 
 ## I · The Hidden Leaf
 
@@ -62,22 +96,22 @@ This volume builds as one long movie. The five stretches below can help you plan
 
 - Your own files of [the show](https://thetvdb.com/?tab=series&id=78857) on your computer or server. Discs and streaming apps won't work.
 - [FansCut](https://fanscut.com/install/), version 0.1.18 or newer. Plex is optional.
-- Free space for the movie and a working copy. Check FansCut's estimate before starting, especially for Volume II. Our local builds came to about 7.5 GB for I and 27 GB for II. Your results will vary.
+- Free space for the movie and a working copy. Check FansCut's estimate before starting, especially for Volume II. Our local builds came to about 7.5 GB for I, 27 GB for II, 8.4 GB for III, 13.8 GB for IV and 0.3 GB for V. Your results will vary.
 
 ## Make it
 
 1. Show FansCut your episodes. It finds Plex and Sonarr on the same computer. For a folder, go to **Settings → All → Sources**. Give the show a folder of its own.
-2. [Open Leaf Cut in FansCut](https://fanscut.com/community/jhd3197/leaf/), or paste `https://github.com/jhd3197/leaf` into the search box in **Community**.
-3. Choose **The Hidden Leaf** on the main page or **The Chunin Trials** under **More from**. Each movie builds separately.
-4. Check the episode list. If your files have several soundtracks, choose one under **Sound**. The cuts were timed in English. With another track, a line may end a little early or late.
-5. Check the estimate and press **Make this movie**. To inspect a join first, import the recipe into a new timeline and run **Sync**. Picture and sound fingerprints help FansCut find the same scene in different releases.
+2. For a local draft, save the JSON from its **Recipe** link above. Open the show in FansCut and import that file as a new timeline.
+3. For published cuts, [open Leaf Cut in FansCut](https://fanscut.com/community/jhd3197/leaf/) or paste `https://github.com/jhd3197/leaf` into **Community**. Volume I is on the main page. The other published volumes are under **More from**. If a new volume is missing, update the installed copy of Volume I first.
+4. Check the episode list and choose a track under **Sound**. The cuts were timed in English. With another track, a line may end a little early or late. FansCut saved English text subtitles alongside our movies. It skipped image subtitles.
+5. If your release differs, run **Sync**. Picture and sound fingerprints help FansCut locate the same scenes. Preview the joins, check the estimate, then press **Make this movie**.
 
 If you use an AI agent on your computer, give it this page and the volume you want. [AGENTS.md](AGENTS.md) has the steps.
 
 ## Tell me what needs work
 
 [Open an issue](https://github.com/jhd3197/leaf/issues) with the volume, scene code from the matching guide, language and what felt off.
-Both guides give away the story. A written description is enough.
+The guides give away the story. A written description is enough.
 
 ## More to watch
 

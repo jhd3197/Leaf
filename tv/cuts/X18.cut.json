@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x18",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X18 - The Mechanical Intruder",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X18.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E31. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S17E15": {
+      "duration": 1384.062
+    },
+    "S17E16": {
+      "duration": 1385.278
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X18 - The Mechanical Intruder",
+      "segments": [
+        {
+          "src": "S17E15",
+          "start": 90.09,
+          "end": 1263.1,
+          "desc": "376 · Main story"
+        },
+        {
+          "src": "S17E16",
+          "start": 90.257,
+          "end": 1264.35,
+          "desc": "377 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x08",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X08 - Old Friends",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X08.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E21. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S09E12": {
+      "duration": 1387.774
+    },
+    "S09E13": {
+      "duration": 1387.731
+    },
+    "S09E14": {
+      "duration": 1387.774
+    },
+    "S09E15": {
+      "duration": 1387.817
+    },
+    "S09E16": {
+      "duration": 1387.817
+    },
+    "S09E17": {
+      "duration": 1387.802
+    },
+    "S09E18": {
+      "duration": 1387.687
+    },
+    "S09E19": {
+      "duration": 1387.859
+    },
+    "S09E20": {
+      "duration": 1386.729
+    },
+    "S09E21": {
+      "duration": 1390.014
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X08 - Old Friends",
+      "segments": [
+        {
+          "src": "S09E12",
+          "start": 0,
+          "end": 193.985,
+          "desc": "187 · Before the opening"
+        },
+        {
+          "src": "S09E12",
+          "start": 284.075,
+          "end": 1267.73,
+          "desc": "187 · Main story"
+        },
+        {
+          "src": "S09E13",
+          "start": 91.049,
+          "end": 1267.68,
+          "desc": "188 · Main story"
+        },
+        {
+          "src": "S09E14",
+          "start": 0,
+          "end": 113.947,
+          "desc": "189 · Before the opening"
+        },
+        {
+          "src": "S09E14",
+          "start": 203.995,
+          "end": 1267.73,
+          "desc": "189 · Main story"
+        },
+        {
+          "src": "S09E15",
+          "start": 0,
+          "end": 340.006,
+          "desc": "190 · Before the opening"
+        },
+        {
+          "src": "S09E15",
+          "start": 429.971,
+          "end": 1267.77,
+          "desc": "190 · Main story"
+        },
+        {
+          "src": "S09E16",
+          "start": 0,
+          "end": 25.984,
+          "desc": "191 · Before the opening"
+        },
+        {
+          "src": "S09E16",
+          "start": 116.033,
+          "end": 1267.77,
+          "desc": "191 · Main story"
+        },
+        {
+          "src": "S09E17",
+          "start": 0,
+          "end": 79.037,
+          "desc": "192 · Before the opening"
+        },
+        {
+          "src": "S09E17",
+          "start": 169.002,
+          "end": 1267.77,
+          "desc": "192 · Main story"
+        },
+        {
+          "src": "S09E18",
+          "start": 0,
+          "end": 297.839,
+          "desc": "193 · Before the opening"
+        },
+        {
+          "src": "S09E18",
+          "start": 387.762,
+          "end": 1267.64,
+          "desc": "193 · Main story"
+        },
+        {
+          "src": "S09E19",
+          "start": 0,
+          "end": 86.003,
+          "desc": "194 · Before the opening"
+        },
+        {
+          "src": "S09E19",
+          "start": 176.009,
+          "end": 1267.81,
+          "desc": "194 · Main story"
+        },
+        {
+          "src": "S09E20",
+          "start": 0,
+          "end": 101.935,
+          "desc": "195 · Before the opening"
+        },
+        {
+          "src": "S09E20",
+          "start": 191.983,
+          "end": 1266.68,
+          "desc": "195 · Main story"
+        },
+        {
+          "src": "S09E21",
+          "start": 0,
+          "end": 184.976,
+          "desc": "196 · Before the opening"
+        },
+        {
+          "src": "S09E21",
+          "start": 274.983,
+          "end": 1265.06,
+          "desc": "196 · Main story"
+        }
+      ]
+    }
+  ]
+}

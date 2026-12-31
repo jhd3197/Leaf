@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x06",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X06 - The Fourth Hokage’s Legacy",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X06.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E19. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S08E19": {
+      "duration": 1388.24
+    },
+    "S08E20": {
+      "duration": 1386.856
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X06 - The Fourth Hokage’s Legacy",
+      "segments": [
+        {
+          "src": "S08E19",
+          "start": 90.048,
+          "end": 1265.47,
+          "desc": "170 · Main story"
+        },
+        {
+          "src": "S08E20",
+          "start": 89.965,
+          "end": 1265.64,
+          "desc": "171 · Main story"
+        }
+      ]
+    }
+  ]
+}

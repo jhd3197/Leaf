@@ -1,0 +1,129 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s18",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S18 - The Last Orders",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S18.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E18. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S12E08": {
+      "duration": 1389.137
+    },
+    "S12E09": {
+      "duration": 1389.971
+    },
+    "S12E10": {
+      "duration": 1388.637
+    },
+    "S12E11": {
+      "duration": 1389.721
+    },
+    "S12E12": {
+      "duration": 1389.22
+    },
+    "S12E13": {
+      "duration": 1389.137
+    },
+    "S12E14": {
+      "duration": 1390.055
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S18 - The Last Orders",
+      "segments": [
+        {
+          "src": "S12E08",
+          "start": 0,
+          "end": 118.076,
+          "desc": "250 · Before the opening"
+        },
+        {
+          "src": "S12E08",
+          "start": 208.041,
+          "end": 1264.56,
+          "desc": "250 · Main story"
+        },
+        {
+          "src": "S12E09",
+          "start": 0,
+          "end": 149.149,
+          "desc": "251 · Before the opening"
+        },
+        {
+          "src": "S12E09",
+          "start": 239.156,
+          "end": 1265.6,
+          "desc": "251 · Main story"
+        },
+        {
+          "src": "S12E10",
+          "start": 0,
+          "end": 183.975,
+          "desc": "252 · Before the opening"
+        },
+        {
+          "src": "S12E10",
+          "start": 274.024,
+          "end": 1233.9,
+          "desc": "252 · Main story"
+        },
+        {
+          "src": "S12E11",
+          "start": 90.048,
+          "end": 1234.9,
+          "desc": "253 · Main story"
+        },
+        {
+          "src": "S12E12",
+          "start": 0,
+          "end": 163.205,
+          "desc": "254 · Before the opening"
+        },
+        {
+          "src": "S12E12",
+          "start": 253.17,
+          "end": 1234.65,
+          "desc": "254 · Main story"
+        },
+        {
+          "src": "S12E13",
+          "start": 0,
+          "end": 265.14,
+          "desc": "255 · Before the opening"
+        },
+        {
+          "src": "S12E13",
+          "start": 355.146,
+          "end": 1234.4,
+          "desc": "255 · Main story"
+        },
+        {
+          "src": "S12E14",
+          "start": 0,
+          "end": 50.133,
+          "desc": "256 · Before the opening"
+        },
+        {
+          "src": "S12E14",
+          "start": 140.098,
+          "end": 1235.65,
+          "desc": "256 · Main story"
+        }
+      ]
+    }
+  ]
+}

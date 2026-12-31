@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s31",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S31 - The Final Battle",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S31.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E31. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S22E17": {
+      "duration": 1385.364
+    },
+    "S22E18": {
+      "duration": 1383.273
+    },
+    "S22E19": {
+      "duration": 1383.485
+    },
+    "S22E20": {
+      "duration": 1384.574
+    },
+    "S22E21": {
+      "duration": 1382.312
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S31 - The Final Battle",
+      "segments": [
+        {
+          "src": "S22E17",
+          "start": 0,
+          "end": 25.025,
+          "desc": "475 · Before the opening"
+        },
+        {
+          "src": "S22E17",
+          "start": 114.99,
+          "end": 1264.72,
+          "desc": "475 · Main story"
+        },
+        {
+          "src": "S22E18",
+          "start": 0,
+          "end": 60.06,
+          "desc": "476 · Before the opening"
+        },
+        {
+          "src": "S22E18",
+          "start": 149.983,
+          "end": 1262.97,
+          "desc": "476 · Main story"
+        },
+        {
+          "src": "S22E19",
+          "start": 90.965,
+          "end": 1262.84,
+          "desc": "477 · Main story"
+        },
+        {
+          "src": "S22E20",
+          "start": 0,
+          "end": 84.042,
+          "desc": "478 · Before the opening"
+        },
+        {
+          "src": "S22E20",
+          "start": 174.007,
+          "end": 1252.17,
+          "desc": "478 · Main story"
+        },
+        {
+          "src": "S22E21",
+          "start": 90.465,
+          "end": 1217.13,
+          "desc": "479 · Main story"
+        },
+        {
+          "src": "S22E21",
+          "start": 1306.72,
+          "end": 1351.73,
+          "desc": "479 · Epilogue"
+        }
+      ]
+    }
+  ]
+}

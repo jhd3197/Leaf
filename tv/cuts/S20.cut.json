@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s20",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S20 - Two Suns",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S20.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E20. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S13E12": {
+      "duration": 1385.235
+    },
+    "S13E13": {
+      "duration": 1385.769
+    },
+    "S13E14": {
+      "duration": 1386.153
+    },
+    "S13E15": {
+      "duration": 1385.747
+    },
+    "S13E16": {
+      "duration": 1386.025
+    },
+    "S13E17": {
+      "duration": 1384.745
+    },
+    "S13E18": {
+      "duration": 1386.942
+    },
+    "S13E22": {
+      "duration": 1386.686
+    },
+    "S13E23": {
+      "duration": 1385.982
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S20 - Two Suns",
+      "segments": [
+        {
+          "src": "S13E12",
+          "start": 0,
+          "end": 100.392,
+          "desc": "272 · Before the opening"
+        },
+        {
+          "src": "S13E12",
+          "start": 190.023,
+          "end": 1264.47,
+          "desc": "272 · Main story"
+        },
+        {
+          "src": "S13E13",
+          "start": 0,
+          "end": 240.115,
+          "desc": "273 · Before the opening"
+        },
+        {
+          "src": "S13E13",
+          "start": 330.038,
+          "end": 1265.01,
+          "desc": "273 · Main story"
+        },
+        {
+          "src": "S13E14",
+          "start": 91.049,
+          "end": 1265.39,
+          "desc": "274 · Main story"
+        },
+        {
+          "src": "S13E15",
+          "start": 0,
+          "end": 62.312,
+          "desc": "275 · Before the opening"
+        },
+        {
+          "src": "S13E15",
+          "start": 152.069,
+          "end": 1264.97,
+          "desc": "275 · Main story"
+        },
+        {
+          "src": "S13E16",
+          "start": 0,
+          "end": 31.031,
+          "desc": "276 · Before the opening"
+        },
+        {
+          "src": "S13E16",
+          "start": 121.079,
+          "end": 1265.22,
+          "desc": "276 · Main story"
+        },
+        {
+          "src": "S13E17",
+          "start": 0,
+          "end": 223.014,
+          "desc": "277 · Before the opening"
+        },
+        {
+          "src": "S13E17",
+          "start": 313.021,
+          "end": 1263.89,
+          "desc": "277 · Main story"
+        },
+        {
+          "src": "S13E18",
+          "start": 0,
+          "end": 137.012,
+          "desc": "278 · Before the opening"
+        },
+        {
+          "src": "S13E18",
+          "start": 227.06,
+          "end": 1265.85,
+          "desc": "278 · Main story"
+        },
+        {
+          "src": "S13E22",
+          "start": 0,
+          "end": 54.054,
+          "desc": "282 · Before the opening"
+        },
+        {
+          "src": "S13E22",
+          "start": 144.061,
+          "end": 1265.72,
+          "desc": "282 · Main story"
+        },
+        {
+          "src": "S13E23",
+          "start": 0,
+          "end": 165.04,
+          "desc": "283 · Before the opening"
+        },
+        {
+          "src": "S13E23",
+          "start": 255.005,
+          "end": 1265.01,
+          "desc": "283 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x07",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X07 - Memories of the Leaf",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X07.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E20. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S09E01": {
+      "duration": 1386.857
+    },
+    "S09E02": {
+      "duration": 1386.856
+    },
+    "S09E03": {
+      "duration": 1386.729
+    },
+    "S09E04": {
+      "duration": 1386.643
+    },
+    "S09E05": {
+      "duration": 1387.134
+    },
+    "S09E06": {
+      "duration": 1386.772
+    },
+    "S09E07": {
+      "duration": 1386.899
+    },
+    "S09E08": {
+      "duration": 1386.771
+    },
+    "S09E09": {
+      "duration": 1385.854
+    },
+    "S09E10": {
+      "duration": 1387.966
+    },
+    "S09E11": {
+      "duration": 1386.857
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X07 - Memories of the Leaf",
+      "segments": [
+        {
+          "src": "S09E01",
+          "start": 0,
+          "end": 239.072,
+          "desc": "176 · Before the opening"
+        },
+        {
+          "src": "S09E01",
+          "start": 328.995,
+          "end": 1265.6,
+          "desc": "176 · Main story"
+        },
+        {
+          "src": "S09E02",
+          "start": 0,
+          "end": 359.025,
+          "desc": "177 · Before the opening"
+        },
+        {
+          "src": "S09E02",
+          "start": 448.99,
+          "end": 1265.51,
+          "desc": "177 · Main story"
+        },
+        {
+          "src": "S09E03",
+          "start": 0,
+          "end": 305.971,
+          "desc": "178 · Before the opening"
+        },
+        {
+          "src": "S09E03",
+          "start": 394.936,
+          "end": 1265.47,
+          "desc": "178 · Main story"
+        },
+        {
+          "src": "S09E04",
+          "start": 0,
+          "end": 463.088,
+          "desc": "179 · Before the opening"
+        },
+        {
+          "src": "S09E04",
+          "start": 552.969,
+          "end": 1265.56,
+          "desc": "179 · Main story"
+        },
+        {
+          "src": "S09E05",
+          "start": 0,
+          "end": 133.05,
+          "desc": "180 · Before the opening"
+        },
+        {
+          "src": "S09E05",
+          "start": 223.014,
+          "end": 1266.72,
+          "desc": "180 · Main story"
+        },
+        {
+          "src": "S09E06",
+          "start": 90.048,
+          "end": 1266.72,
+          "desc": "181 · Main story"
+        },
+        {
+          "src": "S09E07",
+          "start": 0,
+          "end": 536.035,
+          "desc": "182 · Before the opening"
+        },
+        {
+          "src": "S09E07",
+          "start": 626.0,
+          "end": 1266.85,
+          "desc": "182 · Main story"
+        },
+        {
+          "src": "S09E08",
+          "start": 0,
+          "end": 275.984,
+          "desc": "183 · Before the opening"
+        },
+        {
+          "src": "S09E08",
+          "start": 365.991,
+          "end": 1266.72,
+          "desc": "183 · Main story"
+        },
+        {
+          "src": "S09E09",
+          "start": 0,
+          "end": 153.987,
+          "desc": "184 · Before the opening"
+        },
+        {
+          "src": "S09E09",
+          "start": 244.035,
+          "end": 1265.81,
+          "desc": "184 · Main story"
+        },
+        {
+          "src": "S09E10",
+          "start": 0,
+          "end": 230.021,
+          "desc": "185 · Before the opening"
+        },
+        {
+          "src": "S09E10",
+          "start": 319.986,
+          "end": 1206.71,
+          "desc": "185 · Main story"
+        },
+        {
+          "src": "S09E11",
+          "start": 0,
+          "end": 113.03,
+          "desc": "186 · Before the opening"
+        },
+        {
+          "src": "S09E11",
+          "start": 202.994,
+          "end": 1266.81,
+          "desc": "186 · Main story"
+        }
+      ]
+    }
+  ]
+}

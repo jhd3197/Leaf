@@ -1,0 +1,174 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s02",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S02 - The Rescue Mission",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S02.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E02. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S01E09": {
+      "duration": 1389.075
+    },
+    "S01E10": {
+      "duration": 1387.005
+    },
+    "S01E11": {
+      "duration": 1388.116
+    },
+    "S01E12": {
+      "duration": 1396.396
+    },
+    "S01E13": {
+      "duration": 1389.417
+    },
+    "S01E14": {
+      "duration": 1387.07
+    },
+    "S01E15": {
+      "duration": 1388.053
+    },
+    "S01E16": {
+      "duration": 1397.075
+    },
+    "S01E17": {
+      "duration": 1388.088
+    },
+    "S01E18": {
+      "duration": 1389.075
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S02 - The Rescue Mission",
+      "segments": [
+        {
+          "src": "S01E09",
+          "start": 90.023,
+          "end": 1207.07,
+          "desc": "9 · Main story"
+        },
+        {
+          "src": "S01E10",
+          "start": 0,
+          "end": 140.007,
+          "desc": "10 · Before the opening"
+        },
+        {
+          "src": "S01E10",
+          "start": 230.03,
+          "end": 1205.0,
+          "desc": "10 · Main story"
+        },
+        {
+          "src": "S01E11",
+          "start": 0,
+          "end": 146.012,
+          "desc": "11 · Before the opening"
+        },
+        {
+          "src": "S01E11",
+          "start": 236.036,
+          "end": 1206.14,
+          "desc": "11 · Main story"
+        },
+        {
+          "src": "S01E12",
+          "start": 0,
+          "end": 100.033,
+          "desc": "12 · Before the opening"
+        },
+        {
+          "src": "S01E12",
+          "start": 189.99,
+          "end": 1206.21,
+          "desc": "12 · Main story"
+        },
+        {
+          "src": "S01E13",
+          "start": 0,
+          "end": 114.047,
+          "desc": "13 · Before the opening"
+        },
+        {
+          "src": "S01E13",
+          "start": 204.004,
+          "end": 1207.41,
+          "desc": "13 · Main story"
+        },
+        {
+          "src": "S01E14",
+          "start": 0,
+          "end": 244.978,
+          "desc": "14 · Before the opening"
+        },
+        {
+          "src": "S01E14",
+          "start": 335.001,
+          "end": 1205.07,
+          "desc": "14 · Main story"
+        },
+        {
+          "src": "S01E15",
+          "start": 0,
+          "end": 392.993,
+          "desc": "15 · Before the opening"
+        },
+        {
+          "src": "S01E15",
+          "start": 482.949,
+          "end": 1206.07,
+          "desc": "15 · Main story"
+        },
+        {
+          "src": "S01E16",
+          "start": 0,
+          "end": 175.041,
+          "desc": "16 · Before the opening"
+        },
+        {
+          "src": "S01E16",
+          "start": 264.998,
+          "end": 1206.07,
+          "desc": "16 · Main story"
+        },
+        {
+          "src": "S01E17",
+          "start": 0,
+          "end": 207.007,
+          "desc": "17 · Before the opening"
+        },
+        {
+          "src": "S01E17",
+          "start": 297.03,
+          "end": 1206.07,
+          "desc": "17 · Main story"
+        },
+        {
+          "src": "S01E18",
+          "start": 0,
+          "end": 58.058,
+          "desc": "18 · Before the opening"
+        },
+        {
+          "src": "S01E18",
+          "start": 148.015,
+          "end": 1207.07,
+          "desc": "18 · Main story"
+        }
+      ]
+    }
+  ]
+}

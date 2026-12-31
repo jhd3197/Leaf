@@ -1,0 +1,141 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x25",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X25 - Jiraiya’s Scroll II",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X25.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E38. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S20E11": {
+      "duration": 1384.658
+    },
+    "S20E12": {
+      "duration": 1385.15
+    },
+    "S20E13": {
+      "duration": 1385.193
+    },
+    "S20E14": {
+      "duration": 1385.022
+    },
+    "S20E15": {
+      "duration": 1385.149
+    },
+    "S20E16": {
+      "duration": 1384.617
+    },
+    "S20E17": {
+      "duration": 1383.934
+    },
+    "S20E18": {
+      "duration": 1384.937
+    },
+    "S20E19": {
+      "duration": 1385.491
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X25 - Jiraiya’s Scroll II",
+      "segments": [
+        {
+          "src": "S20E11",
+          "start": 90.382,
+          "end": 1263.72,
+          "desc": "442 · Main story"
+        },
+        {
+          "src": "S20E12",
+          "start": 0,
+          "end": 75.617,
+          "desc": "443 · Before the opening"
+        },
+        {
+          "src": "S20E12",
+          "start": 165.29,
+          "end": 1264.14,
+          "desc": "443 · Main story"
+        },
+        {
+          "src": "S20E13",
+          "start": 0,
+          "end": 29.029,
+          "desc": "444 · Before the opening"
+        },
+        {
+          "src": "S20E13",
+          "start": 118.66,
+          "end": 1264.47,
+          "desc": "444 · Main story"
+        },
+        {
+          "src": "S20E14",
+          "start": 90.548,
+          "end": 1264.35,
+          "desc": "445 · Main story"
+        },
+        {
+          "src": "S20E15",
+          "start": 90.548,
+          "end": 1264.51,
+          "desc": "446 · Main story"
+        },
+        {
+          "src": "S20E16",
+          "start": 0,
+          "end": 99.015,
+          "desc": "447 · Before the opening"
+        },
+        {
+          "src": "S20E16",
+          "start": 188.772,
+          "end": 1263.97,
+          "desc": "447 · Main story"
+        },
+        {
+          "src": "S20E17",
+          "start": 90.299,
+          "end": 1263.26,
+          "desc": "448 · Main story"
+        },
+        {
+          "src": "S20E18",
+          "start": 0,
+          "end": 153.028,
+          "desc": "449 · Before the opening"
+        },
+        {
+          "src": "S20E18",
+          "start": 242.576,
+          "end": 1264.3,
+          "desc": "449 · Main story"
+        },
+        {
+          "src": "S20E19",
+          "start": 0,
+          "end": 37.037,
+          "desc": "450 · Before the opening"
+        },
+        {
+          "src": "S20E19",
+          "start": 126.793,
+          "end": 1264.85,
+          "desc": "450 · Main story"
+        }
+      ]
+    }
+  ]
+}

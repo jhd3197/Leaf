@@ -1,0 +1,129 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s25",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S25 - The Founders",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S25.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E25. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S17E01": {
+      "duration": 1386.238
+    },
+    "S17E02": {
+      "duration": 1390.569
+    },
+    "S17E03": {
+      "duration": 1386.238
+    },
+    "S17E04": {
+      "duration": 1386.857
+    },
+    "S17E05": {
+      "duration": 1386.281
+    },
+    "S17E06": {
+      "duration": 1390.654
+    },
+    "S17E07": {
+      "duration": 1386.324
+    },
+    "S17E08": {
+      "duration": 1386.068
+    },
+    "S17E09": {
+      "duration": 1385.491
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S25 - The Founders",
+      "segments": [
+        {
+          "src": "S17E01",
+          "start": 0,
+          "end": 305.972,
+          "desc": "362 · Before the opening"
+        },
+        {
+          "src": "S17E01",
+          "start": 395.687,
+          "end": 1265.31,
+          "desc": "362 · Main story"
+        },
+        {
+          "src": "S17E02",
+          "start": 91.008,
+          "end": 1265.06,
+          "desc": "363 · Main story"
+        },
+        {
+          "src": "S17E03",
+          "start": 91.008,
+          "end": 1265.39,
+          "desc": "364 · Main story"
+        },
+        {
+          "src": "S17E04",
+          "start": 91.008,
+          "end": 1265.97,
+          "desc": "365 · Main story"
+        },
+        {
+          "src": "S17E05",
+          "start": 91.008,
+          "end": 1265.35,
+          "desc": "366 · Main story"
+        },
+        {
+          "src": "S17E06",
+          "start": 0,
+          "end": 58.058,
+          "desc": "367 · Before the opening"
+        },
+        {
+          "src": "S17E06",
+          "start": 148.065,
+          "end": 1265.26,
+          "desc": "367 · Main story"
+        },
+        {
+          "src": "S17E07",
+          "start": 91.008,
+          "end": 1265.31,
+          "desc": "368 · Main story"
+        },
+        {
+          "src": "S17E08",
+          "start": 0,
+          "end": 52.052,
+          "desc": "369 · Before the opening"
+        },
+        {
+          "src": "S17E08",
+          "start": 142.017,
+          "end": 1265.1,
+          "desc": "369 · Main story"
+        },
+        {
+          "src": "S17E09",
+          "start": 91.008,
+          "end": 1264.56,
+          "desc": "370 · Main story"
+        }
+      ]
+    }
+  ]
+}

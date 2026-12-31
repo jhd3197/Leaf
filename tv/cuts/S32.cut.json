@@ -1,0 +1,144 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s32",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S32 - Sunrise and Drifting Clouds",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S32.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E32. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S22E26": {
+      "duration": 1384.681
+    },
+    "S22E27": {
+      "duration": 1382.526
+    },
+    "S22E28": {
+      "duration": 1385.065
+    },
+    "S22E29": {
+      "duration": 1385.449
+    },
+    "S22E30": {
+      "duration": 1385.406
+    },
+    "S22E31": {
+      "duration": 1384.446
+    },
+    "S22E32": {
+      "duration": 1404.129
+    },
+    "S22E33": {
+      "duration": 1389.095
+    },
+    "S22E34": {
+      "duration": 1403.63
+    },
+    "S22E35": {
+      "duration": 1388.845
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S32 - Sunrise and Drifting Clouds",
+      "segments": [
+        {
+          "src": "S22E26",
+          "start": 0,
+          "end": 69.986,
+          "desc": "484 · Before the opening"
+        },
+        {
+          "src": "S22E26",
+          "start": 159.993,
+          "end": 1264.81,
+          "desc": "484 · Main story"
+        },
+        {
+          "src": "S22E27",
+          "start": 90.966,
+          "end": 1263.39,
+          "desc": "485 · Main story"
+        },
+        {
+          "src": "S22E28",
+          "start": 91.008,
+          "end": 1264.39,
+          "desc": "486 · Main story"
+        },
+        {
+          "src": "S22E29",
+          "start": 91.008,
+          "end": 1264.76,
+          "desc": "487 · Main story"
+        },
+        {
+          "src": "S22E30",
+          "start": 90.966,
+          "end": 1264.39,
+          "desc": "488 · Main story"
+        },
+        {
+          "src": "S22E31",
+          "start": 91.008,
+          "end": 1263.93,
+          "desc": "489 · Main story"
+        },
+        {
+          "src": "S22E32",
+          "start": 0,
+          "end": 34.034,
+          "desc": "490 · Before the opening"
+        },
+        {
+          "src": "S22E32",
+          "start": 123.999,
+          "end": 1264.72,
+          "desc": "490 · Main story"
+        },
+        {
+          "src": "S22E33",
+          "start": 0,
+          "end": 52.052,
+          "desc": "491 · Before the opening"
+        },
+        {
+          "src": "S22E33",
+          "start": 142.017,
+          "end": 1264.72,
+          "desc": "491 · Main story"
+        },
+        {
+          "src": "S22E34",
+          "start": 0,
+          "end": 16.015,
+          "desc": "492 · Before the opening"
+        },
+        {
+          "src": "S22E34",
+          "start": 106.023,
+          "end": 1263.97,
+          "desc": "492 · Main story"
+        },
+        {
+          "src": "S22E35",
+          "start": 91.008,
+          "end": 1264.47,
+          "desc": "493 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x02",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X02 - The Siege",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X02.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E15. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S03E11": {
+      "duration": 1389.374
+    },
+    "S03E12": {
+      "duration": 1388.414
+    },
+    "S03E13": {
+      "duration": 1397.396
+    },
+    "S03E14": {
+      "duration": 1387.135
+    },
+    "S03E15": {
+      "duration": 1387.07
+    },
+    "S03E16": {
+      "duration": 1387.052
+    },
+    "S03E17": {
+      "duration": 1387.005
+    },
+    "S03E18": {
+      "duration": 1394.793
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X02 - The Siege",
+      "segments": [
+        {
+          "src": "S03E11",
+          "start": 0,
+          "end": 70.003,
+          "desc": "64 · Before the opening"
+        },
+        {
+          "src": "S03E11",
+          "start": 160.027,
+          "end": 1207.41,
+          "desc": "64 · Main story"
+        },
+        {
+          "src": "S03E12",
+          "start": 0,
+          "end": 402.002,
+          "desc": "65 · Before the opening"
+        },
+        {
+          "src": "S03E12",
+          "start": 491.958,
+          "end": 1206.41,
+          "desc": "65 · Main story"
+        },
+        {
+          "src": "S03E13",
+          "start": 0,
+          "end": 197.998,
+          "desc": "66 · Before the opening"
+        },
+        {
+          "src": "S03E13",
+          "start": 288.021,
+          "end": 1207.41,
+          "desc": "66 · Main story"
+        },
+        {
+          "src": "S03E14",
+          "start": 0,
+          "end": 159.026,
+          "desc": "67 · Before the opening"
+        },
+        {
+          "src": "S03E14",
+          "start": 248.982,
+          "end": 1205.07,
+          "desc": "67 · Main story"
+        },
+        {
+          "src": "S03E15",
+          "start": 0,
+          "end": 185.986,
+          "desc": "68 · Before the opening"
+        },
+        {
+          "src": "S03E15",
+          "start": 276.009,
+          "end": 1205.07,
+          "desc": "68 · Main story"
+        },
+        {
+          "src": "S03E16",
+          "start": 0,
+          "end": 77.009,
+          "desc": "69 · Before the opening"
+        },
+        {
+          "src": "S03E16",
+          "start": 167.033,
+          "end": 1205.07,
+          "desc": "69 · Main story"
+        },
+        {
+          "src": "S03E17",
+          "start": 0,
+          "end": 31.031,
+          "desc": "70 · Before the opening"
+        },
+        {
+          "src": "S03E17",
+          "start": 120.988,
+          "end": 1205.0,
+          "desc": "70 · Main story"
+        },
+        {
+          "src": "S03E18",
+          "start": 0,
+          "end": 39.038,
+          "desc": "71 · Before the opening"
+        },
+        {
+          "src": "S03E18",
+          "start": 128.995,
+          "end": 1265.0,
+          "desc": "71 · Main story"
+        }
+      ]
+    }
+  ]
+}

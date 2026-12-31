@@ -1,0 +1,177 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s15",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S15 - The Weight of a Choice",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S15.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E15. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S10E10": {
+      "duration": 1390.312
+    },
+    "S10E11": {
+      "duration": 1391.097
+    },
+    "S10E12": {
+      "duration": 1391.017
+    },
+    "S10E13": {
+      "duration": 1391.657
+    },
+    "S10E14": {
+      "duration": 1392.098
+    },
+    "S10E15": {
+      "duration": 1390.18
+    },
+    "S10E16": {
+      "duration": 1391.723
+    },
+    "S10E17": {
+      "duration": 1393.141
+    },
+    "S10E18": {
+      "duration": 1392.557
+    },
+    "S10E19": {
+      "duration": 1413.503
+    },
+    "S10E20": {
+      "duration": 1391.764
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S15 - The Weight of a Choice",
+      "segments": [
+        {
+          "src": "S10E10",
+          "start": 0,
+          "end": 147.856,
+          "desc": "206 · Before the opening"
+        },
+        {
+          "src": "S10E10",
+          "start": 235.485,
+          "end": 1266.31,
+          "desc": "206 · Main story"
+        },
+        {
+          "src": "S10E11",
+          "start": 0,
+          "end": 167.959,
+          "desc": "207 · Before the opening"
+        },
+        {
+          "src": "S10E11",
+          "start": 257.591,
+          "end": 1267.06,
+          "desc": "207 · Main story"
+        },
+        {
+          "src": "S10E12",
+          "start": 0,
+          "end": 137.888,
+          "desc": "208 · Before the opening"
+        },
+        {
+          "src": "S10E12",
+          "start": 227.06,
+          "end": 1267.06,
+          "desc": "208 · Main story"
+        },
+        {
+          "src": "S10E13",
+          "start": 0,
+          "end": 172.047,
+          "desc": "209 · Before the opening"
+        },
+        {
+          "src": "S10E13",
+          "start": 262.012,
+          "end": 1206.41,
+          "desc": "209 · Main story"
+        },
+        {
+          "src": "S10E14",
+          "start": 0,
+          "end": 48.882,
+          "desc": "210 · Before the opening"
+        },
+        {
+          "src": "S10E14",
+          "start": 138.847,
+          "end": 1266.64,
+          "desc": "210 · Main story"
+        },
+        {
+          "src": "S10E15",
+          "start": 90.507,
+          "end": 1265.56,
+          "desc": "211 · Main story"
+        },
+        {
+          "src": "S10E16",
+          "start": 0,
+          "end": 200.826,
+          "desc": "212 · Before the opening"
+        },
+        {
+          "src": "S10E16",
+          "start": 290.874,
+          "end": 1206.16,
+          "desc": "212 · Main story"
+        },
+        {
+          "src": "S10E17",
+          "start": 91.008,
+          "end": 1268.18,
+          "desc": "213 · Main story"
+        },
+        {
+          "src": "S10E18",
+          "start": 0,
+          "end": 438.855,
+          "desc": "214 · Before the opening"
+        },
+        {
+          "src": "S10E18",
+          "start": 528.862,
+          "end": 1267.6,
+          "desc": "214 · Main story"
+        },
+        {
+          "src": "S10E19",
+          "start": 0,
+          "end": 186.853,
+          "desc": "215 · Before the opening"
+        },
+        {
+          "src": "S10E19",
+          "start": 276.902,
+          "end": 1267.56,
+          "desc": "215 · Main story"
+        },
+        {
+          "src": "S10E20",
+          "start": 90.048,
+          "end": 1266.85,
+          "desc": "216 · Main story"
+        }
+      ]
+    }
+  ]
+}

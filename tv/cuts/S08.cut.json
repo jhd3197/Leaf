@@ -1,0 +1,138 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s08",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S08 - The Serpent’s Pupil",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S08.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E08. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S06E01": {
+      "duration": 1389.417
+    },
+    "S06E02": {
+      "duration": 1390.42
+    },
+    "S06E03": {
+      "duration": 1388.387
+    },
+    "S06E04": {
+      "duration": 1398.398
+    },
+    "S06E05": {
+      "duration": 1388.072
+    },
+    "S06E06": {
+      "duration": 1389.417
+    },
+    "S06E07": {
+      "duration": 1390.42
+    },
+    "S06E08": {
+      "duration": 1397.396
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S08 - The Serpent’s Pupil",
+      "segments": [
+        {
+          "src": "S06E01",
+          "start": 0,
+          "end": 328.995,
+          "desc": "113 · Before the opening"
+        },
+        {
+          "src": "S06E01",
+          "start": 419.019,
+          "end": 1267.4,
+          "desc": "113 · Main story"
+        },
+        {
+          "src": "S06E02",
+          "start": 0,
+          "end": 27.027,
+          "desc": "114 · Before the opening"
+        },
+        {
+          "src": "S06E02",
+          "start": 117.05,
+          "end": 1268.4,
+          "desc": "114 · Main story"
+        },
+        {
+          "src": "S06E03",
+          "start": 0,
+          "end": 225.025,
+          "desc": "115 · Before the opening"
+        },
+        {
+          "src": "S06E03",
+          "start": 314.981,
+          "end": 1266.4,
+          "desc": "115 · Main story"
+        },
+        {
+          "src": "S06E04",
+          "start": 0,
+          "end": 290.023,
+          "desc": "116 · Before the opening"
+        },
+        {
+          "src": "S06E04",
+          "start": 379.98,
+          "end": 1208.41,
+          "desc": "116 · Main story"
+        },
+        {
+          "src": "S06E05",
+          "start": 0,
+          "end": 302.969,
+          "desc": "117 · Before the opening"
+        },
+        {
+          "src": "S06E05",
+          "start": 392.993,
+          "end": 1206.41,
+          "desc": "117 · Main story"
+        },
+        {
+          "src": "S06E06",
+          "start": 0,
+          "end": 294.361,
+          "desc": "118 · Before the opening"
+        },
+        {
+          "src": "S06E06",
+          "start": 384.318,
+          "end": 1207.74,
+          "desc": "118 · Main story"
+        },
+        {
+          "src": "S06E07",
+          "start": 90.023,
+          "end": 1268.4,
+          "desc": "119 · Main story"
+        },
+        {
+          "src": "S06E08",
+          "start": 90.023,
+          "end": 1267.4,
+          "desc": "120 · Main story"
+        }
+      ]
+    }
+  ]
+}
