@@ -1,0 +1,138 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x15",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X15 - Ghosts of the Past",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X15.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E28. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S14E08": {
+      "duration": 1384.937
+    },
+    "S14E09": {
+      "duration": 1385.812
+    },
+    "S14E10": {
+      "duration": 1385.619
+    },
+    "S14E11": {
+      "duration": 1386.024
+    },
+    "S14E12": {
+      "duration": 1386.622
+    },
+    "S14E13": {
+      "duration": 1386.238
+    },
+    "S14E14": {
+      "duration": 1388.243
+    },
+    "S14E15": {
+      "duration": 1385.982
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X15 - Ghosts of the Past",
+      "segments": [
+        {
+          "src": "S14E08",
+          "start": 0,
+          "end": 281.031,
+          "desc": "303 · Before the opening"
+        },
+        {
+          "src": "S14E08",
+          "start": 370.996,
+          "end": 1264.51,
+          "desc": "303 · Main story"
+        },
+        {
+          "src": "S14E09",
+          "start": 0,
+          "end": 327.994,
+          "desc": "304 · Before the opening"
+        },
+        {
+          "src": "S14E09",
+          "start": 417.959,
+          "end": 1265.35,
+          "desc": "304 · Main story"
+        },
+        {
+          "src": "S14E10",
+          "start": 0,
+          "end": 211.002,
+          "desc": "305 · Before the opening"
+        },
+        {
+          "src": "S14E10",
+          "start": 300.967,
+          "end": 1265.06,
+          "desc": "305 · Main story"
+        },
+        {
+          "src": "S14E11",
+          "start": 0,
+          "end": 358.024,
+          "desc": "306 · Before the opening"
+        },
+        {
+          "src": "S14E11",
+          "start": 447.989,
+          "end": 1265.47,
+          "desc": "306 · Main story"
+        },
+        {
+          "src": "S14E12",
+          "start": 0,
+          "end": 93.051,
+          "desc": "307 · Before the opening"
+        },
+        {
+          "src": "S14E12",
+          "start": 183.016,
+          "end": 1265.68,
+          "desc": "307 · Main story"
+        },
+        {
+          "src": "S14E13",
+          "start": 90.965,
+          "end": 1265.26,
+          "desc": "308 · Main story"
+        },
+        {
+          "src": "S14E14",
+          "start": 0,
+          "end": 258.007,
+          "desc": "309 · Before the opening"
+        },
+        {
+          "src": "S14E14",
+          "start": 347.973,
+          "end": 1267.72,
+          "desc": "309 · Main story"
+        },
+        {
+          "src": "S14E15",
+          "start": 90.965,
+          "end": 1265.1,
+          "desc": "310 · Main story"
+        }
+      ]
+    }
+  ]
+}

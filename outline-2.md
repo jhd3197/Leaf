@@ -1,6 +1,6 @@
 # Leaf II · The Chunin Trials (draft)
 
-[Volume II recipe](cuts/chunin-trials.cut.json) · [Cover](assets/volume-2.jpg) · [Both volumes](README.md)
+[Volume II recipe](cuts/chunin-trials.cut.json) · [Cover](assets/volume-2.jpg) · [All volumes](README.md#watch-order)
 
 What stays, what goes, and why. It gives away the whole story.
 

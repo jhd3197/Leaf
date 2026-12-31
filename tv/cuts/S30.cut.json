@@ -1,0 +1,177 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s30",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S30 - The First Chakra",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S30.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E30. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S21E08": {
+      "duration": 1385.406
+    },
+    "S22E01": {
+      "duration": 1384.787
+    },
+    "S22E02": {
+      "duration": 1379.646
+    },
+    "S22E03": {
+      "duration": 1384.404
+    },
+    "S22E04": {
+      "duration": 1384.574
+    },
+    "S22E05": {
+      "duration": 1380.158
+    },
+    "S22E12": {
+      "duration": 1380.18
+    },
+    "S22E13": {
+      "duration": 1388.116
+    },
+    "S22E14": {
+      "duration": 1384.574
+    },
+    "S22E15": {
+      "duration": 1384.787
+    },
+    "S22E16": {
+      "duration": 1384.148
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S30 - The First Chakra",
+      "segments": [
+        {
+          "src": "S21E08",
+          "start": 587.043,
+          "end": 1265.18,
+          "desc": "458 · Return to the battlefield"
+        },
+        {
+          "src": "S22E01",
+          "start": 0,
+          "end": 180.055,
+          "desc": "459 · Before the opening"
+        },
+        {
+          "src": "S22E01",
+          "start": 269.978,
+          "end": 1264.64,
+          "desc": "459 · Main story"
+        },
+        {
+          "src": "S22E02",
+          "start": 0,
+          "end": 63.48,
+          "desc": "460 · Before the opening"
+        },
+        {
+          "src": "S22E02",
+          "start": 152.986,
+          "end": 1259.43,
+          "desc": "460 · Main story"
+        },
+        {
+          "src": "S22E03",
+          "start": 90.965,
+          "end": 1264.1,
+          "desc": "461 · Main story"
+        },
+        {
+          "src": "S22E04",
+          "start": 90.965,
+          "end": 1264.18,
+          "desc": "462 · Main story"
+        },
+        {
+          "src": "S22E05",
+          "start": 0,
+          "end": 87.045,
+          "desc": "463 · Before the opening"
+        },
+        {
+          "src": "S22E05",
+          "start": 177.01,
+          "end": 1259.8,
+          "desc": "463 · Main story"
+        },
+        {
+          "src": "S22E12",
+          "start": 0,
+          "end": 41.041,
+          "desc": "470 · Before the opening"
+        },
+        {
+          "src": "S22E12",
+          "start": 130.964,
+          "end": 1260.09,
+          "desc": "470 · Main story"
+        },
+        {
+          "src": "S22E13",
+          "start": 0,
+          "end": 67.025,
+          "desc": "471 · Before the opening"
+        },
+        {
+          "src": "S22E13",
+          "start": 156.99,
+          "end": 1267.81,
+          "desc": "471 · Main story"
+        },
+        {
+          "src": "S22E14",
+          "start": 0,
+          "end": 55.055,
+          "desc": "472 · Before the opening"
+        },
+        {
+          "src": "S22E14",
+          "start": 144.978,
+          "end": 1264.26,
+          "desc": "472 · Main story"
+        },
+        {
+          "src": "S22E15",
+          "start": 0,
+          "end": 255.005,
+          "desc": "473 · Before the opening"
+        },
+        {
+          "src": "S22E15",
+          "start": 344.97,
+          "end": 1264.51,
+          "desc": "473 · Main story"
+        },
+        {
+          "src": "S22E16",
+          "start": 0,
+          "end": 166.041,
+          "desc": "474 · Before the opening"
+        },
+        {
+          "src": "S22E16",
+          "start": 255.964,
+          "end": 1263.93,
+          "desc": "474 · Main story"
+        }
+      ]
+    }
+  ]
+}

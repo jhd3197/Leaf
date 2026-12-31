@@ -1,0 +1,129 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x01",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X01 - The Twelve Guardians",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X01.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E14. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S03E04": {
+      "duration": 1398.398
+    },
+    "S03E05": {
+      "duration": 1389.624
+    },
+    "S03E06": {
+      "duration": 1389.417
+    },
+    "S03E07": {
+      "duration": 1387.999
+    },
+    "S03E08": {
+      "duration": 1397.396
+    },
+    "S03E09": {
+      "duration": 1387.412
+    },
+    "S03E10": {
+      "duration": 1389.417
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X01 - The Twelve Guardians",
+      "segments": [
+        {
+          "src": "S03E04",
+          "start": 90.023,
+          "end": 1208.41,
+          "desc": "57 · Main story"
+        },
+        {
+          "src": "S03E05",
+          "start": 0,
+          "end": 154.021,
+          "desc": "58 · Before the opening"
+        },
+        {
+          "src": "S03E05",
+          "start": 244.044,
+          "end": 1207.34,
+          "desc": "58 · Main story"
+        },
+        {
+          "src": "S03E06",
+          "start": 0,
+          "end": 185.986,
+          "desc": "59 · Before the opening"
+        },
+        {
+          "src": "S03E06",
+          "start": 276.009,
+          "end": 1207.41,
+          "desc": "59 · Main story"
+        },
+        {
+          "src": "S03E07",
+          "start": 0,
+          "end": 192.993,
+          "desc": "60 · Before the opening"
+        },
+        {
+          "src": "S03E07",
+          "start": 283.016,
+          "end": 1205.07,
+          "desc": "60 · Main story"
+        },
+        {
+          "src": "S03E08",
+          "start": 0,
+          "end": 31.031,
+          "desc": "61 · Before the opening"
+        },
+        {
+          "src": "S03E08",
+          "start": 120.988,
+          "end": 1207.41,
+          "desc": "61 · Main story"
+        },
+        {
+          "src": "S03E09",
+          "start": 0,
+          "end": 284.017,
+          "desc": "62 · Before the opening"
+        },
+        {
+          "src": "S03E09",
+          "start": 373.974,
+          "end": 1205.0,
+          "desc": "62 · Main story"
+        },
+        {
+          "src": "S03E10",
+          "start": 0,
+          "end": 225.025,
+          "desc": "63 · Before the opening"
+        },
+        {
+          "src": "S03E10",
+          "start": 314.981,
+          "end": 1207.41,
+          "desc": "63 · Main story"
+        }
+      ]
+    }
+  ]
+}

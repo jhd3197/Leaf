@@ -1,0 +1,104 @@
+{
+ "schema": 2,
+ "kind": "timeline",
+ "id": "jhd3197/leaf-5",
+ "version": "0.1.0-draft",
+ "title": "Leaf V: The Road Ahead (Draft)",
+ "type": "movie",
+ "extra_of": "jhd3197/leaf",
+ "series": {
+  "title": "Leaf",
+  "tvdb_id": 78857
+ },
+ "credits": {
+  "author": "jhd3197",
+  "based_on": "Own cut of episodes 141, 142, 220 (selected scenes)",
+  "license": "CC-BY-4.0"
+ },
+ "notes": [
+  "This is the short ending after IV. It joins the end of 141, the start of 142 and two scenes from 220. Skip V if you watch Sides C and H, which already include these scenes.",
+  "Draft timed against the English track. Check the joins on your release before building."
+ ],
+ "sources": {
+  "S04E10": {
+   "duration": 1360.735
+  },
+  "S04E11": {
+   "duration": 1362.403
+  },
+  "S05E41": {
+   "duration": 1359.984
+  }
+ },
+ "parts": [
+  {
+   "title": "Leaf V: The Road Ahead (Draft)",
+   "segments": [
+    {
+     "src": "S04E10",
+     "start": 1067.28,
+     "end": 1265.269,
+     "desc": "141EA · A request for an apprenticeship",
+     "anchors": {
+      "start": {
+       "a": "a1:saYqdqYspVZtyyrF3tNXFVmVmxGq062ys7GrGKJnctZYqykqFq3XUlZtSTraqYmVeK1yETtRVybLEpmbIxMXMrJGNCilNUjpq0JKS0tcxWqclLjK1SlqKlUrFK0a0TlZQierZSblrJtaKtNIVupkVsWRtzWxos9Ntrup1xUrO6LTuaWnLKOyUllQlalhZ1wkrNSDmOtRUNOlZaUZlUrVUrIyWWlrSUKVmi2xRat5U2OrJm7bJ1RaWrZI2KbllZUm3Y2kK00QkcmqqolNVVaUuWqmZLL2yXzNLVVbtZs7NI907VqakimSmTVqJqMwnVXNFGtNkm6rlaPWSrYjQ6UVTuRDdp1xabfsOrLJckwtdw7hDsU2WmdnSmelda6VZlLxRbrYqvnZNnLlfrr8lWvYs6SS1zalUySmTVqkyO+0+IrM934wZ55zGhxsXDK1OnqeJReGCv81DhzR7UpopJmdItOdJkjOhTmY1xWrY3WNqnbOpKE16TZK2bnU5VrA",
+       "v": "v1:sLCwsq7qzuaxsbKmqsrK5LGxsLKu6s7isbGwsq7qzuKxsbKmqsrK5LGxsLKu6s7isbGwsq7qzuKxsbKm6srK5LGxsLKu6s7isbGwsq7qzuKxsbKm6srK5OnxsLKy5urOeTH46PBychJ4eLCw8GhwcHhYmLS8dFR0eFiYtLR0VHTMGD7y4ODJzMwYPvLg4OjMzBw28uDg6MzMHDby4ODozMwcNvLg4OjMzBw28uDg6MyMHDby4ODgzIwcdvLg4ODMjBx28uDg4MyMHHLw4ODg7JwccvDg4ODsnBxy8eDg4OycHHLx4ODg7Jwcc/Hg4ODsmhJj6fjw8OwSEmLo2PhwaA=="
+      },
+      "end": {
+       "a": "a1:DM4FC1cZLrF4s4yt49LnnQtOqU8WtpVnIs3Uqlqs6WF2u1bQJZp1laNqNCckStVqkCqU2nQjLinVWVpUtM02tid22tJVJi66SyJ9k5K2nGolVzMWa2Ym7K5GWrVSilZ0TJVelq26tJ0jLYw1HkvrIDG6YzqmTZTRIja5LGpVb4qKl3VHFQ5WXEOViZaosnuSrVrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxlUVqxfMqapULOabrSoozRGbVXEWMHqR5DeYmq4U6bY1WKsqfWqzTl2ZssYymrp1KK6NFCo1fVEyVFtEriZTkk2VXq2quQorWfPKTq1l1ZUcUo4TRFK2a7pXKtU3ruwSo5HS8rVTM0oXpSMyFCVqpajVrFNLpatayUldTSSVUknyqVskMqlqqxbtWnNbLmFqlVluStR6ks6Z1ukmxtS2tK3Fje5bZG0aZZHg00TolWHTmUi5K7WpmxZba5KdQ/E9W1qq4jKi0WgxTNSmiA",
+       "v": "v1:V/OTHlTF6elz8pMeTM3paTPy0hYczWlps/LSlgxNaWmy+tKWjE1pabK60paMTWlhsrLyloxNaXGysvKWnE1pcZKy8tacLWtxlrLy1pwMa3GU1vTWnAhrc3TWdNacCGtzNFZ0VpwIKzN0VHRUnAgqM3RUVFQMCCojAAAAAAAAAAAIDISAQEBAIASAgEBAQGAgAMBAQEBAICDAQEBAQCAgIEBAQEBgICAAQEBAYCAgAABAYGAgICCAAGAgICCggIAAICAgIKCAgAAgICCggICAACAgoJCAgAAAICCwkICAAAAgMJCAgAAAADAwkICAAAAAMBCQgEAAAAAQEIDAQAAAAA=="
+      }
+     }
+    },
+    {
+     "src": "S04E11",
+     "start": 95.1,
+     "end": 507.637,
+     "desc": "142EA · The village trains again. A teacher leaves his pupil something to study",
+     "anchors": {
+      "start": {
+       "a": "a1:Vfc2VU9TYyka7pRyw2bMutFWsJyMKOS7SZaaZzGerFbpMxlJ10NwxEwrK3EJbJpWDO1t0tUqmluko2loWRVLFKKTD2tZWFkS0RVR87kSlRpTqntpNjEddXMqbPdamlqpLSyzVi6qjTaUTm9lqKJllPdKzqqnJk11qZ5C3O1VKma4eZrG8ZyaqBZklS1UdlLdk2vhrKtVnjat06VcMV0UqYya0LLSDbixrUq8tc8kqUktvUhFBVrKVF4aaRVO7WtWEy1KUlKoKxhTrTlSEPYlWReW6dpas7r2spln9O2WM1TsZaq2JapSpFTZRNNSreM+pStMs22wlVo1FBEatyLJpGQ2iciykFZx2SRuLY2c1TaiMatuaQmppc1SFknERnXZ2qi106aYTnV7GZDOurPpHcIqF9UcRLI8dppVRqxpVwctWmGWiW1kajMy2laxYqpiY0qWFdSa4qVGubHFrEuZVG1d6QkostbqivNVrFkazSVUXlSq4yqWlGVGjJeA",
+       "v": "v1:HR0LWpyZef8dFQtamp25/x01GRu6tbh5HTUZm7q1qPldNRmbOjQouRU0GZs6Nm24lTQZGzoybTiVNDAbO3JteJU0OBs7cnxIlbR4EztyfOy1NHgTO7P67TU0aDM5s+rsNSVoMjkz+uw1JeiyOTPz6jVl6LIzM3PqLWXssjMzc6oHAk8wIw+ZOQMBTTAxB5kZAwFPODEHnRkPQE44MAOMHAxCThgQA44cDENPGRABjx4EQ2ddEIGHjgBDZ1wYgAePQGNmWFiAA49AYWdYWJADh2BhK0hIkAOHYGErSEyQAYcsZsbGjo6ODpaTo+NHR0cHyw3QUSOjo4PFjkg4kZHRQQ=="
+      },
+      "end": {
+       "a": "a1:bVWcSdR41wriqkqOl+Q1z5WxViaM3rOkTIitGZVOgnHhauLpjkqYxfctS1TVWVrUti6jSqutapOVZWaFZldk1aW5avS/ZlKTfTlJtjZtSjSOfTa0aa3KmFNs1kqwpF2InbqxqbmVPStxbyo1NkqcZQtSW0t2KiT0lmtU5RLJX3UsZaISqlqm3pom1TrBNWSzcpFXZqMlOqjlKlb6I2Z7a1TNJVKyqDYmcqOw8mqVdUe1ZnRzPSrdKiJ1VUrVNHrFKhZVMqVdayqEaZzcGiNMcGtY5l2tZ4KQq34ynytoYjLwtkDtVIMWTlOmHyy8Ww5mSdLmwdOmt1XTZlqVJyK1aSsvs+ZG5lJx6FoyR+TOJGaFFNs8qU57pFojLau6t01ArsK1Y0HVdTLq/Sac6ndxSzjVfGrEtDJwEKFcaMwkS7zRGIjSu7Jgpt2ko6HKp1FmXmJdaWV8NujsyedkyVpyD6Sc6Nh2SbqTN4FonAfNYtkkbhlmRGtxasSa10LA",
+       "v": "v1:kZWX08Pnl4+xtbfT4+eXj5G1t9Pj55ePsTU1U+Pnl40bM0Njo6ODwxsyQyOjo4PDGzJDo6Ojg8MbMmOjo6ODwysyU6Ojs4PDCzJTE5OTg+MLIkNDo6ODwwsiQ2Ojo4PDCyJDQ6Ojg8MbMkNjo6ODwxsyQ2Ojo4PDGzJDY6Ojg8NMtrSspry8nEy2tKymvLycTLa0rKa8vJxMtrSspry8nEy2tKymvLycTLa0rKa8vJxMtrSspry8nEy2tKymvLycTLa0rKacvJxMtrSsppy8nEy2tKymnLycTLa0rKacvJxMtrSsppy8nEy2tKymnLycTLa0rKacvJxMtrSsppy8nA=="
+      }
+     }
+    },
+    {
+     "src": "S05E41",
+     "start": 723.144,
+     "end": 808.521,
+     "desc": "220EA · The teacher comes back",
+     "anchors": {
+      "start": {
+       "a": "a1:tNN1wrRilbLUyW5aau8rGaospV5EVmc2sZNS3UqRelU1N0l0llrUuhZZLshaWEaPKU4mLUjfDppkqtbVb2qxy0yabFTJKVpM/drVTyacB9u1XMmUo2tWjqChosys61pXt0ZJVMnJWlKXM2tFWqrJubElKrLQTNVSpaxswpzFKtIqsW1lGSplG4S29qqEaxkWaxDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH6msqUpzQWW20A36TXKQE8ppbKGFM2JpjqqaW019cVD00P1W6rHH8qc05Y5LqlVIoCWyrWjImZZqnXfJbWvEbNXHszj9j01WzkxplvNsi0rupc9Ok6Si6NzXVanHBbYprU9Opbu2ntOzVRi6pWgldsUnFOlNFeujqq4rdUpOTR45caJLSorVVgvXVrP2xZzMpKLClpypJDtaW1YuUapNWK+2hpKnQhNWqt1Q5SqSlpNWysqCvR1Y5yTS5NWVIaiMnmUmdFm2pPlA",
+       "v": "v1:IACAyNraiMAgIIDI2NqIwCAggMjQ2ojAACCAyNDSiMABIIDI0NKIwAEhgMjQ0IjAASGA2NDQwMAFIYDJ0NHAyA0BgMHR0cDBDQGBgdHRwMENAYGB0dHAwQ0BAYHR0cDBDQMBgdHR0MENA6OB0dLQwQAAAAAAAAAAAAAAAAAAAACTE5OYHDgXH5MTk50cOBYPkxubnR44Fg/TGZmdHjgTD9MZmZ0cOBMP0ZmZnRw4E4/RmZmdHTgTj9GZmZ0dOBOH2ZmZnB08G4fZmZmcnTwZh5qXj53Y2FgYmhefHZnZ2BkSFR8dmZmZmRIdHxmYkZCYFg0fGZCQkJA1Lz87sLCwsA=="
+      },
+      "end": {
+       "a": "a1:qjLVqaaipllVDVS7KakdhlTCv6vdEq1TU4atRqYqyrUutDbabUVNZuWpRjlUpurS0nVNOdMqa2Ssss4amVT6g2VrbnRGVsysmqtasXTFRmbJarMalVLRZrVsrFSVV76msLiqjWyoUWWopy+LVdJUlq7wVWJMUqjcSZLuVoWqwNZtK0eVCLW01/2ySVKZ6lypJC9ItVsl21ltVqJUjTorSRIZY9WxPR9TasBeZrSJMrFCo1KmUkko2TU4p1Sxar7bPRqoNVissarOpStWVStVJalgp2uGtsoSqxVWlVSx2qdXqVqpruqJWZTG8pq1LE1cTpkuqjydUybaSe1aVJYJCjKNNRIaVq7lU7pFI+qleZMmxWrTLV2M1wJKqMusumTThfdkbZ7XStxaNekzNK0Ml4YmLijbDGhdjm1RUpocmqrVdcbEzZqe6psbMyH1LSckU1a15GozOSualSarYjVbi1LFS7ZHVurSzM69yLWuGyuZrlCiTK65jhSd23KA",
+       "v": "v1:XlZeVlw8pLTedlxWXHystNp2VFRcfKysyHRUVFx4qKzAdHRUXHioqMh0fFxceCioaPR8XHx4KKgI9Hx8fHgoqAjAfHh4ODgoGMBseHg4OChYwGx4eDB4KFhR6Xl5cXB40FHpeXlxcXjQEOFpeXFxccAQwGl5cXFxiBDCaHl5cHEDiZEREYmZGQOZkRERibkZA5uREZGJOTkDm5ERkYk5OQObkRGRiTkxAxuREZGJOTEDE5ERkZk5MQMTkTGRmTExAxORMZGZMTEDE5ExsRkxMQMTkTGxGTExAxMxMbERMTEDEzExpRExMQMTMSElETExAxMxJCURMTEEEjAkJBcxMQ=="
+      }
+     }
+    },
+    {
+     "src": "S05E41",
+     "start": 964.051,
+     "end": 1265.519,
+     "desc": "220EB · At the village gate. A last look back",
+     "anchors": {
+      "start": {
+       "a": "a1:qy8jWVkpzJZSrtsDYzHB3OWus8WIrEmZGV3BTTnS2paCmZrZmonJlLWtk7sMmTSi+YtNSw1kYkpYpQq0jFPIglRGjzHdPcv8FbSox8txmyjZG7E6XMEzcUapWFSnHVrbWSrKua7EdVy4qpmc1Sldtxqpls1OppxHRErXKyTKiWXGIoqcduzSlRbsTGWrbtXctSr1LtRJVs7Nrtatq1U8aO6sW0+1zWu5gcVsGrtQ7d1Uq/jqbRUVLBrpqiJsZU4LqTm2O+VQdsDOkF49NVLUmuBkkzO14w8sqempbNM/HUuywVhZOmldSojpDGpGuyhaoaXNV81m5VmflS1xKjGSTW6zI2VVmUrFtXMjVzRqjpJFzSk3UNMosaWjQLt7OhKDVVlr+rqQto228qsykVaWt6ZttiZX5jin6NdQSFGmrGQdeVyqnpP8o5Zrh1JJqscabKEH9fTXOWZjqhFSuRwdsTBvmnWqtwuOa0z+BjzK6cfHRkbMou8MhNinouHA",
+       "v": "v1:sjMystTU8OiyMzKy1NTw6LIzMrLU1PDosjMystTU8OiyMzKy1NTw6LIzMrLU1PDosjMystTU8OiM2NTQ1sTo+J3Z0NTUxMj4jNjQ1NTExOiM2dDQ3MzI+IzY0NLazOjozNjQ1NzM2OjI2NjY2szA8NzQ2tjczODo3NDa2NzI8OAxaU3MxE1pMzFpTczETWkzMWlNzMRNaTMxaU3MxE1hMzFpTczMTWEzMWlNzcxNaTMxeU3NzE1pM5jP6z0YmIwNWZ/HZBiYnA0Zj8ElGJiMDVmfx2QYmJwN7d2QpWXpaWjtzZilJelpaO3NmL0t6WVg7c2YrS3pZWDtzZitLellYA=="
+      },
+      "end": {
+       "a": "a1:S2bLViecrLXHTdbJES9VEdctZVtV20jGkqbTlSlOXlTUzaiskalaStyrNptZyqrJmjCNSXHeFMJVUpuqlsstk5W2s5yVVK9VSZqpvTK10vXKLdipKYsosuXiV1iQaVTLTLbKtqNdtWisVtkMrTU6qyUbKrWeywtqVTNpA1McymVeF2sim11T0pLaz1qbVNOLqrU10pKlcS6xtELDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/bJMbHUbQPjJS0Wly5bqs7ocJtLtdTqdtZVXi1b6jWlEldmmhUmqxc4qlUmbyJq1RMzbJStZTpS7UncmmxKizUc2LLUzYnZlUGpGpWq8K1as2qKmjV2Uj8mRiiptV6FGndFOqyVVypdG5YMbRq1bB1G06rYjs2VSjNLSZuVZJqjpUrIUqhKruaFBGpVrphGxIlVZU+OmmUdSp0qqus1L1ZSyutSqNylScqsaVpTJVLA",
+       "v": "v1:hZDgwchcXOyFkODByFxc7IWQ4MHIXFzshZDgwchcXOyFkODByFxcrIWQ4MHIXFyshZDgwchcXKyFkODByFxc7IWQ4MHIXFzshZDgwchcXKyFkODByFxcrIWQ4MHIXFyshZDgwchcXKyFkODByAxcrICQYEAADAiEAAAAAAAAAAAACBgwYMAgQAAIGBhwyJAgAAAIGDBgwBAAAAAIGHDgkAAAAAgYMGDIAAAAAAgYMGAAAAAACBgY8AAAAAAACBgwAAAAAAAACBgAAAAAAAAIGIAAAAAAAAAI4AAAAAAAAAgIwAAgAAAACAhggAAAAAAICAigAAAAAAgICDCgAAAACA=="
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

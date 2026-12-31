@@ -1,0 +1,210 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s04",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S04 - Tenchi Bridge",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S04.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E04. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S02E01": {
+      "duration": 1389.417
+    },
+    "S02E02": {
+      "duration": 1388.414
+    },
+    "S02E03": {
+      "duration": 1388.388
+    },
+    "S02E04": {
+      "duration": 1395.395
+    },
+    "S02E05": {
+      "duration": 1388.413
+    },
+    "S02E06": {
+      "duration": 1389.417
+    },
+    "S02E07": {
+      "duration": 1388.388
+    },
+    "S02E08": {
+      "duration": 1397.397
+    },
+    "S02E09": {
+      "duration": 1389.417
+    },
+    "S02E10": {
+      "duration": 1388.072
+    },
+    "S02E11": {
+      "duration": 1389.723
+    },
+    "S02E12": {
+      "duration": 1396.396
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S04 - Tenchi Bridge",
+      "segments": [
+        {
+          "src": "S02E01",
+          "start": 0,
+          "end": 198.999,
+          "desc": "33 · Before the opening"
+        },
+        {
+          "src": "S02E01",
+          "start": 289.022,
+          "end": 1207.41,
+          "desc": "33 · Main story"
+        },
+        {
+          "src": "S02E02",
+          "start": 0,
+          "end": 204.004,
+          "desc": "34 · Before the opening"
+        },
+        {
+          "src": "S02E02",
+          "start": 294.027,
+          "end": 1206.47,
+          "desc": "34 · Main story"
+        },
+        {
+          "src": "S02E03",
+          "start": 0,
+          "end": 243.977,
+          "desc": "35 · Before the opening"
+        },
+        {
+          "src": "S02E03",
+          "start": 334.0,
+          "end": 1206.47,
+          "desc": "35 · Main story"
+        },
+        {
+          "src": "S02E04",
+          "start": 0,
+          "end": 230.03,
+          "desc": "36 · Before the opening"
+        },
+        {
+          "src": "S02E04",
+          "start": 320.053,
+          "end": 1205.4,
+          "desc": "36 · Main story"
+        },
+        {
+          "src": "S02E05",
+          "start": 0,
+          "end": 150.017,
+          "desc": "37 · Before the opening"
+        },
+        {
+          "src": "S02E05",
+          "start": 240.04,
+          "end": 1206.47,
+          "desc": "37 · Main story"
+        },
+        {
+          "src": "S02E06",
+          "start": 0,
+          "end": 200.0,
+          "desc": "38 · Before the opening"
+        },
+        {
+          "src": "S02E06",
+          "start": 290.023,
+          "end": 1207.41,
+          "desc": "38 · Main story"
+        },
+        {
+          "src": "S02E07",
+          "start": 0,
+          "end": 337.003,
+          "desc": "39 · Before the opening"
+        },
+        {
+          "src": "S02E07",
+          "start": 426.96,
+          "end": 1206.41,
+          "desc": "39 · Main story"
+        },
+        {
+          "src": "S02E08",
+          "start": 0,
+          "end": 160.027,
+          "desc": "40 · Before the opening"
+        },
+        {
+          "src": "S02E08",
+          "start": 249.983,
+          "end": 1207.41,
+          "desc": "40 · Main story"
+        },
+        {
+          "src": "S02E09",
+          "start": 0,
+          "end": 48.048,
+          "desc": "41 · Before the opening"
+        },
+        {
+          "src": "S02E09",
+          "start": 138.005,
+          "end": 1207.41,
+          "desc": "41 · Main story"
+        },
+        {
+          "src": "S02E10",
+          "start": 0,
+          "end": 55.055,
+          "desc": "42 · Before the opening"
+        },
+        {
+          "src": "S02E10",
+          "start": 145.012,
+          "end": 1206.07,
+          "desc": "42 · Main story"
+        },
+        {
+          "src": "S02E11",
+          "start": 0,
+          "end": 265.999,
+          "desc": "43 · Before the opening"
+        },
+        {
+          "src": "S02E11",
+          "start": 356.023,
+          "end": 1207.74,
+          "desc": "43 · Main story"
+        },
+        {
+          "src": "S02E12",
+          "start": 0,
+          "end": 150.017,
+          "desc": "44 · Before the opening"
+        },
+        {
+          "src": "S02E12",
+          "start": 240.04,
+          "end": 1206.41,
+          "desc": "44 · Main story"
+        }
+      ]
+    }
+  ]
+}

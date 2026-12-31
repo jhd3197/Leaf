@@ -1,0 +1,138 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x21",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X21 - The Demon Desert",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X21.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E34. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S18E11": {
+      "duration": 1385.449
+    },
+    "S18E12": {
+      "duration": 1385.406
+    },
+    "S18E13": {
+      "duration": 1385.705
+    },
+    "S18E14": {
+      "duration": 1386.024
+    },
+    "S18E15": {
+      "duration": 1385.278
+    },
+    "S18E16": {
+      "duration": 1384.937
+    },
+    "S18E17": {
+      "duration": 1385.769
+    },
+    "S18E18": {
+      "duration": 1385.897
+    },
+    "S18E19": {
+      "duration": 1386.196
+    },
+    "S18E20": {
+      "duration": 1385.982
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X21 - The Demon Desert",
+      "segments": [
+        {
+          "src": "S18E11",
+          "start": 0,
+          "end": 72.03,
+          "desc": "404 · Before the opening"
+        },
+        {
+          "src": "S18E11",
+          "start": 162.037,
+          "end": 1264.68,
+          "desc": "404 · Main story"
+        },
+        {
+          "src": "S18E12",
+          "start": 90.632,
+          "end": 1264.64,
+          "desc": "405 · Main story"
+        },
+        {
+          "src": "S18E13",
+          "start": 0,
+          "end": 99.016,
+          "desc": "406 · Before the opening"
+        },
+        {
+          "src": "S18E13",
+          "start": 188.438,
+          "end": 1264.72,
+          "desc": "406 · Main story"
+        },
+        {
+          "src": "S18E14",
+          "start": 0,
+          "end": 40.04,
+          "desc": "407 · Before the opening"
+        },
+        {
+          "src": "S18E14",
+          "start": 129.503,
+          "end": 1265.06,
+          "desc": "407 · Main story"
+        },
+        {
+          "src": "S18E15",
+          "start": 90.465,
+          "end": 1264.3,
+          "desc": "408 · Main story"
+        },
+        {
+          "src": "S18E16",
+          "start": 90.507,
+          "end": 1263.97,
+          "desc": "409 · Main story"
+        },
+        {
+          "src": "S18E17",
+          "start": 90.507,
+          "end": 1264.72,
+          "desc": "410 · Main story"
+        },
+        {
+          "src": "S18E18",
+          "start": 90.507,
+          "end": 1264.81,
+          "desc": "411 · Main story"
+        },
+        {
+          "src": "S18E19",
+          "start": 90.465,
+          "end": 1265.22,
+          "desc": "412 · Main story"
+        },
+        {
+          "src": "S18E20",
+          "start": 90.465,
+          "end": 1265.01,
+          "desc": "413 · Main story"
+        }
+      ]
+    }
+  ]
+}

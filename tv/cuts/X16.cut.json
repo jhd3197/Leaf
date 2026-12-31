@@ -1,0 +1,156 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x16",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X16 - The Other Battlefield",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X16.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E29. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S14E16": {
+      "duration": 1385.619
+    },
+    "S14E17": {
+      "duration": 1386.494
+    },
+    "S14E18": {
+      "duration": 1386.11
+    },
+    "S14E19": {
+      "duration": 1385.982
+    },
+    "S14E20": {
+      "duration": 1385.662
+    },
+    "S14E21": {
+      "duration": 1386.452
+    },
+    "S14E22": {
+      "duration": 1385.982
+    },
+    "S14E23": {
+      "duration": 1386.11
+    },
+    "S14E24": {
+      "duration": 1386.068
+    },
+    "S14E25": {
+      "duration": 1386.153
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X16 - The Other Battlefield",
+      "segments": [
+        {
+          "src": "S14E16",
+          "start": 90.965,
+          "end": 1264.72,
+          "desc": "311 · Main story"
+        },
+        {
+          "src": "S14E17",
+          "start": 0,
+          "end": 184.976,
+          "desc": "312 · Before the opening"
+        },
+        {
+          "src": "S14E17",
+          "start": 274.941,
+          "end": 1265.64,
+          "desc": "312 · Main story"
+        },
+        {
+          "src": "S14E18",
+          "start": 0,
+          "end": 199.032,
+          "desc": "313 · Before the opening"
+        },
+        {
+          "src": "S14E18",
+          "start": 288.997,
+          "end": 1265.26,
+          "desc": "313 · Main story"
+        },
+        {
+          "src": "S14E19",
+          "start": 90.965,
+          "end": 1265.14,
+          "desc": "314 · Main story"
+        },
+        {
+          "src": "S14E20",
+          "start": 0,
+          "end": 126.001,
+          "desc": "315 · Before the opening"
+        },
+        {
+          "src": "S14E20",
+          "start": 215.966,
+          "end": 1264.72,
+          "desc": "315 · Main story"
+        },
+        {
+          "src": "S14E21",
+          "start": 0,
+          "end": 85.043,
+          "desc": "316 · Before the opening"
+        },
+        {
+          "src": "S14E21",
+          "start": 175.008,
+          "end": 1265.51,
+          "desc": "316 · Main story"
+        },
+        {
+          "src": "S14E22",
+          "start": 0,
+          "end": 125.0,
+          "desc": "317 · Before the opening"
+        },
+        {
+          "src": "S14E22",
+          "start": 215.006,
+          "end": 1265.1,
+          "desc": "317 · Main story"
+        },
+        {
+          "src": "S14E23",
+          "start": 0,
+          "end": 524.983,
+          "desc": "318 · Before the opening"
+        },
+        {
+          "src": "S14E23",
+          "start": 614.989,
+          "end": 1265.18,
+          "desc": "318 · Main story"
+        },
+        {
+          "src": "S14E24",
+          "start": 91.007,
+          "end": 1265.14,
+          "desc": "319 · Main story"
+        },
+        {
+          "src": "S14E25",
+          "start": 90.965,
+          "end": 1265.31,
+          "desc": "320 · Main story"
+        }
+      ]
+    }
+  ]
+}

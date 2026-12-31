@@ -1,0 +1,204 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x03",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X03 - The Crystal Labyrinth",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X03.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E16. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S05E02": {
+      "duration": 1388.916
+    },
+    "S05E03": {
+      "duration": 1387.369
+    },
+    "S05E04": {
+      "duration": 1397.395
+    },
+    "S05E05": {
+      "duration": 1389.417
+    },
+    "S05E06": {
+      "duration": 1389.012
+    },
+    "S05E07": {
+      "duration": 1388.377
+    },
+    "S05E08": {
+      "duration": 1396.392
+    },
+    "S05E09": {
+      "duration": 1388.414
+    },
+    "S05E10": {
+      "duration": 1388.97
+    },
+    "S05E11": {
+      "duration": 1388.845
+    },
+    "S05E12": {
+      "duration": 1397.395
+    },
+    "S05E13": {
+      "duration": 1389.417
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X03 - The Crystal Labyrinth",
+      "segments": [
+        {
+          "src": "S05E02",
+          "start": 0,
+          "end": 49.049,
+          "desc": "90 · Before the opening"
+        },
+        {
+          "src": "S05E02",
+          "start": 139.006,
+          "end": 1205.9,
+          "desc": "90 · Main story"
+        },
+        {
+          "src": "S05E03",
+          "start": 0,
+          "end": 178.045,
+          "desc": "91 · Before the opening"
+        },
+        {
+          "src": "S05E03",
+          "start": 268.001,
+          "end": 1265.06,
+          "desc": "91 · Main story"
+        },
+        {
+          "src": "S05E04",
+          "start": 0,
+          "end": 74.007,
+          "desc": "92 · Before the opening"
+        },
+        {
+          "src": "S05E04",
+          "start": 164.031,
+          "end": 1267.13,
+          "desc": "92 · Main story"
+        },
+        {
+          "src": "S05E05",
+          "start": 90.023,
+          "end": 1207.27,
+          "desc": "93 · Main story"
+        },
+        {
+          "src": "S05E06",
+          "start": 0,
+          "end": 218.018,
+          "desc": "94 · Before the opening"
+        },
+        {
+          "src": "S05E06",
+          "start": 307.974,
+          "end": 1206.41,
+          "desc": "94 · Main story"
+        },
+        {
+          "src": "S05E07",
+          "start": 0,
+          "end": 107.04,
+          "desc": "95 · Before the opening"
+        },
+        {
+          "src": "S05E07",
+          "start": 196.997,
+          "end": 1205.0,
+          "desc": "95 · Main story"
+        },
+        {
+          "src": "S05E08",
+          "start": 0,
+          "end": 95.028,
+          "desc": "96 · Before the opening"
+        },
+        {
+          "src": "S05E08",
+          "start": 184.985,
+          "end": 1206.0,
+          "desc": "96 · Main story"
+        },
+        {
+          "src": "S05E09",
+          "start": 0,
+          "end": 115.048,
+          "desc": "97 · Before the opening"
+        },
+        {
+          "src": "S05E09",
+          "start": 205.005,
+          "end": 1206.0,
+          "desc": "97 · Main story"
+        },
+        {
+          "src": "S05E10",
+          "start": 0,
+          "end": 203.003,
+          "desc": "98 · Before the opening"
+        },
+        {
+          "src": "S05E10",
+          "start": 293.026,
+          "end": 1206.14,
+          "desc": "98 · Main story"
+        },
+        {
+          "src": "S05E11",
+          "start": 0,
+          "end": 134.001,
+          "desc": "99 · Before the opening"
+        },
+        {
+          "src": "S05E11",
+          "start": 224.024,
+          "end": 1206.0,
+          "desc": "99 · Main story"
+        },
+        {
+          "src": "S05E12",
+          "start": 0,
+          "end": 77.01,
+          "desc": "100 · Before the opening"
+        },
+        {
+          "src": "S05E12",
+          "start": 167.034,
+          "end": 1266.4,
+          "desc": "100 · Main story"
+        },
+        {
+          "src": "S05E13",
+          "start": 0,
+          "end": 187.988,
+          "desc": "101 · Before the opening"
+        },
+        {
+          "src": "S05E13",
+          "start": 278.011,
+          "end": 1207.41,
+          "desc": "101 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s16",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S16 - The Five Nations",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S16.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E16. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S10E21": {
+      "duration": 1387.969
+    },
+    "S10E22": {
+      "duration": 1389.512
+    },
+    "S10E23": {
+      "duration": 1389.428
+    },
+    "S10E24": {
+      "duration": 1389.012
+    },
+    "S10E25": {
+      "duration": 1389.387
+    },
+    "S10E26": {
+      "duration": 1389.178
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S16 - The Five Nations",
+      "segments": [
+        {
+          "src": "S10E21",
+          "start": 0,
+          "end": 211.92,
+          "desc": "217 · Before the opening"
+        },
+        {
+          "src": "S10E21",
+          "start": 301.927,
+          "end": 1263.47,
+          "desc": "217 · Main story"
+        },
+        {
+          "src": "S10E22",
+          "start": 0,
+          "end": 137.054,
+          "desc": "218 · Before the opening"
+        },
+        {
+          "src": "S10E22",
+          "start": 227.06,
+          "end": 1264.72,
+          "desc": "218 · Main story"
+        },
+        {
+          "src": "S10E23",
+          "start": 0,
+          "end": 131.965,
+          "desc": "219 · Before the opening"
+        },
+        {
+          "src": "S10E23",
+          "start": 222.013,
+          "end": 1264.64,
+          "desc": "219 · Main story"
+        },
+        {
+          "src": "S10E24",
+          "start": 0,
+          "end": 271.021,
+          "desc": "220 · Before the opening"
+        },
+        {
+          "src": "S10E24",
+          "start": 360.986,
+          "end": 1264.76,
+          "desc": "220 · Main story"
+        },
+        {
+          "src": "S10E25",
+          "start": 0,
+          "end": 37.454,
+          "desc": "221 · Before the opening"
+        },
+        {
+          "src": "S10E25",
+          "start": 127.419,
+          "end": 1265.06,
+          "desc": "221 · Main story"
+        },
+        {
+          "src": "S10E26",
+          "start": 0,
+          "end": 253.003,
+          "desc": "222 · Before the opening"
+        },
+        {
+          "src": "S10E26",
+          "start": 343.009,
+          "end": 1264.81,
+          "desc": "222 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x19",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X19 - The Hyuga Sisters",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X19.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E32. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S17E28": {
+      "duration": 1386.153
+    },
+    "S17E29": {
+      "duration": 1385.812
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X19 - The Hyuga Sisters",
+      "segments": [
+        {
+          "src": "S17E28",
+          "start": 90.632,
+          "end": 1265.18,
+          "desc": "389 · Main story"
+        },
+        {
+          "src": "S17E29",
+          "start": 90.632,
+          "end": 1264.85,
+          "desc": "390 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s07",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S07 - Shikamaru’s Plan",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S07.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E07. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S04E12": {
+      "duration": 1396.393
+    },
+    "S04E13": {
+      "duration": 1388.734
+    },
+    "S04E14": {
+      "duration": 1389.928
+    },
+    "S04E15": {
+      "duration": 1389.678
+    },
+    "S04E16": {
+      "duration": 1389.417
+    },
+    "S04E17": {
+      "duration": 1397.726
+    },
+    "S05E01": {
+      "duration": 1389.417
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S07 - Shikamaru’s Plan",
+      "segments": [
+        {
+          "src": "S04E12",
+          "start": 0,
+          "end": 104.037,
+          "desc": "83 · Before the opening"
+        },
+        {
+          "src": "S04E12",
+          "start": 193.994,
+          "end": 1206.0,
+          "desc": "83 · Main story"
+        },
+        {
+          "src": "S04E13",
+          "start": 0,
+          "end": 122.322,
+          "desc": "84 · Before the opening"
+        },
+        {
+          "src": "S04E13",
+          "start": 212.345,
+          "end": 1206.54,
+          "desc": "84 · Main story"
+        },
+        {
+          "src": "S04E14",
+          "start": 0,
+          "end": 60.993,
+          "desc": "85 · Before the opening"
+        },
+        {
+          "src": "S04E14",
+          "start": 151.017,
+          "end": 1267.07,
+          "desc": "85 · Main story"
+        },
+        {
+          "src": "S04E15",
+          "start": 0,
+          "end": 204.003,
+          "desc": "86 · Before the opening"
+        },
+        {
+          "src": "S04E15",
+          "start": 294.027,
+          "end": 1207.41,
+          "desc": "86 · Main story"
+        },
+        {
+          "src": "S04E16",
+          "start": 0,
+          "end": 125.325,
+          "desc": "87 · Before the opening"
+        },
+        {
+          "src": "S04E16",
+          "start": 215.348,
+          "end": 1207.41,
+          "desc": "87 · Main story"
+        },
+        {
+          "src": "S04E17",
+          "start": 0,
+          "end": 154.354,
+          "desc": "88 · Before the opening"
+        },
+        {
+          "src": "S04E17",
+          "start": 244.311,
+          "end": 1207.41,
+          "desc": "88 · Main story"
+        },
+        {
+          "src": "S05E01",
+          "start": 0,
+          "end": 188.989,
+          "desc": "89 · Before the opening"
+        },
+        {
+          "src": "S05E01",
+          "start": 279.012,
+          "end": 1206.81,
+          "desc": "89 · Main story"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+ "schema": 2,
+ "kind": "timeline",
+ "id": "jhd3197/leaf-side-d",
+ "version": "0.1.0-draft",
+ "title": "Leaf Side D: The White Warrior (Draft)",
+ "type": "movie",
+ "extra_of": "jhd3197/leaf",
+ "series": {
+  "title": "Leaf",
+  "tvdb_id": 78857
+ },
+ "credits": {
+  "author": "jhd3197",
+  "based_on": "Own cut of episodes 152–167",
+  "license": "CC-BY-4.0"
+ },
+ "notes": [
+  "Optional side story. A curry shop stands on the way to the mines. Later, a traveler in white armor haunts the Land of Birds.",
+  "Draft timed against the English track. Check the joins on your release before building."
+ ],
+ "sources": {
+  "S04E21": {
+   "duration": 1359.567
+  },
+  "S04E22": {
+   "duration": 1359.275
+  },
+  "S04E23": {
+   "duration": 1360.484
+  },
+  "S04E24": {
+   "duration": 1360.276
+  },
+  "S04E25": {
+   "duration": 1362.236
+  },
+  "S04E26": {
+   "duration": 1359.567
+  },
+  "S04E27": {
+   "duration": 1360.318
+  },
+  "S04E28": {
+   "duration": 1360.234
+  },
+  "S04E29": {
+   "duration": 1360.484
+  },
+  "S04E30": {
+   "duration": 1360.86
+  },
+  "S04E31": {
+   "duration": 1359.984
+  },
+  "S04E32": {
+   "duration": 1361.202
+  },
+  "S04E33": {
+   "duration": 1359.869
+  },
+  "S04E34": {
+   "duration": 1360.985
+  },
+  "S04E35": {
+   "duration": 1360.53
+  },
+  "S04E36": {
+   "duration": 1348.018
+  }
+ },
+ "parts": [
+  {
+   "title": "Leaf Side D: The White Warrior (Draft)",
+   "segments": [
+    {
+     "src": "S04E21",
+     "start": 101.732,
+     "end": 1264.643,
+     "desc": "152A · Three men flee the village. A stop at the curry shop",
+     "anchors": {
+      "start": {
+       "a": "a1:zSk7SseZaqrkT1tTGomzPiZU1cOM9KlbFWtktKzyielqUyqa4y5OtZpWtbRMmNXEZas4tx1JtRTJytNaSiKYyyysj1SxVuWxHsaOTVosShRapsiVZsi1T0Ss1XVdXWVsK8Jo6qmrxKpUmx5aVBEqYtiiqtZUs0tWqmUm1q1y7VNqknKSc1FO42KyVKqVppSapVPLNJVSreZJtku2ubSot0xOqUXKlYm9mSryZ1MPZaUyqcieOWVTI+VzVNZN1GVKq5OMKqTVGYRNOymwiVY2qQrm6i1bFctHSPLkf06a1YnqjlN3JtNxlKnIRsMrUST2maUqSFRrSpEu5ZWrUlyubUytAkurcqorFg5UW1WQcuSqeaHB2qnJqpYlVxVUvNHL6xTJVLMyKZq0hKKVlS0bMpmrqmpRhlZI0nSd4NeWraSonRkkqNzilEmavaKqvR1bWUpdhSzudxuSu9pyK1dUNWOWKxO6Rxq2tmjSjVs0pIyZLM8tGZtVKWVMiSzA",
+       "v": "v1:LoaH5GZlUFiWhtHyMjAorMbC0jMyqazmw+i7MxmshvBD6ZkZ1Jby71X5mZzW0/jndNyMjtvp9JdkzIzK6fn3w2zMrmvp/PPDbsSnaf18y8tuxudp/H7Ly27G52n8fsvL7sbnafx6y8tuxudp/HrLy27G52n8fsvLbsbnafx6y8sm15YWVk9VdwbXllZW11dWFpeUVlfVd1aXlxRGV3V3FpeXFFZXdXcXl5QEVndVVBWXlFZ21VVWFZcUVldVVVYRlRR2V1VVVyuVFHZXVVRzC5R2VtVVdisLFHZXVVVqCUsUVldVdUoJSxRWV1VqSwsPVlZVWUpLSw9WV1VJTgkPDg=="
+      },
+      "end": {
+       "a": "a1:Hj0h0xsbs0L3f4czXdySFjK2mz+OSuotJgz11NopxtU3XBONKla4q9KpjIuRU8rlpVU9VKzImaX40yGLijDqTVuIdLFn9dZVVtKzmioktMmkI2WpVVlfSQzaSzKpHuYIqtIYtVNlVoprWUSjDWq2Uq0XHZKlOktFZiFNoqs1axjEpAdx2RNaK3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbhubVK3dFuqia2eIlixYiYQVblkZHKrephqXkNRpzdXWqHMdKaxoZt2ylVPSq0kuNWLTopb0VWtbR6tzNXaqbediaw3yUzcm2LlrbkmNUrOrLIma0lTUwl1B3kWRvLSJrKdNaSFqpMtUW1kqttsTh+0QppJTVylFFOBV3Sq6rJaaUyTaqGpHU/UM1rkrsRZp4lXTjNRCYBcuqJaRtM5qqkarTdmtsgnKutplWYyzVZNzFlaearWWq3SVd7U1mJUrNlKtitmvKbA",
+       "v": "v1:HjwdHQ+Oh48cPB0fj46Xzzw9Gx+PjpfPPB0bD46Hj888HR0PjofPTjwZHw+Oh89OPRsfj4+Xz0wdGQ+Oh49PTBUbD46Hz05MAQ+HhpfPTMwBA4aHh8dMzAEDhofDRkzMAACAgcNExIwAAAAAwEDAgAAAAAAAAAAAAAAAAAAAAACw4Ojo4LCgoLDg6OjgsKCgsODo6OCwoKCw8OjowLCgoLDw6OjAsKCgsNDo6MDwoKCw8KjowLCgoKDQ6OjA8KCgoNDo4MDwsKCg0OjowOCwoKDQ6OjA4LCgoNDo6ODgsKCg0ODg4OCwoLCQ6Ojg4LCgsJDo6ODAsKCgkODg4MCwoA=="
+      }
+     }
+    },
+    {
+     "src": "S04E22",
+     "start": 99.229,
+     "end": 1264.31,
+     "desc": "153A · Back to the gold mine, where the mist hides a swordsman",
+     "anchors": {
+      "start": {
+       "a": "a1:VkMzEbR07StyTrRVMrjtKipHsUsnSadtGtdWxFpTqjGM2fVXYrY22aqszGqess2lJNFVLK7Z57HaaVzmq61JUq0eJlqPaVVuS8lViSSlcVsRRNrWqqsdb2qlrWWU2dVpq0Z5qlR1TMWmZckLjUwqYxiqqNjHLWVFUIuqSpyRM1lF6RFk1NXUroyqTCmXL9s4YmbHHXNLk7Tqbk7GYltK1Zkqf06sYhCylNmLdGKFStU3JQyzS0TnItbqyWsNK2jVp3U1WpLS0REq6SOPTjK7KzK7VWpUw4W13TulIqpVM1KKVKsl4/RWqrW1xqlRbmrHSvIztFNcwGdUop0QYral3MqZLlmLHXO0S6i5s8+a2xJxprNZ8ezLNxOmcSZWkPGTQqEparqkrVTYs3FcyNWjNSlqozNqrHbNTJtZ5KhJVArsQoytKmMqi2xVJHUqV6ZujZLO6y46oakmRKnUe6tLV2lXavV251PS6KnSMxU5Rjg1NVncmlUqkq5zQz4A",
+       "v": "v1:Oh4eHg4eGJg/Ph5eNg4cmD17Hl4WDh4YPDseHl42Dhz4PyseXjYOHto8Kx4eXiYOmjwtOx5eNg66+C1rHh4eDrraLS86Hl4WqprpLWseXh4sutktLxoeXm6qmOk9ax5eSiqoyS0rHh54LKiYaS17HnhIqKjJLSue8kgoqJitLWsHzI1s7q6tyw6Mi0rKjkzZDpga2d1cWJccGBKVlRyYoxwwNLGyuLEtOHAkKyo5MU95YWhiZHFjW3HhylZU8eOe88PRxMij57bjw5GtqeLGPOeHo4mRRs5txocjG1PFjnnODkcTJ42cm4wPRzamjl3znB2PJi+aOXeYH49tTR+7pw=="
+      },
+      "end": {
+       "a": "a1:s1ttaqs1sUS2iLMmUa6QiVp1Vd7SyRtVtVSeMKnWabF66La1rTTRNnGpU5siLGLVnmL0qbzStYUyqtalbmkstS3cUrVlasqbTTzJlLZa7KrVq2g01atU1M3dl1pNqmtesJXImaaO4UWylWSyxcZJpCrqcLJgNlhryShExBay8qjCEJlNrUmjNYW4r5tWwUuZ1kqKJEqScrQ5XKqfwlqGsSDDUjLJ0p2x9ZrSvFB01TXqWamktIqto7i2VVraqCbG8lUwSy5U9XlkRvKrctliOGZbZrddUqWPdqa1wbtiy3Fv6q0kutWbbola4VWdbbehzlPapVOZibxzCUQUm2KhjLkmtcpbZDYoa2VZVUhUAio2UrLaNrqetaRFZjItUW18iklkzx0VglpJSWSlNtOb1UaqajJ7S0WSarTJHSjUMxLgmt1od5lezrMxWaXcsqI6BNElSquapTd2lmgmaslZkU4zzVJLzlVaOaqaupzHVZaw2iJWrcmo56k2vLRA",
+       "v": "v1:D09GwkMGBgQPT0bCQwYGBA9PRsLDBgYED09GwsMGBgQPT0bCgoYGBA9PRsLChgYEB09GwoKGBgQHT0bCwoYGBAdPRsKChgYEB09GwoKGBgQHT0bCgoYGBAdPRsKKhgYEB09GwoqCBgQCQ0JAgIAAAAAAAAAAAAAAAAAAAAAAAACQ4Ojo4LCgoLDg6OjgsKCgsODo6OCwoKCw8Ojo4LCgoLDw6OjAsKCgsPDo6MCwoKCw0OjowOCwoLDQqOjA8LCgoNDo6ODwsKCg0OjowPCwoKDQ6Ojg4LCgoNDo6ODgsKCgkOjgwOCwoKCQ6Ojg4LCgoJDg4ODgsKCgkODg4MCwoA=="
+      }
+     }
+    },
+    {
+     "src": "S04E23",
+     "start": 96.685,
+     "end": 1265.06,
+     "desc": "154A · False targets on the cliff and the boy behind them",
+     "anchors": {
+      "start": {
+       "a": "a1:PGpNTSrMtUktqy0U1KzQmdqKyUZi665E+ZyDRMriJFpEbc1J1KTfNUjWqEhNm6tQVw0Vtkrk2LZStqnDTaTcTpW3Kp1d2kuemmWpTTVSypZZm7dK2tW6pPWmG6VDaqcpNOp0SVM02rdnToTRKNWVTOXSasZVm4TpkkJtVRjkqiqqlbbVXusxbdVllVDaiqtwcFU4TSiso1CyOoyLVEqesFYxtrTshqqVTE0bsGNKLbF1ipQrmTzG02kaapXrWRaVzZZZqkcajttkpRk1P2nJsSkyaWJzG5FbSRJzJSxWdKUKOOWl0XrqKSxKmI1aWqNMUxtiVJldFtfalZkq5m0SmvbmkWnNQlaKtRVkZRgyT1q18+4a7UnpVWXcdXlClSqI2quTxKp9paNErbdFsatOymlY7FLrcqlXhdjJm2elUbJK6W5FI7p06TmyxKnNa6slfTqbGUvZWUlz0qzk2qqlyo0VVfe0mjUbVk2nKjIxdZM2jCJtSmqWrK1XKYaA",
+       "v": "v1:hYGRGTsxkEyFgZgZOTGQTIWBmBk5MZBMhYGYGTkTkEyFgRgZOROeTIWBHDk5E5pMhYEcPTkRnk6BDRw8OZmezoUNHDw5mZ7OBQ0cPDmZns4FHRw4OZmexgUdHDgZmZ7GHx0cOJifn84fH1w4mI+exh4PPDiMD4YGH086PIwPng7AiDvcCVMnvUiQEdwpWyPaSJCRnCkpE1vIGJmcaRUbeYCQGZhpJTn5ALCZmGl3L7mAkJOYSXNruKAQl5hZW2s5kBCTmBkzSzmQkBqYETc7uZCQOrlRNy+wkJAqOXkzP/gQkC45W1M/+BCQLhnZ7190EAguGZHPXXQBSC45E69fdA=="
+      },
+      "end": {
+       "a": "a1:0lWUbc41q2mqmrTLYhTOq1JVWY3kllKrxVckq0cMLCp0iN7itZZlqseUbc1FjSj7GkxSsgTMrGk0WwTexrVlWeSprsJYllJrtJTtrecylTKlvlg6tWjTlytqVZdXF4S9rRJjmrFTOtnqiksGcVUylyWCNGR1ajqUomBHLSiqq1dTXbdMlTmlRJKqukUqK7YbSMzlZ1sjt3Kta5C2xVLXIywAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGVS1hULGpiVbB5ctSpN0rNLMGuOrTqlXxUC1KpE9IU9apW4hqp27K3GnuyLO8Vk1RVzzaq1JpHN1SRqYNqtW07NpapOlYs5Wr2TNrK1c6lHWlRs1Rkyq1tq5iexVqyK0mtyUamFELXSVFbbbanIta0o1oNW2pWNHJ05dJFWqV2lCq1SKSoSyqjKd1VIrVtespRc3xq5qUWfNWtW7ZpKVKjL6qirddQ017LM1l1tZpmtDNq1xkA",
+       "v": "v1:YlpaWklZaihiWlpaSUlqKGJaWlpJSWkoYFpaWklJaShgWlpaSUlpKGlYWlpJSWlpaVhaWklJaWlpWVhaSElpaWlZWFpISGlpaVlZWExIaWlpWdlZTEhIaWlZ2VlMSEhpaVndWUxMSGhJSc1NTExIaAgABQEABAgAAAAAAAAAAAAoCAgoKBhISCgIKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgIKDgICEhIKAgoOAgISEgoCCg4SEhISCgICBhISEhIKAgIOEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E24",
+     "start": 95.434,
+     "end": 1264.852,
+     "desc": "155A · A second fight in the village and a life offered for a life",
+     "anchors": {
+      "start": {
+       "a": "a1:UUxRpCqzaWipN67qoWtVkVVVVSlVOwuS6LKqWyhSKhtS28ltZqKms3UnIlXZSuV1buoqapKkGtSlp1q2btqkrZkJ6SoUDkTGammqnJVW1KYsyhZSVIWZqOl1ZFdGtpy1qv7aqRqU/T2bOZGNpddVkxcTUrMs3zLmK7GmEvQXVsddVFuhJLbUqoaq2vWbOm9lrzLiUqZKVRhW1VkkBKU6XLOUpoaJY2FqqVk4vVFisztTIlpdTbGqlasaGXWlSs0suQMa1LSiajTlTapw1iordy0a21VC0zLUdDdONbpibLNjHSp5pttWpvcqVkqXFKyWs2lmVqbVK8kNNFJKyaVUhVS1loyWqpsoqmqpaTXUoZW3UlbFTMysptabprKNaynMTXS1slzUMzMa7MrNaybOjV5eNQ8Y2kM1YZMkpkkz3LZpizFTTWLKNq1TSIlaqKU8RqtY2oTbbVkjStTHkrTUItiVOlyMYWcpvkyFyPLo006zVCSrbOUtVobLKuvA",
+       "v": "v1:TJbk5BBg4cBKXJTE4GDiwERagcjBYMDAClzRiclBQMAcGpGLyclBwBQaC5OKwkHBDBoLk5PCQsEsGhuTk8NCwQEaE4OWkkLDQRoTg5aQQsJBGhODl5FCw0EaE5OHkYLDQRoTk4eRgsNBGxOTh5GCw0gbE5OHkYLDSBsTk4eRgsO1p+vq6ufdjOzu9tHS7poJS0zU9dTOvxLR3a2rrZV1EpKaqMqqumolojpSVFoq6mdldLGNVHTVS1hkpamgcd3XiuliWimoq5eww0pQUePSLxXS1KTSU1cvK6WBaKajp16jpSlJBIauvFZKEtFNRFy9WFh4eHl4eHhYWHh4eXh4cQ=="
+      },
+      "end": {
+       "a": "a1:t1KRqWqqWqLUprKZTatM5uE0tHVlk3Fy6m9MqqrXTUiVV1aa1S9NqoqUWpolNa3aWVXZksnuS3EVctokWlaspVaKplXWYnZcLypsZLa92srSqRkgvIlVOtVZpNmqagpFuyS4lWqQ3JJk5zZtDItylc2zPNtWma2ydKrlUjSSlykdOkKFfK0tNaIdYxKROUXVcutVq2SVqRq7KzqUsdLORWtSk28ZgCG23nEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHkWltcKFi21eAxdtSrU1rNKUamqbDatUxUy1KtZVKUtSrSRhqpW7K3mnsTZu8XE0jZ3jaq1JXGN1SZsYcutW8rFJapGhooJWr2lOqq1M+VFWlZuiRlSqmsypicRVYyK22txESmxlLFSXHMLKqnItaWi0pNf2tqtHL25dJJWqV2VDa1QmSoSyqjJt0GdZVtWohLMhhq5q2aeNWtU7TpKVKnLSqiqdZcU1qbs1tVtZp2tLMr1BkA",
+       "v": "v1:nZ9eHBwcGBjeTgwcHAgYGExMDBwMDAgITEwMHAwMCAhMTAwcDAwICExMDBwMDAgITEwMHAxNCAhMTAwcDE0ICExMDBwMTQgITEwMHAxNCAhMTAwcDE0ICExMDBwMTQgITEwMHAxNCAhMTAwcDE0ICExMDBwMTQgITEwMHAxNCAgoCAgoKBhISCgIKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgIKDgICEhIKAgoOAgISEgoCCg4SEhISCgICBhISEhIKAgIOEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E25",
+     "start": 90.595,
+     "end": 108.78,
+     "desc": "156A · Thunder over the gold mine",
+     "anchors": {
+      "start": {
+       "a": "a1:klJ5KktJMkq9Njaa9VkxUy1K6yYlBFmrRq0qpEyNV1ULVm1ZsirFqmSyJc7qrTaUu1WrbVjZWxSa5q6jF3St27NGYpVNaOzZJ+lQ1zNsI9lNGunarJqRcTHJVSZiUwmp1KI6vVehXpc6rrdkTUqpWsSeNVKxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE2amK1OGT1xepxadJNEKbp5JKCUpraiaxmXO0xyrjI2UiVVa2OOX9NVRiuqIka0Vse0qKzZl3KxLqqVXtnZTaq1OmtVQrsctstUaqVxVodSyWTKnJ07KiqJ3HbelZkZXVJXlYmplW+ph+pupJEb0rBJcbLFZbGztEnuqmVwq1ytMSZKx3LuzV/Jyx0mTJrVXEabAicHZVWU7g5tk3Vy4yK7HGXCJRIq2JctNA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhICFhQWBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAAAAAAAAAANCI2lJWIAAA0NjaUlYgkwzQ2NpSViCTDNDY2lJWJJMM0MjaUlYgkwzQyNpSViCTDNDI2lJWIJMMJqbs/PazMzsnJqbu7P6zMy0nJqbu7P73PS0nJqbu7P47PS0nJqau7C46PS0nJqauaS46PS0nJqZoaS47PS0nJg=="
+      },
+      "end": {
+       "a": "a1:cGZLB5trGsT05ppkmuPLVK+TNeVxa0a1Sk1lmUbvFkZlOuZWFZp03KJSaLxrkZSorM52jV3Pbqiq4aZFs0qxBkp0VWkC4XLVZeXkbQtd9SqM1KSsamK7V0tVjo0tdMmSniJReWSdRDbTlSpfvVVVis1kmWtFuaqqpVztr7YsiRFpZHreQZIplV0qiolatI09UpdqWU3RE1dNk6Yi1otuL3Ky3IlP+mHTYxw0l4TbmGVosnOtYarmlS5q1TKzCjl0ZKNN8/JR1FuLJLOpdVSSJrI9kiRtpkrF1plTJZdNU+SGuLWauymy6rmr1bReU6WZVtW5WSkKptupGq01OaqbkylVCaVqueqVNNVpuenipag2YyWoVUx1KVlOVvDZMq3NElSau8EliTJo06S1V5S0bWtlXTFrQqWvNWraSUta2r1rUqrVWqijFV28rBQpjtG1Y51JFSruXIrVqo3K1KlWNYmRK3TNUUsotTmRUyMsysiRWuZxtRNsupLNORSA",
+       "v": "v1:2npycvKyMjLaenJy8rIyMtp6cnLysjIy2npycvKyMjLaenJy8rIyMtp6cnLysjIy2npycvKyMjLaenJy8rIyMtp6cnLysjIy2npycvKyMjLaenJy8rIyMs56cnLyszJy7lx6eNmZWFihJ1x8+JxMcfBTf3rsjgZw9HF3X3vjhRJo4rBMq7s22ujws0yrszbYyHCyXKOrPlLYaPIU4qs+FthocpRGqzsW2Oji8kyruzbY6ODyTKuzPtj44PJMo6O+yNjg8hTmqz7I2OByFkSru8jYaHCyRKszyNj44PJMq6PIyPhg8lyjo9jI8GDyHGKrqkl11U+KqOw5iUQxce2sxQ=="
+      }
+     }
+    },
+    {
+     "src": "S04E25",
+     "start": 115.245,
+     "end": 1266.77,
+     "desc": "156B · The swordsman gets up again. A lesson in making curry",
+     "anchors": {
+      "start": {
+       "a": "a1:LW9aVasbKu1Qc4pW2qyjFMYqmrHMrIqVZwxo2c1mTYrUqBmG3bW6ZanFtVaN7astl21kWi11OtqbvnRBZrNoOpLJNSqMTrlJfxYU2ycniqUZalVVaHUpSdUs71qG7t1bRZJaVEzVpnVslqun9imM3S8op1K1amMajqOKznS2KlzTNY7RUO2VFWZVE3iHNu1asdIVaqlFSTzX1awTalVqyoucJKxqtjaulNVJl0suWpVtTm16uapVEBdqhI5TGZq5Mq5WxS2GtIXV6xxGNdtPJQ0tpRdqTZcaYqSrLVuLUspidmal0dJMyboqFt3WuPemxnotN2yJpJxtJDJGS3lph4i6a6l07xQcSnEdOlGSpKp1yuSpS1zZDSiWKld9XqbIusudKdFhsrtV1zZVG1ipWq43uBJ2q9tdytVbpLoVs1SZVSRqmWVGjRY2yosq5bjU8o2opN3EVWkaa7SqXXjabqZZk31cnMM29sU1jVlJXYyqojKrGVXa65ZQnVSA",
+       "v": "v1:yNhocLJEqzPI2Pjg8kyro8jI+GDyXKOj2MjwYPIcYquqSXXVT4qo7DmJRDFx7azFmrgxzu2IqTkr2dWXk4rsxjiORXVlzI5RuijKxK2pKa1YuJORSu7O0azLVXVFyojsOKvMdCkprcy0k7US7u2JmSHVlZeTiuzGOY1EMXHtrMVJCSmNjViMzEmZKQ0dOLzFkZkZHT1pbUwRGRkdLWltTJlJXR0tKa2MmQlZHS1pLYyZGRkdLWntTBkZGT0taX1MGZk5LW0pHAwRuTltbUkMTFJCbeXBSgyS0TEzVkJJZ8FhoTEBgbZ00mdnI5MRAwKSODwyMzeWlwNzYeHhOBYSEw=="
+      },
+      "end": {
+       "a": "a1:nYp5mqR6t2s5yRC5VxtTNUktqJqtGqeSu0rJSW19itWq1Ve0m1Nz2RUqVpKjSGKlJaqrNDUVBNY9aWs1N0ZiS2lTOkpplSo1JNZaszp1XapyZ0ylVbcKqIi0YtJVMqKlVZVVqF2RrzJ5aj0rJZ7Ju1Q9epSVlylO5RqzW1EprUtapVrRYra3eUrLWW7W1qk01a0J1pJW0WhJKYVK0NqSgegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAj3VbR5lsSrYmLtKVKutbrZMVxUSVerGioUpUpW5iqrU7KWPlsXZW4VE1TdzjcmkLKeJVSpsWYqqSMjFJSp2i4pJVL0VFDK1e9tXVk5ut4k2qtnqoiZ1VxTMzWpbUWm1VvGSVqoxc6qYpbTXWtFXWlmtnK29LpIzKlfZJa1QuwoWWqTS1yHd1ZNmgpNsMBm15emeNXNWyzpqVKnaxrqpVZc1VTbu6OmtZZWtqNrFNlA",
+       "v": "v1:89OX1t6Ywubz0xb23pjC5vPTFtbcjMbm89MW1tSYxubz0xbW1IjG5vPTF5TUmMLm89MW1dSYxubz0xaUzJjCpuPThqTMkMbm89sHpMyIxqTj2wa1zJDGpuPbhqTMkMYk4dsHpMyQxqSz2weEzJBAJAAAAAAAAAAAAAAAAAAAAAAoCAgoKBhISCgoKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoGAhIKCgoKCgICEgoCCg4KAhISCgIKDgICEhIKAgoOAgISEgoCCg4CEhISCgIKDhISEhIKAgIGEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E26",
+     "start": 90.595,
+     "end": 1264.101,
+     "desc": "157A · A pot of curry on the battlefield and a new apprentice at the shop",
+     "anchors": {
+      "start": {
+       "a": "a1:kkJ5KktLMkq9Njaa1VkxUS1q6yYlFFmrRq0qpGyNV1VLVmVdsqrFqmSyJc7qrTbUu1SrbVjZWxSa5q6jF3St2bNGYpVNaKzZJ+lQ1rNsM9lNGumarJqXcTHZVSZiUQmp1KI+vVehTtU6q7MlbUqtWsSaNVq1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGyXkarUty4VFpoVkSpVMTdX1aa0soqjw3qyqqllTbalMNaTlVKqKukVqzyx9Ei0VWZZLTYSUGTalisniWymtrvKlbU5U5kpKVVa9ZVLGvqbW1SjleZK21zldJazK7tlVJTNXsylLtiSKixUy201usQdEpcurIqmmbUWDIU7JGyUbHKqtV7Clq9vLU1l1dLUpUtTSkrLVmjqpm3SlNU0m2LUsaJsnag1KRtI6WLWLalmq8uWVOA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhICFhQWBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAAAAAAAAAAImNJqY0MqxpqYwmtjQ6rK2pjCa2NDqs7akMNjY6uq6tqUwmNjo7rq2pTDY3OruurahMNjc6u6alqEw2Fzq7pq3sTDUXOrmmpSxMNRU6uaalLEw1FTq5tqUsTBWVOpm2pWxMFxM6mbakbEYXkzqZtqVsTBcTOpm2pA=="
+      },
+      "end": {
+       "a": "a1:I5z2sm6iq6llVEdFytrNBxkRKrrqYmbVycvHmTJRRjQ2LMrBKrNXmuNKdqzUUlaJ0qiThUWM3qYsS7kZnOqVSrFVZSqLuaZchlczTKccNq61TSKnVWsbXUq1JnqplStclUsixysm7Xm4llVauVzsrKGxmRvrcWImZVwsKFmSshVjZ2qMbXYndRNq1sZq7llmKtWGta1VKtSoS9Sq5VqSqVQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFi2XfJotES70nKNKVKmtZparU01SVKpZCqWtUpa5hqrUbDUP1oTZe4WE1Td3jcikboeJVS5swYqqaMiFpSp2xotJVL2dFjK1c8VHVmZvqYlUqMjSpqdTVUSMyzMwkW2g1veyUzM5a6rohbSpUiFfWtuNnL25m1IzK3bRJK1QmRoUWqDy1yGVQdtmorLUlBm1qeucNXNUrbzqVKnbaLKrVZcVVabsrlmlRZmtqNrldlA",
+       "v": "v1:Pw2BxOfD4fE/DYHk58Ph8T8NgeTnw+HxPw2B5OfD4fE/DYHk58Ph8T8NgcTnw+HxPw2BxOfD4fE/DYHE58Ph8T8NgeTnw+PxPQ2BxOfD49E9DYHE58Ph8T0NgcTnw+HRGQ2BxOfD4fEoDYHE58Lh0QAAgOChwKCQAAAAAAAAAAAoCAgoKBhISCgIKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoGAhIKCgoKCgICEgoCCg4KAgISCgIKDgICEhIKAgoOAgISEgoCCg4CEhISCgIKDhISEhIKAgIGEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E27",
+     "start": 97.102,
+     "end": 1264.852,
+     "desc": "158A · An overnight exercise with the younger students and a dangerous shortcut",
+     "anchors": {
+      "start": {
+       "a": "a1:W7LEaNuVl4zSd5OqTFVJqCnM0uMYU5qm099Q6TNWXouZpC7UfHNypo3wzKxS7mWWdVSHDk3NgnxZvgsPofMcqaNemS1iwXQmmQOSjJ8KNqF6JFd18Dxqa7r+dW6OUu0OVi2f3KTNlrlJzaFYUKOk7AVK88Votr51bEuqyDNiFklU4M2TVUuDMq5KrnaZMetY+TdK1A6jUTxpYnZ3UanIZDmKVOpkcJtc2kyJ1qjMkilQ1JLk6VmlMJLu466ntXLTZXY2XUNrtCy+ozJoJJrzcpctrVKqNSldN1SiyUqtUasaFXJnNaTU7aljlrkrF2lU9k9YcIsKGLMKpLzy5nnEzckpVS02TFqWSsmIcykqNm5UonhozLsJVJTOL1Zq9d1bBlatSu4aPGjOtSa0atlalybW0utkrkybkmVMdbUkZkbMqTZu1aFTZBYM22MqTFmjNmcRxJN5zs6pKuSfGWga0Y51izYpj4pOBCmOWhMLKmLmimJdRq0VlzZk5UzA",
+       "v": "v1:09vH4nMzNz7T08ficzM3PtPTx+JzMzc+09PF43MzNzfR08XjczM3P9PTxedzMzc/05PFx3MzNz/Rk8XHY3M3P9GTxcdjYz8/1ZPFx2NjPj/Fk8XH52cuP8WTxcfmZm49xZPFx+Zmbj3HksXF5mZuPeewxMXmZm4957DExeZmbn2b3UuNSzNQEptdS41LM1BSm11JjUszUFKbXUmPSzNUUp1dSY9LM1RSnV1Nj0tzVFbdXU2PS3NUVF1dTY5Lc1RUXV0NjltTVFRdXQ2OW1NVVV3dDY5bUVVVXJ0NDltZVdU6zM4ODhMqXDrMzA4OEyrcOszMDg4SKpw6zMwODhIqnA=="
+      },
+      "end": {
+       "a": "a1:pm7NKmhKSu1Jo0zdm5JS10wSUHpsmpCk47MtXmTpJpRC2dJlCt0VBFK+tJdKVVGrMK42sW6hVtSh1WVXIyrKWiqlWa2qic41VrUWr0pJm/HXbZMtmXLS9XS9LUTqjpa7GqUNLTJ1QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUj3XbJklMSrYkrNKVKmrbrapWxUy1KpNOqQtUpWpgqpU7KWmlMXZW8VE1TdzjcikLqOJ1S5o4YqrSsTFJSp2mopJVL2dNiK1e9VHXm5ujYlWqlkqpic1VuzIy3tykWG1FrdS2js5b6qppbSXWtFfWtmtnK25rJIzK1TRJa1QuQoW2qDadyHU3ZtGgxJ8HBmxrWucNWtU6T5K1KnbirqrVZY0VKbsznmlZZGtrJrlNlA",
+       "v": "v1:dWlpFRdfTh51aWkVF19OHnVpaRUXX04edWlpFRdfTh51aWkVF19OHnVpaRUXX04OdWlpFRdfTg51aWkVF19ODnVpaRUXX04OdWlpFRdfTw91aWkVF19PD3VpaRUXX08PdWlpFRdfTw91aSkVFx9PDwEhKAAXH08PAAAAAAAAAAAoCAgoKBhISCgIKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoGAhIKCgoKCgICEgoCCg4KAgISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgIKDhISEhIKAgIGEhISEgoCAg4CEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E28",
+     "start": 90.595,
+     "end": 1264.81,
+     "desc": "159A · A packed lunch before the mountain pass. A stolen tea jar, a bounty hunter and a familiar face on a wanted poster",
+     "anchors": {
+      "start": {
+       "a": "a1:0lI5KktJMkqdNja61VoxUS3K6yYlBFmrRq1KpGyNV1VLVmVZuqrF6mSyJc7qrTbUulSrLVjZWxSa5qqjU3St2TNGIrVNaK7ZIutQ1zMtM9rNGumarIqXcTHZVSZCUSmpVKK+tRKlTtdSoSNk6U69qEC2tXtaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA6TYhEiIibGPWZHVTcmJ2bkbpSq1qlaJUI90qytVLJ1DVqZjkkZ0bs0k7M2kcqUmStW0LEyVpnVbJa6Zq6vOWTczl1mS0yFzEqStMmZ1qCRa1ls0bjdVrmdW3STtAkqaqKlCi6tlSnaVVUVI4RIq69XiJNqSq9ujhrVJpU0tbUCRcsdqmSruytUpslPdmpUok+U5Y1U6mlOlSvR1rGqV7KdZtXYutLVleNTZO0yxRa4raLFpWzbRaNq2zsu7NV0UplYtKYxo42KWjJOixSA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhICFhQGBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgQAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAADrSisBCFh4OOtKKwEIWHg462orAQhYeDjraisBCFh4OOtqKwEIWHg462orAQhYeDhpaysBCFh4OElrKyMASFg4TWtqKwAIWDhYSWsrAQBYeFdJa2sjAEhYl1BJSysBCFiXU01LKwMAWJ+XUUtqKwEIn5fQSUsrAQAPn5dRS2srAA=="
+      },
+      "end": {
+       "a": "a1:pKKUZIspVuzMy2MtqmiGRklOxa7aR01JRJbS7JBdkaVLGVelilyMjzntlturW4KoxTdWayqTZp1NNMkqOtdVmnqqyy6SVldSKZeWUlSrrCWbrV686zpNV20jiaqMiVtUyyJKNZFWx5tMtFFFnpOCtuqbrIIrzJe1lSZ5tUSqHklrWUZeESKu9aRrdYqmmrZtzU2KTSraJxWm1NjUylvMQ2il5Z4OkYoSKHYtipSVZFs1KyqlYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjyVbRg1tSrclrNKUKuuLjalUxVSVKpAxIctSpWZhqpW7KmmnsSL2cVE1TbzjKm1JbGN1SZsYdqrWkrVJapmjooJWr2VOiK1M81HUlZuzQtSqkjKpic1VsyI22lxkSm1FLXSVFMbaajItaWi0sNf2tmtnL25ZJJWq12Via1SqSoS6qDad0mZhVpWkxZcRhqxqW2ONWtU6T5KVOnL6qqqdZU01qbs1lUtZpktDNrlBkA",
+       "v": "v1:7P3b2fv7++fs/dvZ+/v75+z929n7+/vn7P3b2fv7++fs/dvZ+/v75+z929n7+/vn7P3b2fv7++fs/dvZ+/v75/z929n7+/vn7P3b2fv7++f8/dvZ+/v75/z929l7+/tnLH3b2Xt7eycEDQsZGwsLBwAAAAkBAQMDAAAAAAAAAAAoCAgoKBhISCgoKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgICBhISEhIKAgIGEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E29",
+     "start": 141.521,
+     "end": 1265.019,
+     "desc": "160A · A swordsmith tells his side of the story",
+     "anchors": {
+      "start": {
+       "a": "a1:S1wcUJyGjflCmJALxz2tLf0aXLmb8OOJy9ar1wUZFK5kzVDnKeqYqy5tDwCcCXTthVQaUV9cjh8qWu3FnzAF7vwzUgHK74NmbxLfA8xIppDWMyqdgbBG1rYDwZlfKHOWZrMk8axfEmbByvEUbBjPyjYs4tZQTF+Mu0U5ZTNiutTWxTN2u2yScvyopJVrLUc9tVKOlU6aQgjrMSmBjErsq2caEylL6Wc1X1fStapRcvpHNoastKzWqVdtozxVi0kErkmWS5MeWrDVrqTdJpWSszV+pQU5qeZLM1qo0rkPPVr0UjSUjJ2diyqAqp4tUQFQsWrREbGkyzvydZyuU7MqbZsHtb3NFqao1S13M3laWxanXCZO2aBbFpGVBRsVrJ0MWtWZpgLYmW5RinybLWF21btFKdKao96z1imkyXKpNShd+qqZWtt1MjnUk5cVyrK9a26da4vbssCrSs6NTtPTmzKWVIFVSqTWAVcypUkyr7EkpmpLbUzqkUUzMx9A",
+       "v": "v1:Z9Do4MjhP59H0OhgyOE/n0fQ6GDI4T+fR9DoYMjhP59H0MhgyOE/n8fQyGDI4D8fx9DIYNjgPx/H0MhgyOB3H8fQyEDI4HUfx9DIQMjgYT/D0EhQyOBhP8bQSMDY4GE/xtDIwNjgYT/G1NTQ2OBhP/b0VMDY4GE/9vTU0djoYT+jp6Pj42Njc6Ojo+PjZ3Nzo6Oj4+Njc3Pho7PzY3Fzc9HzsfFxcTMx0dHx8XExMTHR09HxcTGxOdHR0fFxM7k50dHR8XExubnw0dH5MTm5uWjY2Pg4OJi46Pn4+DgYmZjo6fj4uJjYnOjo6Pi4mNic6Ojo+LiY3Nzo6ej4mJ3c3A=="
+      },
+      "end": {
+       "a": "a1:2VOrVhkaJqfGypxLapWSs0Z1LRyy7jK29SnVLVPU1zpWjMpN620xZTG0SqLW4zpzckWpdttTrHEklSZIx2g684UJVrVSmRpvK3myRsZUum7OMqVRsT1zjVqWdXNKsym6prxIayKsZRJTVWma1FpckqaLVKllrZS2elMvKq7WatDWZZy0UyzLNaSqKVTqSVVKysUtklqVSFMq1KaSdZ11bIChWqspBOmukiStS9UkS2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEi21XJ5lGWr4GrNKVKmvbLarUxUy1KpITo2tUpWphqrU7KXPlsTZe4VE1XdzzemkLqWN1S5uY4qrS8fJJQpmxosJVL2rFjK1c6VHXlRv05k2qlkq5icVVoSMy3t2kSW11rXW03Mxb6jplbSJWkNXStmNnK25vZIzK1SZJK1QmQoSaqDaFyXZ3ZpWgpJclBu1qemetWtUqR7KVKnazLqqVZY0VyasxtmtZZmtjNrlNlA",
+       "v": "v1:7M277HBxcXHoqah0cGFxceiy6GxwcWFx6NRtaGhxYXHo1G1oaHFhcejUbWhocWFx6NRtaGhxYXHo1G1oaHFhcejUbWhocWFx6NRtaGhxaXno1G1oaHFpeejUbWhocWl56NRtaGhxaXno1G1oaHFpcCgUFCgoMCAgAAAAAAAAAAAoCAgoKBhISCgIKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoGAhIKCgoKCgICEgoCCg4KAgISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgICDhISEhIKAgIOEhISEgoCAg4CEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E30",
+     "start": 90.595,
+     "end": 154.618,
+     "desc": "161A · Two spies pick their disguises",
+     "anchors": {
+      "start": {
+       "a": "a1:klJZKktLMkq9Njaa9VkxUS1K6yYlFlmrRq0upHyNV1VLVm1dsirFqmSiJcbqrTbUu1SrbVjZWxSa5q6jF3St27NGYpVNaKzZIOlQ1TNhI9/NGumarJqXcTHZVSbiUwmpVaY+vhOrXtUyprQkzUWtU8yaNXivAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA634VCp2S/CoUGWpFtMnYlorVK7JWrSlmK7Wpd1FVqHi6YnNwHSPI4Sw9R9GiYcsyX3qnLuG8wwiZC4i1YUJXGcvAmVUdKump4hkTZxLDjTXXenbbsipz4ZFmqlYhkZUU28kj5cZ3ELlLpKWo8nFuo6Uyke1HXKWSd9AnOzW47rFbkxXJZxMhPta8B7ag2bsHLUelNq114plKYsTFmjHLmI5S1gZp5ZhcWZfJcvDibNA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhoCFhQWBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAAAAAAAAAADAwMNSyAAAAcDHx8PSycLKkcHHx8NSy8Hb0cHHx8NSycnb0cDPx8NRJc3b0MTHx8FNNc3T0M7HxmkNNc3T0M7GjklNZc3R0MzGjmk9bd3QxUDGikk1TdHS5UTOGEk1zdHG5caKSB1N3dPlZM4aSTXP0cblRopIHUw=="
+      },
+      "end": {
+       "a": "a1:4cmkSq+TM0opobbUlU1ZFGmq2ymi5KrIm9WpTZFVcpadqlKpal0VrlW1mRK0yRcprSWbFPSdlRSoymNqyVilzfKNWK0stLa1Vmi1DRW1xUs8a68ZMnj1LvLXM9lK7D41bgTVPnL83UJm7HXIrG3ZSpiwfMko0azZmnEtPjjZTLvM25aRU4MWh25Q5KUwtLhoZqNzvHjpcjVeXGVG1I282rdhg4t0XePZUuXbX3MuKbDWHCmls+YxU0trlYZZq1YmrLNX2y0tizaqTG1a6JpzoKnnlutKVd67EaQm01VypFWimvSOa7KDZWao1QTtzJe2lFo7PMl8NGNVl64KVKiqXxo2q7cWXM1fVgydnBeWjKvV3hbE3aulLYoyNqfvVO1RyqzVkqNUSKpZ/OjqiPFirtkX62bVMhZWTk4MGApEyWeaDeIPC9FaXHpmhtMn6ZqVB8oyZWcZVHrUq+ruTHSqib81aDeVVsqkV1svOrGkrQ8VbWvLBzTa7PODDFvA",
+       "v": "v1:k51JOMzspIDw/PCyM3DwlvD88LIzcPCW8PzwsjNw8JbQ0VlVuTkwcNDRWVW5OTBw0NFZVbk5MHDQ0VhVuTkwcNDRWFW5OTBw0NFYXbk5MHDQ0VhduTkwcNDRWFW5OTBw0NFYXbk5MHDQ0VhduTkwcNDRWF25OTBw0NFYXbk5MHAyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWQ=="
+      }
+     }
+    },
+    {
+     "src": "S04E30",
+     "start": 160.624,
+     "end": 1265.436,
+     "desc": "161B · The village puts a pair of impostors through their paces",
+     "anchors": {
+      "start": {
+       "a": "a1:NUSLpZ/OjuiPlgrtkX+WbNNhZWTk4eGApMyWeKL6IPC9Fa2HpmhtOn6ZqTB8o6ZWcZUHrU4ujuDHSqib41aDeVVsqkV1srOrekrQcVbWtKBzTa7WODDFv0nCeM18cYcqc5irrlznqzVcVKkZUr6pVVImDaxTxEUsWqanjtiakexLVbXjMc6LlbVDUs2qcxy95lOqvjzk8g2MLVqyVZ9abBPJkp2cthVjYtGcq1SEiz9Cq1ZZrZxWrGoK2ps2zRlYwuVaWLUXatQnKo0amUpVq7qHRaNTWZ6la01YWlhKUpU66FxMqKaI1ayDViam7V+VV2LZwrU2dWqgL2rk2NAjDqFdNkMK11t7wpY7kjbmxJK7HMekSqd45aiVOxD47EVmbelVhms/hepI0sySIyBKCFr2mCSMmeM+2weESL3HhZngRJLx7N0NYZlS2jzYPHOOUnw6NkVEuC5klrhP0icOiJ8maKEdztR7gT8KTN8XC8SvA9LXTswHqpYOktCA",
+       "v": "v1:MiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1kyLJYGhgZPWTIslgaGBk9ZMiyWBoYGT1n1Wz78vDzdX/VbPvy8vN1f9ds+/Ly83V/02z78vrzdX/TbPvy+vN1f9Nu+/L683V/02b78vrzdf/TZvv6+vN1v9Nm+/r683W/03b7+nrzcb/Tdvv7evNxv9L2+/t683G/0vb5+3rzcb/S9vn7evNxv9L2+ft683G/8vb5+3rzcbw=="
+      },
+      "end": {
+       "a": "a1:SjObKtkWVj0kqSS4tnDbSbc1Y7EtHSpVIloTNqNtNzNyTVkXFGbSyzN2ZqubU5qllu07KE3RluEZSadNElmtxyZoRosqqkiJLPVUkzKTlTZVW0YqrDNloa8k5tRlSQpybWmrvLWqqWV3iwtDS6SdlnJmLZOVS8klmypWp3vEVtjKJdmysbFSqOTbVbVZuZkqtRT2MpStnWWXHNOtryZtSqBbqY1VQYNSErUWg7UmbiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZlS1bI1NqSrYmrNKVKmqLratUx1SVKpddqUtWpSZhqpW7KGmloTJu8VE1DdnjOikLVCN1SZqYZqrWsTNJSpmjIoJVr2vNrK1c8lHWlZszclWqkmapic1VszIy2lxUSG1FrTSXXI5bijotbSp0rNXWtKtGK2pPJJSK1y1Ca1QmQoW6qDbd2HczVtWgxLc3BixqWqatWtU7Z5IVKnLTqqqdZcc16bu5uktZ5mtLJrlZkA",
+       "v": "v1:0LRzYOQ/9xDQtHJg5D/3ENC0cuDkP/MQ0LRy4OQ/8xDQtHLg5D/zENC0cuDkP/MQ0LRy4OQ/8xDQtHLg5DfzENC0cuDkN/MQ0LRy4OQ38xDQtHLg5D/zENC0c+DkN/MQ0LRy4OQ38wDQtHLgZDf3ANC0c+CEN+EAAAAAAAAAAAAoCAgoKBhISCgoKDgoCEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgICBhISEhIKAgIOEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E31",
+     "start": 90.595,
+     "end": 188.735,
+     "desc": "162A · A sighting of the armored warrior",
+     "anchors": {
+      "start": {
+       "a": "a1:slJ5KktJMkqdNja61VkxUy1K6yYlFFmqZq0qpGyNU1ULVm3ZMirNqnSyJc7rjTfUu1Wrb1jZW5SSpq6nF2SNyzJGMrVHTKzZJ2tQ1zFsY9FNGqiarJqVcTXJVSZiWwmpVKI6l1OlWrcqprNlxU+vOsqmtV5xAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAS1M1NlgqNGp1t1V5uSpdWSuoxqqrTXVWiJlTOO1VamsqtqTM0RZY0uZhVedMqpumb11U2rTk3IWNKuKvJJVNTVTQkVrWymXNk1K3KarWpEpJ16orMlVVJaZNy6KGknNKWxlk2tUjWKyktqcmbZVNVxVJKq1qdpZaika20aZdTrUnqVr1JrVEqqXCUpqYrSSuTbRWnJh1GUso0ulYxg22rU4zUq1UmWpVdU9Ms1ZqqrKbrSqq1TrWOtahk2twxKp0y1RXA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhICFhQGBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgQAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAgiLDWZmHB8CCIEFJmYcHwIMQQUiagwfAgRFhap7DBeJBEGCuzsGF4kGAIKbOw4HiQYoipk9jgeFgirK3T2KA8SCKMldnYsDxIsISU2dhwPEixxtTJ6NC8LJHW1m3skJ6kkcbKbOzYnqTYQspsbLiepNhj6mR06N6WyGtrNnbozw=="
+      },
+      "end": {
+       "a": "a1:8+ekjLPT42lZrTPlalOeo2ZWARlB7tchhHHsbmkdyOmksasJElbTzTdMjdkfyRI+mWY2T2g9yO4fUrq3DJYmbSwdjqUnW8stMguHq47YN4xVzbOV1W8bNnyIrOcxbWlai3dNM1ShCZNmlZ0SWJjdm1npNzLJoqXUmbZca7E13iW7JJnM6mnxKjZGG2SZqzZWqxJVDp9l5hKJZTOOYo6rK0Wl0qmy1qFlUlKtKvVUte1VaoytTNbqqjjaKlydbQz2aVRaU9ZVKlgypkoulfAm6xbfDOFXZIqcdl+UFbaImW21+axTryMrVKtAqlKu9MLzk6rIzYmlRqbw+qJVXcWjbHSwPpVs1qRtakOKt15WyqVuilgxn0KOJVUqxtRbPZeTVWY1ZdWqUziplGqnLlTqVS11WSumm7ZLZdVq2bKRZUk3UuqtUyk1OtrMctV6JiSjerSFamPrkSpVPtVVEpoRUQosqwarW6y3mKVTSZNTWtXVJrzKVdkw86a4lyVA",
+       "v": "v1:qpKU4HLwGDyqkpTgcvAYPKqSlOBy8Bg8qpKU4HLwGDyqkpTgcvAYPKqSlOBy8Bg8qpKU4HLwGDyqkpTgcvAYPKqSlOBy8Bg8qpKU4HLwGByqkpTgcvAYPKqSlOBy8BgcqJKU4HJyGBwAgIBgMDAYBAAAAAAAAAAAAAAAAAAAAAAyrYqCDpc1NTKtiooOlzU1Mq2Kig6XNTUzrYqKDpc1NTONi4oOlzU0s42Lig4XNTSzjYuLDhc1NLONi4sOFzU0s42biw4XNTSzjZuLDhc1NLONm4sPFzV0s427iw8XNXSzjbOLDxc1dLONs4sPFjV0sY0ziw8WMXSxjTOrDxYzdA=="
+      }
+     }
+    },
+    {
+     "src": "S04E31",
+     "start": 194.783,
+     "end": 1264.518,
+     "desc": "162B · A ghost hunt on a small budget and an empty suit of armor",
+     "anchors": {
+      "start": {
+       "a": "a1:WqU5MrNWqWqqRF202VUTqkrTbLZNaskamVZQm2kqgtVjtwaOLdUzVSZqyT89i1arvrtqpFPuiVGtaRVQsMqwxbSaypmq1aSJNSVrXNFPXKXNEStqostSTN1hrq7OFOzSxRqqwW3it8VLEau1eapVZUr007lHPrldJubWTrVqziZZm2pWJrUqaiMVGl5W1rUlVlcxrlrKzK0psty5Ok8Wlc1zHUSqmBRazWJJOpbO05jKzU02SpGxlVWVlNNFEJG0qqypkYqxaZaZTVbbWzJ71U1zmpWUGXqZmKtmdUpolRqcmVumZVrMqSlyLDqVRkgy1ad4ZklXCqTNsbTlJdTkWc1pqTFnSys4a5TiVjOaUptJRl2tNJaVlaWyGuSto0u16itqtNTqqTJzNNWVVTRkWVGypChLkq8oTVq5ZGpmuq0S2k0nqka2ZRRTspbrSVPxZlcHDWeKnFKls7KLNypEtMS3jCKjkdONK5apFk7xVZic2RWlVMbUJumWmamA",
+       "v": "v1:s42biw4XNTSzjZuLDxc1NLONm4sPFzV0s42Tiw8XNXSzjbOLDxY1dLONs4sPFjF0sY0ziw8WMXSxjTOrDxYzdLUNM6sPFjJ0tQ0zqw8WMnS1DTOrDxYydDUNMasPFjJ0NQ0xqw8mMnQ1DTGrDyYydDUNMasPJjJ0PQ0xqw8mMnZq4KQuILB5nNtQW9uYaL7mLTy05eQ0X/MSmtr68hs3ec1tbf25BBs85ra2ftyCDR7j09u//oMGD3FZXV//wQOHOCztb3/gg8O4PKYvf+CBw5w29jc/8IHhHBbWFz/wwOEcFtcXP/DAYRwy6W1nRsxkPHLpZWdM7GQcMultZ0bMZA=="
+      },
+      "end": {
+       "a": "a1:kXlRq2LKsj68mfEVdbZSJSc6lJc6qiksjXNanaOls+ZWitOS1NSxyTONqVc0luylS2ll2doiNbXU5tLaa66m1bCrNeZllVNkVMo9arhKYTq2bi2VUlTK0Sm1TXOrldaWU2Jaq1rlZbLksqpktWscqU01NTZSrSpTTRqLaq7NUTExm5ux3HXMplN7GbmUNI61qUL6M0texSwlqXKmFBLa7OwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUi2XbBx1MWrcmrtKVquvbrZvVxUSVKpE0qUtUpSZgqpU7KGHlsTZeYXE1TczjeikLqWJ1S5tcYqrSsvFJSp2zIoJVL2VNjK1M+1VXl5u65k0qtkqpicVV8TJSztxES201rPSW3MxK6rJpbSRWtNbWtmtHL29pJIzK1XpKa1RiSoWeqLSVyWMxZpmkxZMJhm1rWueNWtWyXRq1KnaarqrVZc0VybsylkvZRntrNrlNlA",
+       "v": "v1:8Pk5M/PlxeHx+Tkz9+Xl4fH5OTN3RefhcXk5M2fHY/Px+blzZ8dj8/H5u3Nn52Pz8dk7c2fnY+Px+TtzZ+fz4/H5OzPn4/Pj8fk7M+fj8+Px2Tsz52Pz4/HZOzPj43Pj8dkbE+Njc+Px2QEBASFx4xAAAAAAAAAgAAAAAAAAAAAoCAgoKBhISCgoKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoGAhIKCgoKCgICEgoCCg4KAgISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgIKDhISEhIKAgIOEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E32",
+     "start": 98.77,
+     "end": 1265.769,
+     "desc": "163A · White armor in the storeroom, and a doubt about the arrest",
+     "anchors": {
+      "start": {
+       "a": "a1:aqkki6qc6yq6klRostFtjVQ1EMS0XLWQaVUtKqj2qVYhmc1JFS18NUklYblKkqtEvZTDRNFyqKUTbUWliq31WVKyuXppaXUtKjM2joq3oiN1SkknZeZTEWdnIaozRMoanj9dKiVXFq6RiZblymJ6tc3Vld2l2pasmKrMsOLRPbUl3ZS8+qpUqT4sTYl1Km1apktWSoj5ssLKldNCLpWo2RBkaOyyVhUrUqoebpU1RiatG6TdR9cqKWebSdUqq+izGvJl1qiitNtNUN1pWI1ZdWaCUqyi2BqdXU5t9S1deLzViOrNbUrIupUsYUlW2lje2Q45KnRytWYE9bJrlEKvG669yllm1c7drJVMvtK7JJjV4Q1t1TuVEmTer9KaSqqFiLVuVWLlZrWUaI2u9PLM0mWtXVUl7bZMyrbJapu27skkThRikyuapMWKb9do1GNr1S1Kl00qZQ9SUqjqzSm6OurajpUdFVNZvzTrWVWdSzKy0BMUW1ZZijI1PqOA",
+       "v": "v1:w4Y0fDw+Kg/DhjQ8fD4iKoOCNjR8PDYqk4MWNHw8PiqTw4I0PDw+IpPDgjQ8fD4iEcOCFjR8PCI1g8MWNHw8Hj2Tw4I0PDw+PRPDgjQ8fD49E8OCFjR8PB0zk8MWNHw8HTWTw4I0PDwdPRPDgjQ0fB08M8ODFjR8GBw8k8MGNHxTg5GLMicPJ1ODkYsyJw8nU4ORizInDydTg5GLMicPJ1ODkYsyJw8nU4ORizMnDydTg5GLMycPJ1ODkYszJw8nU4ORizMnDydTg5GLMycPJ1ODkYszJw8nU4ORizMnDydTg5GLMicPJ1ODkYsyJw8nhhRSC5wmMxOGFFILji4bEw=="
+      },
+      "end": {
+       "a": "a1:027HOhKszoxFJK5GawqlTdWWmykco3kxSVmrL4dRwzJXCmOPZor0WrVtA6Rl6tXDyhSrS9EkaMS2XueLmJz5bgxpbKTlsRhZTtSWW1xNc0LSuEgpJzVB2gbOSqNyBm1Kux5PzJXwUNDm0+iFwYlp2J8vMrSRzDjr8DtbVV9gcp3VjuOs4rKW83HN4xYmjLN1tCX4CvUpecgnqQ1zAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFjyVbRp1NSrYlrNKUquCbDakUw1S1KpG9oUtSpWZhqpW7KWGnsTZecVE1Tdzzem0L9WM1SZsUcurW8rFJSp2jooJXr2rNjK1M+VEWlZu0xk2qltqpic1VYzIy2lzkSG1FrFSWHM5aaiopaSWUtNf2tmNHK2prJJWK1zZLa1QqQoS+qDc92XcxZtWkpJsGRqhqW2eNWtWyZhKVKlL5qiqVZQU17bs1lHtZ5mtrNrlVkA",
+       "v": "v1:aVjY3NjUlm1pWNjc2NSWbWlI2NzY1JZtaUjY3NjUlm1pSNjc2NSWbWlY2NzY1JZtaUjY3NjUlm1pWNjc2NSWbWlI2NzY1JZtaUjY3NjUlm1pWNjc2NSWbWlY2NzY1JZtaVjY3NjUlm1pWNjc2NSWbWlY2NzY1JZtaVjY3NjUlm0oCAgoKBhISCgoKDgoCEhIKCgoOCgYSEgoKCgoKBgISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgICBhISEhIKAgIGEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E33",
+     "start": 97.185,
+     "end": 1264.435,
+     "desc": "164A · A visit to the tombs and news of a death sentence",
+     "anchors": {
+      "start": {
+       "a": "a1:mhUtUmyqquzYXSdSTZNdVcTM2iEWuOmzssJ2zK02qx61OLKnojWrpWUVtjw06Vmpa6pmrS6MZd5NVFVXKUvdjqUJzGYq1ZiY3hFhsJJkcrTUhOXVLxXUSL0utWxI41WqCNxbdSlIaXKu5RKWsmi4Fk0ttiIsk7LdTUrLyTUt1rMZjSlQMJc42PFSy8nas5EI2ZzFpFKfOVQWrPq0qypc92K2pg41HRdmjW41OMbBuoqbywZVK5y2nWPVldMGr1uZp6j2YZ4qokAVX5csIq+c3UYrDg21DXXJkStjgeLNqpm82KlaU05syVenDtl2qc30edqhbYDDJUjLTx6ay3nYcaVU4rtgVfuf1YlqpFebOptY9j78RCTEo3eezy1UtWlMqmMppMKODbeLyTwZPRfR68XwZgPHWwl3Dhy1IGp0asrSy0+ZtS7GZs5XLmtHnatMzkXBUvbWA4ElzI6h+LYEI2NzbKjF4O1fah5zJX0d+MzbslenITo8nFz4P2OA",
+       "v": "v1:goKqaMmMjZqCgqpoyY2dmoKCqmjIjZ2agoIqaMiJnZqCAipoyImZmoICKnjIiZmbggIqeMmJmZ+CIip4yYmZnaIiKnjJiZm9oiIqeMCJmb0iJmhYwMmZvSImOFiAiZm9IiZcWICZmb0mJkzYgJmZvSYmVNmAmRk9JiZU2ZCZGT22t+nJiQlhYba36cmJCWFhtrfpyYkJYWG2t+nJiQlhYba36cmJCWFhtrfpyYkJYWG2t+nJiQlhYba36cmJCWFhtrfpyYkJYWG2t+nJiQlhYba36cmJCWFhtrfpyYkJYWG2t+nJiQlhYba36cmJCWFhtrfpyYkJYWG2t+nJiQlhYQ=="
+      },
+      "end": {
+       "a": "a1:K1a4tSjMrOJlNpK1kuJ01wrKpuWNWNZyKrOUbVwhTpamFRdFZkqVOsyhFRkrZJNVtm0r6orbWm2CsyZK41WyWppM1RTinWStVtiWyJZslpc1apdVntOldlormUuTNtSrcso2kpIJsqW1VjfW+kWtSlRtKqU05VLeqSYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEh2VbR91tSrYnrNLVquubDakWwES1KpE9IUtUpWZhqpW7KWOnoTZmcVE1Tdzzcm0LrGN1SZsYcqrWslNJSpmjooJVr2bEiK1M9lFWlZu05k2qlma5ic1Vy2Iy2lxkWm1FLPSWPMxa6rItaSRUpNPWtuNnK25qpJWK1zVCa1QqQoS6qDY92nYhVtWkxZsHBqxqW2eNWtUyZpKVKnLbqqqUZQ017bu1FWtZ5GtTJrlZkA",
+       "v": "v1:48nMxcnU28njyczFydTbyePJzMXJ1MnB48nNxcnUycnjy83FydTJwePLzcXJ1MnJ48vNxcnEycHiy83FycTJyeLLzcHJxMnB4svNwcnEycniy8nBycTJyeLLycXJxMHJ5MPNwcnEwcEgQEBAwEBAQAAAAAAAAAAAAAAAAAAAAAAoCAgoKBhISCgoKDgoCEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAhISCgoKDgICEhIKAgoOAgISEgoCCg4SEhISCgICDhISEhIKAgIOEhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E34",
+     "start": 90.595,
+     "end": 163.543,
+     "desc": "165A · Orders to leave a teammate behind",
+     "anchors": {
+      "start": {
+       "a": "a1:0lpZKktpMsq9Njaa1VkxUy3KyyYlllGrZq0qpFyNVVVKVmVdsqrNqmSyJc7qrTaUulSrLVjZWxSapqqjV3StmbdOIpVNaqzZI2lU17NuM9lNGqmavJqRcTH5VTZiUSmp1KI4k1OhXpcyprGkhUq03smqlW29AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEafLpJ8TFZ9NP5oq0ZUns6iPKlkXUti1KjkVdS1S8jKJVLUqayxpZVrUWs0KljstKho6rprVdacRKWvbb0RTVTZeCaRuptqYkfClulsiWGVVvSyoqbURUTVSuytKMiFrOrKkslV0ZyV0ymT3VK1VIuiraralvLWqqEtc6lZ2tI1tNU1iilpCFpVOjU2NKWjU0TWYjU6iWL7aqCK5PZo9VLVMrFI1Ko1SrspUA",
+       "v": "v1:WFBwODhoaAhYUFAYGGhICFhQGBgYaEgAWFAYGBhoSAAAQBgYGHhAAAAAEBgYEAAAAAAQGBgQAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAABAYGAAAAAAAEBgYAAAAAAAQGBgAAAAAAAAAAAAAAMDDRyOAjCACSMPDJ6KMCAJIyMNHooUMM8DIw4eHgAw5wMjDo4eiDQjCyMiDh6KFDMDAyIOHJyIMycDIg4MnIg3JwMiIgyciQMnB0IiDpyciy8nQyIKjJyLLydDAiKNHIsfLwdCIgydnx8vJ0IiAo0fUy8nQwKijRw=="
+      },
+      "end": {
+       "a": "a1:4YlNlypwnppVKPmaVqFTHawRqaw52qXNWbZWmL2Lqm0xyrjmnN2VGUbNOlhkhYrZ+5p84Tbc7duRmzWmyTMu3WaX2TsnV9K2VJrKWtGAK/LWpcjVtqYYyWZ183rMqXEqiZpoq1cWZrQ1xAWWiV2rj2qbct87o1+LUcxk0vXTE2mB2piTZpt6sjjR1iTNtjUwtjQktMNMKXMtWSUmZeqwzMpZapkWx62ErmzTCtettIHhbWZRyxSxTwfVK1K6H+lPIMolyyqso6JWxYlHRslVmVZ3CXnSqPZOJqVR61uWsONsa2zio1ZarSlS3ndLVYO25tJr4oprxqlxrXS0RgTe6dd2XEs3pXWtVkb4ms5HjOTJlo6dqZLlCp1Wq8GUkkt02xYwVSUtHjKy7FK1ZUWwixs07AIWONjUFaXVYq07Sg7QptVcmSVrElmiUViarTt5ubFaVvrercbaERi4VZS0hkkqSjs1ku9peWWmWtbvLa1UqVqrNLJbM0cq1qtA",
+       "v": "v1:JfH4+PjYyMwl8fj4+NjIzCXx+Pj42MjMJfH4+PjYyOzFYfj4+HhozMXh+Pj4+GisweD8+fj4aq3B4Pz5+PhorcXk5v30/misjMzs7fT8faTE5Oz4+PhsrMfh/Pn4+GyuxuT4+fj4bK7G5Pj5+Phsrsbk+Pn4+GyuxuT4+fj4bK4BnZ6GwisXhgGdnobCKxeGIZ2eBsIrM5YhvT4GwiszliG9PAaCKzOWIT08BoIrI5YhPTwHgisrFyEtPAeDK0szIS88B4OpSzMhLzwXg6lLMyEvPDeDqUkzIS88N4OpCTMhLzw3g6kpUyEvPDeDqSlDIS88N4OpaUMhLzw3gylpwQ=="
+      }
+     }
+    },
+    {
+     "src": "S04E34",
+     "start": 168.507,
+     "end": 1265.561,
+     "desc": "165B · A trick at the border and two people in the same disguise",
+     "anchors": {
+      "start": {
+       "a": "a1:slIhKN1jXS1RubazcV2TNsTpWWl1mdqv97HjOVpFJ6diZKvKp1KB8KUkslUyxUkVrGlPGaqzNo0RWW6jxtlXmgUOGrdJbHRdK07S6qUolBVmaFLsjkiU1q2rfp4sTVbVvLcptZVU5S49RUyV0HqS1mllq+pcmuuWtLfLYzUqVIbcKLSM0Zo1qpVmmylUqKknerFxFVbtZhjY6dMzWbOosi3akqokWNVtFq6QiozM9SmqyQ0tNXSy71YbbPFlNy8krn2n221dRaJjKjOrULo2qNPtO2JqpHtTaW3MstZa22oqUqtS26UObOpX2qVSlTQrxMTUpNlItaiPtmTupWnKlSlVewosVXoaXbW0zRk3WzGTVYVpamsbbJGS0lyqW3TTQq1yVPXNVrapsvXNbbiqOiqlWyVaV1qmUp712N8qtPKsn50UXJSrUTq9XcSbR5OnSlKXpUzlk6trS9akW9rcaVR1K52OqpaQusqsWTIR5WEr1gxIitKvElpXdT9A",
+       "v": "v1:Ib08BoIrM5YhPTwGgisjliE9PAeCKysXIS08B4MrSzMhLzwHg6lLMyEvPBeDqUszIS88N4OpSTMhLzw3g6lJMyEvPDeDqQlTIS88N4OpaVMhLzw3g6lpUyEvPDeDKWnBZS88N4MJacllLSw3gQ1piWQ9bDeBDWkJZD1sN4ENaQl3T0+Ll9fOjndvR4vX18bOc2dni8fTxs5zZ6eLw9PHzjtnp4vL08fOuyeny8vLx8+7J6fDy8vHx7u3p8XLa+fHu7ejxetr4+e5s7PFYWlj57mz08VhaWPnnbPTxWVhY2fdk9PlZWVjY12T0+FlJWNjXdvT4mU1c2NdW9HitTUxcw=="
+      },
+      "end": {
+       "a": "a1:Wyrki9aURcy5uLDc6+ux1atVWSXVCnTRdqs0kpSqosNtYkFLDAiM12rQypmc0OvWLpa1JcRdLLrLarnZatXKWqjVo9Uy4mcmyxVOrUiCyxlTldcmsOa21qsyXaqbZmZjdrJSVKLRowUpdSXVLEjiWixlksm0MtKXkmttTZSt7WlnMZZpWqq9a1pV1HDUrRKrZTLaIlapJQqk2lNyhVKy8mFpvbTm0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGHi1lMNNs2VZAp8tSpZ0rNLUqumLTalXwlyVKtG9I0tareRxqpW7K3Gnsybu4XE0hd3jaq1JFGN1SRsYdqtW07NpapOjosZWr2NPrK3c9VHWlZk2RkzqzOqZieRTo2q0wlyEym5ELXSVFJbaanIta0t0sJG2tOJnJ25XJLWqVylDa1SKRoSyqDJc0GIzVsaghR8Rpq5q2XLNWpUyZZIVKnLyqyrddY01rLs1tVtYpktLNq1RkA",
+       "v": "v1:kGhkZObi5oSwSGRm5uLEhLBIZGbm5sSENEhkZubmxoQwSGBm5uaEgHRIYGbm5oaAdEhgZubmhoAwSGBm5uaEgHRIYGbm5oSAcEhgZubmhIB0SGBm5uaGgDBIYGbm5oSAcEhgZubigIB0SGBm4OCAgHBIYGDg4ICAAAhgYCAAAAAoCAgoKBhISCgoKDgoGEhIKCgoOCgYSEgoKCgoKBhISCgoKCgoGAhIKCgoKCgYCEgoKCgoKBgISCgoKCgoCAhIKCgoKCgICEgoCCg4KAgISCgIKDgICEhIKAgoOAgISEgoCCg4SEhISCgICDhISEhIKAgIOAhISEgoCAg4GEhISA=="
+      }
+     }
+    },
+    {
+     "src": "S04E35",
+     "start": 104.609,
+     "end": 1265.144,
+     "desc": "166A · A vow of revenge and a fight with stolen techniques",
+     "anchors": {
+      "start": {
+       "a": "a1:jJW1qKOyaxapRWmZKQZLs3JnTZ5as9etzzYlldqOnFMqK8NkbbQVlc7bRWtkzIyuZaHEkl0TVpmlWkc+Za6yZqWaeY2KHHRoe0151pjKk5MlXjMzNqVcdnchappwkzdqlOUqWtDNIdHNKPhraxQVq27SqqpU9Xs51KlMtU5WpTlGnK1QoidtGrUrTKm1eXTOrSbvYs9VKlQohUpUhaS2VqmpUmLSVZ4JR1ee4jcWQplGss6otndizFatxbYqzCwuJMjlmWqyVkRSNShUmZpNNuTetLlYrbl5yrHtSq0uuZlbGbVVSpUrQVWratkmq1aLERlCkUZaOqVNMSnq1bnmnddrR0dNXdobpJGu8LbsylpWZUQbVK3kzPapUmxNqakkxNsSMiXHUhA1a6idtSJuowMrIuJTmToUkbOSaiRRsRlWrRlytxlA0iuU2s+KlSOb6LRhbpRtxYqdiOG5cOsGiHnUqdtZU7tXZ7RRo92jTDplsktStyRNsqQ6STMA",
+       "v": "v1:zMzIwcKighPMzMjBwqKCE8zMyMHCooITzMzIwcKighPMzMjBwqKCE8zMyMHCooITzMzIwcKighPMzMjBwqKCE8zMyMHCooITzMzIwcKighPMzMjBwqKCE8zMyMHCooITzMzFw8KCo5PGxsfCwoKjk87Fx4KCgoODzsXHgoKCg4NMjKenhY2MjUyMp6eFjYyNTIyvo4WNjI1YmKuriY2MjVSYm5uZmZiNVJibm5mZmI1UmJubmZmYjVSYu5uZmZiNVJi7m5mZmI1UmLubmZmYjVSYu5uZmZiNVJi7m5mZmI1UmLubmZmYjVSYu5uZmZiNVJi7m5mZmI1UmLubmZmYjQ=="
+      },
+      "end": {
+       "a": "a1:nWM1IqkCbJvDUajVTkVDxSyevPrMkKpqu04dpzKMNCteZZLMummUm1TUTOgkjXbarbctakonWWZk1UlzTtaDadlrqjFrvO6FdNLKXSu9G6RtmWiSRZVEyZYuaQrK1s0szHwLTnak3LTIqIyWrKNkclyliyUUtUtWajK1oVVi0xOSasVFLXY1ZqSSjmOZCWSVmhUqpVpbSi9pit2pUrIWzddKVazJViUym1i63W1MymqLVJQDlEstqVZF1LTHNceLbRpjAAAAAAFlNmk8pmr1cWrsIybaa0pWarZUlMmVVKleJjwlLarsuOrSz1YRIqyejSpFNE9sQzTq3lmWq2iqSvs9t1atpVEZNF5bqXLkvJMynmoW1Rg81CWqNEZbOSvinKZbFQyrU7JY3Umm06JzMXlyjcRY9nTzObtqmUzKXalaNq1SRutJlrho9qVl0O7qyluVXKVKPF6MreLxtJVqxmtFh1Wc2I0qUiVbYWbsRJSrUdSJCTaUjUyM3DKA",
+       "v": "v1:DwbH43k/D4UPhsfjeC+NhA+Gx/M4L42ED4bjczwPhcAPhuNzPA+Fwg/G4zk/j8Vij8fjOT+HxGOPx+M5P4XAIY/HczkPxWAgh8dzOY/FYjCH53M5j8ViEIfncziHRWKQx2dzHIdBMgDHZzMdx2EwQMZnMR5HYRCAAAAAAAAAAADgaCg4mJgIUOBoKDiYmEhQ4GgoOBiYSFDgaCg4GJiQUOBoKDgYmJBQ4GgoOBiYkFDgaCg4GJiQUOBoKDgYELio4GgoOBgQuKjAaCg4GBCwqOBoKDgYmEhI4GgoOBiYSEjgaCg4GJhISOBoKDgYGJBQ4GgoOBgYkFDgaCg4GBiQUA=="
+      }
+     }
+    },
+    {
+     "src": "S04E36",
+     "start": 96.601,
+     "end": 1252.59,
+     "desc": "167A · The fight at the lake and a promise to rebuild",
+     "anchors": {
+      "start": {
+       "a": "a1:ZW3KSR7OkaJ0narVy2uOs1lxXi1qrdY55SGWqjNqV2kqGW1S1NayVetrVM7rjSylPio6VVpcFlJYjxdrmiueBaamnIOrUdaqh3lGpc84buSl1mM0pWtIyMUtNaZzNapCvLklRSc+OyoXbRR2aOzTRxrXI0uMppissnAksy1YxXax7jYJb1hKFOK1sKUoy1IVhnwlJSFdGEK3e6avY0lzkV6ZZpNi51zKlauLlmVl1FrO1amBxOxKaV4KKpbQ+EzJOtKw0XURj5/O2TWgvo1W60HeZj4XXQXO/Bopk3VtpUPaLQ8/WbIqGkqyKqkLbHFtFwRdrVcLag4sdhX6i8sRxFHeDi+qbZxFoqiYlLUNHhqOqR5cmadsyxXVVDO2K0ppXVdbuO0VRhL2eoqypUyYppccVxXErirtnFUg0h000tG1QYanXLeTTKZ4ZuXtVKzR+81WbsarEimluN2mvW9t0baXURiTZkhTsLUtoqeNaDrVGQw3TWSxy27auNOA",
+       "v": "v1:nJaDEzJiY0mcloMTMmJjSZyWgxMyYmNJnpaDEzIiI0meloMTMiIjSZ6WgxMyIiNplpaFEzIiI2mW1oUTMiIjaZbWxRMyIiNp1tbFEzIiIynWxsURMiIjadbGxZEyIiEpxsbFETIiIaHGxsURMiIhocbGxRkSIiGlxsbFGRAyIaWbo5qm5ODgYJujmqTk4OBgm6OapOTg4GCbo5qm5ODgYJujiqTg5OBgi6OKpuDg4GCLo5qq4ODgYIuLmqbk4OBgm5uatuTw4GCbk5q25ODgYJuTiqbk4OBgm5OKpuTg4GCnbkxNTE6OvqevzVkdXJy07qbNWRldXTROrs9bG1patA=="
+      },
+      "end": {
+       "a": "a1:j4+41PgccLIJWOVlbJTTBMqs1K5UsluZsunTNJVU8azR2STasTK2rLXSaPthZqs0JsDtdmhKMlRqbNTsy7R2sTSvTmyKLVialQRKlTUtGBpWqma4ZFkl7yPGplbPu1SsqVJUqvmwq1RG7ck27ZuYmtzaNWV3GVdsy8wumyGuCFkzbwVZcmSZyZaLmnOKGzYlzVWU65KzZA4mpE6K3LVMrQ1TpSoN1qVKxUmoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmrUWWrs7aDy9dNWbLZUFM2VdKlKNjq5UqxMusraxVYjIq2ejSpVVU1MVnxy3tlWqSSCymke1FS05VtpbFrLLjJkvJdyJUtZUkUc1a2qMspaWTZgjLp6V2TRXLaqGQ12ZaI1kx1WzuRItvVziLMo2cT6VKlSNqWzVqRpnrzp9qUtUFTsSs8RWKVKtX6pSpZxsplqhWslStUu3Iky8plTYlTsTLbS1VSJKRaEqcmS5SoA",
+       "v": "v1:AQo6bhgwIAQJAjJuGDBgBAAENn4YMGAAAAAqfjhwYAAAAAp+eGBgAAAAUn54YGAAAACydlhwYEAACDq2WGBkAAgIGnaYMGRAAAgadlgwYEAECBL0WHBgQAgIGHZYcGBADAgYdFhwYEAQABB0UDBgQBAAEDRQYGBAAAAAAAAAAADgaCg4mJgIUOBoKDiYmAhQ4GgoOBiYSFDgaCg4GJiQUOBoKDgYmJBQ4GgoOBiYkFDgaCg4GJiQUOBoKDgYELio4GgoOBgQuKjAaCg4GBC4qOBoKDgYmEhI4GgoOBiYSEjgaCg4GJhISOBoKDgYGJBQ4GgoOBgYkFDgaCg4GBiQUA=="
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

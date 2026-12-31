@@ -1,0 +1,126 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s29",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S29 - Itachi’s Story",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S29.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E29. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S21E01": {
+      "duration": 1384.574
+    },
+    "S21E02": {
+      "duration": 1384.404
+    },
+    "S21E03": {
+      "duration": 1384.489
+    },
+    "S21E04": {
+      "duration": 1384.702
+    },
+    "S21E05": {
+      "duration": 1384.937
+    },
+    "S21E06": {
+      "duration": 1385.235
+    },
+    "S21E07": {
+      "duration": 1384.617
+    },
+    "S21E08": {
+      "duration": 1385.406
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S29 - Itachi’s Story",
+      "segments": [
+        {
+          "src": "S21E01",
+          "start": 0,
+          "end": 27.61,
+          "desc": "451 · Before the opening"
+        },
+        {
+          "src": "S21E01",
+          "start": 117.534,
+          "end": 1264.05,
+          "desc": "451 · Main story"
+        },
+        {
+          "src": "S21E02",
+          "start": 0,
+          "end": 33.033,
+          "desc": "452 · Before the opening"
+        },
+        {
+          "src": "S21E02",
+          "start": 122.956,
+          "end": 1263.72,
+          "desc": "452 · Main story"
+        },
+        {
+          "src": "S21E03",
+          "start": 90.882,
+          "end": 1264.1,
+          "desc": "453 · Main story"
+        },
+        {
+          "src": "S21E04",
+          "start": 0,
+          "end": 112.029,
+          "desc": "454 · Before the opening"
+        },
+        {
+          "src": "S21E04",
+          "start": 201.827,
+          "end": 1264.05,
+          "desc": "454 · Main story"
+        },
+        {
+          "src": "S21E05",
+          "start": 0,
+          "end": 20.562,
+          "desc": "455 · Before the opening"
+        },
+        {
+          "src": "S21E05",
+          "start": 110.569,
+          "end": 1264.35,
+          "desc": "455 · Main story"
+        },
+        {
+          "src": "S21E06",
+          "start": 91.008,
+          "end": 1265.01,
+          "desc": "456 · Main story"
+        },
+        {
+          "src": "S21E07",
+          "start": 91.008,
+          "end": 1264.43,
+          "desc": "457 · Main story"
+        },
+        {
+          "src": "S21E08",
+          "start": 90.966,
+          "end": 587.043,
+          "desc": "458 · The last memory"
+        }
+      ]
+    }
+  ]
+}

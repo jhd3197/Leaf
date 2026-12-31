@@ -1,0 +1,183 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s13",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S13 - The Two Students",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S13.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E13. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+  ],
+  "sources": {
+    "S08E12": {
+      "duration": 1387.945
+    },
+    "S08E13": {
+      "duration": 1387.817
+    },
+    "S08E14": {
+      "duration": 1388.03
+    },
+    "S08E15": {
+      "duration": 1387.86
+    },
+    "S08E16": {
+      "duration": 1386.835
+    },
+    "S08E17": {
+      "duration": 1387.859
+    },
+    "S08E18": {
+      "duration": 1387.816
+    },
+    "S08E21": {
+      "duration": 1386.899
+    },
+    "S08E22": {
+      "duration": 1387.518
+    },
+    "S08E23": {
+      "duration": 1386.644
+    },
+    "S08E24": {
+      "duration": 1386.729
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S13 - The Two Students",
+      "segments": [
+        {
+          "src": "S08E12",
+          "start": 0,
+          "end": 197.03,
+          "desc": "163 · Before the opening"
+        },
+        {
+          "src": "S08E12",
+          "start": 287.078,
+          "end": 1205.58,
+          "desc": "163 · Main story"
+        },
+        {
+          "src": "S08E13",
+          "start": 0,
+          "end": 232.983,
+          "desc": "164 · Before the opening"
+        },
+        {
+          "src": "S08E13",
+          "start": 322.989,
+          "end": 1205.79,
+          "desc": "164 · Main story"
+        },
+        {
+          "src": "S08E14",
+          "start": 0,
+          "end": 63.063,
+          "desc": "165 · Before the opening"
+        },
+        {
+          "src": "S08E14",
+          "start": 153.111,
+          "end": 1206.96,
+          "desc": "165 · Main story"
+        },
+        {
+          "src": "S08E15",
+          "start": 0,
+          "end": 79.997,
+          "desc": "166 · Before the opening"
+        },
+        {
+          "src": "S08E15",
+          "start": 170.003,
+          "end": 1205.79,
+          "desc": "166 · Main story"
+        },
+        {
+          "src": "S08E16",
+          "start": 90.048,
+          "end": 1265.51,
+          "desc": "167 · Main story"
+        },
+        {
+          "src": "S08E17",
+          "start": 0,
+          "end": 514.931,
+          "desc": "168 · Before the opening"
+        },
+        {
+          "src": "S08E17",
+          "start": 605.021,
+          "end": 1205.96,
+          "desc": "168 · Main story"
+        },
+        {
+          "src": "S08E18",
+          "start": 0,
+          "end": 152.027,
+          "desc": "169 · Before the opening"
+        },
+        {
+          "src": "S08E18",
+          "start": 241.95,
+          "end": 1206.08,
+          "desc": "169 · Main story"
+        },
+        {
+          "src": "S08E21",
+          "start": 90.048,
+          "end": 1265.85,
+          "desc": "172 · Main story"
+        },
+        {
+          "src": "S08E22",
+          "start": 0,
+          "end": 120.954,
+          "desc": "173 · Before the opening"
+        },
+        {
+          "src": "S08E22",
+          "start": 210.961,
+          "end": 1206.33,
+          "desc": "173 · Main story"
+        },
+        {
+          "src": "S08E23",
+          "start": 0,
+          "end": 109.026,
+          "desc": "174 · Before the opening"
+        },
+        {
+          "src": "S08E23",
+          "start": 198.99,
+          "end": 1266.6,
+          "desc": "174 · Main story"
+        },
+        {
+          "src": "S08E24",
+          "start": 0,
+          "end": 222.013,
+          "desc": "175 · Before the opening"
+        },
+        {
+          "src": "S08E24",
+          "start": 311.978,
+          "end": 1265.39,
+          "desc": "175 · Main story"
+        }
+      ]
+    }
+  ]
+}
