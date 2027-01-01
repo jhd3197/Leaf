@@ -1,37 +1,82 @@
 # Leaf Cut · TV edition
 
-[Season 1](#season-1) · [Season 2](#season-2) · [Specials](#specials) · [Episode map](episodes.json) · [Original volumes](../README.md#watch-order)
+[Choose a route](#choose-a-route) · [Build one film](#build-one-film) · [Update](#updating-an-older-build) · [Plex](#plex) · [Full viewing order](#full-viewing-order) · [Original volumes](../README.md#original-edition)
 
-<p>
-  <img src="art/N01.jpg" width="24%" alt="Season 1 opens with The Hidden Leaf">
-  <img src="art/S01.jpg" width="24%" alt="Season 2 opens with Homecoming">
-  <img src="art/specials.jpg" width="24%" alt="Specials">
+<p align="center">
+  <a href="#season-1"><img src="art/N01.jpg" width="29%" alt="Season 1 · The Hidden Leaf"></a>
+  <a href="#season-2"><img src="art/S01.jpg" width="29%" alt="Season 2 · Homecoming"></a>
+  <a href="#specials"><img src="art/specials.jpg" width="29%" alt="Specials · A bowl of ramen at dusk"></a>
 </p>
 
-Each episode is a separate film. **Start with [The Hidden Leaf](cuts/N01.cut.json).** Its five source episodes make one film of about 91 minutes. The longest film in the two seasons and the specials runs 4 hours 17 minutes.
+<p align="center">
+  <a href="#season-1"><strong>Season 1</strong> · 14 films</a> &nbsp; · &nbsp;
+  <a href="#season-2"><strong>Season 2</strong> · 33 films</a> &nbsp; · &nbsp;
+  <a href="#specials"><strong>Specials</strong> · 41 films</a>
+</p>
 
-- **Main story** runs 134 h 55 min. Play Season 1 and Season 2 in order. That includes the short ending NE at the end of Season 1.
-- **Full journey** runs 228 h 54 min. Follow the **Full** column across the three tables or use the [full viewing order](#full-viewing-order). The 87 films draw from all 720 numbered episodes. Skip NE because C, D and M include its scenes. For strict episode order, A belongs between 96 and 98 within N10. The whole-film order puts A after N10.
-- **Just one film** works too. For example, [The Reunion](cuts/S05.cut.json) only needs episodes 45–56 from the second series. Its poster label S05 identifies the film. Its TV slot is S02E05.
+Each Leaf Cut episode plays as a single film. You can build just one. **[The Hidden Leaf](cuts/N01.cut.json)** takes the first five episodes of the first series and runs 1:31:20. If you're ready for the second series, start with **[Homecoming](cuts/S01.cut.json)**.
+
+## Choose a route
+
+**Main story · 47 films · 134 h 55 min.** Play S01E01–S01E14, then S02E01–S02E33. The last film of Season 1 is a 17-minute ending called *The Road Ahead*.
+
+**Full journey · 87 films · 228 h 54 min.** Follow the [playlist order](#full-viewing-order) or the **Full** column in the tables. All 41 specials fit into the story. Skip S01E14 because S00E03, S00E04 and S00E13 already include its scenes. The route draws from all 720 numbered episodes.
+
+**One film.** Pick a row from [Season 1](#season-1), [Season 2](#season-2) or [Specials](#specials). For example, to watch *The Reunion*, import recipe **[S05](cuts/S05.cut.json)** against episodes **45–56** of the second series. File the result as **S02E05** in Leaf Cut.
 
 ## Build one film
 
-1. Add the original files to [FansCut](https://github.com/jhd3197/FansCut). Use TVDB **78857** for Season 1 and Specials A–M, or **79824** for Season 2 and Specials X01–X28. Each source series starts at 1. The recipe uses aired season and episode numbers.
-2. Download the **Recipe** for the film. On the matching source series page, import that JSON file as a timeline. The repository’s main Community link still opens the original long edition.
-3. Check that all files match. For example, episode 215 of the second series is S10E19. Choose a sound track. Check the cut points against your release before building. Changed scenes and the chapter cuts have no synchronization fingerprints.
-4. Check the size estimate and available space. Build the films you want. For Plex, the **TV slot** names the output, such as `Leaf Cut/Season 01/Leaf Cut - S01E01 - The Hidden Leaf.mkv`. Use `Season 00` for Specials. Both playlists can reference the same files.
+1. **Add the source files.** Use the table below to pick the series in [FansCut](https://fanscut.com/install/). If you use folders, give each series its own folder under **Settings → All → Sources**.
+2. **Save one recipe.** Open the link under **Recipe** and download the raw `.json` file. For S01E01, use [N01.cut.json](cuts/N01.cut.json). The [episode map](episodes.json) is a directory of recipes. The Community listing opens the [original volumes](../README.md#original-edition).
+3. **Import it on the source show's page.** Scroll to **Cuts → Open a cut file** and select the JSON. FansCut opens the timeline in the editor. The separate **Cut file** menu handles a different kind of file.
+4. **Check the match.** Choose **Build** and confirm that no required episodes are missing. The tables count each series from episode 1. The recipes use aired season and episode numbers, so episode 215 of the second series appears as `S10E19`. Use **Match them to my files** to check timing. Preview any uncertain joins, especially chapter cuts and revised boundaries that lack fingerprints.
+5. **Check the estimate and build.** On the Build screen, select **Keep the file**. For the season layout below, clear **Add it to Plex when it’s done** if shown, then select **Start build**. Review the result before placing it in your TV library.
 
-The [episode map](episodes.json) lists paths relative to this directory. The fields `main` and `full` give one-based playlist positions. Zero skips that film on the corresponding route. The seconds are edit lengths before encoding. Import individual recipes. The map describes their layout. The [show poster](art/poster.jpg), [background](art/background.jpg) and film covers are AI-assisted illustrations. The main seasons use the covers of their opening films by default. Choose a local still for each episode thumbnail if you prefer.
+You can also click the film title in the editor to open the cut page. Choose **Sound** if a language choice is available. We checked the edits in English. For a standalone Plex movie, leave **Put it in Plex** on. For a TV episode, turn it off before choosing **Make this movie**.
+
+| Leaf Cut destination | Recipe IDs | Source show in FansCut |
+| --- | --- | --- |
+| Season 1 and S00E01–S00E13 | N01–N13, NE and A–M | First series · [TVDB 78857](https://thetvdb.com/?tab=series&id=78857) |
+| Season 2 and S00E14–S00E41 | S01–S33 and X01–X28 | Second series · [TVDB 79824](https://thetvdb.com/?tab=series&id=79824) |
+
+## Updating an older build
+
+The [34 updated TV recipes](../README.md#tv-update) carry version `0.1.1-draft`. They remove 62 repeated passages, totaling 35 min 23 s. The other 54 films still use `0.1.0-draft`. Those files are current too.
+
+Download the revised recipe for each affected film you want, import it as a new timeline and build from that timeline. An existing timeline keeps its own timings. If you made personal edits, keep your copy and compare it with the [changed scenes](edits.md#replay-edit). Review your new build before replacing a file you watch.
+
+## Plex
+
+The TV edition gives you a naming plan and artwork for one show. Each JSON builds one movie. **Setting up the show and its playlists is a separate step.** For a private review, build outside folders Plex scans. Plex can pick up changes to watched folders on its own.
+
+Place each approved film under its **TV slot** in a TV Shows library. Keep matching subtitle files beside the video. For example, a library containing three of the films could look like this.
+
+```text
+Leaf Cut/
+  Season 01/
+    Leaf Cut - S01E01 - The Hidden Leaf.mkv
+    Leaf Cut - S01E01 - The Hidden Leaf.eng.srt
+  Season 02/
+    Leaf Cut - S02E05 - The Reunion.mkv
+  Season 00/
+    Leaf Cut - S00E01 - A Stop at the Springs.mkv
+```
+
+Use **Season 00** for Specials. After scanning, check that Plex shows the right season and episode numbers. Set the [show poster](art/poster.jpg), [background](art/background.jpg) and covers for [Season 1](art/N01.jpg), [Season 2](art/S01.jpg) and [Specials](art/specials.jpg). The **Cover** links below open each film's illustration. You can use a still from your own build as the episode thumbnail.
+
+Create **Main Story** and **Full Journey** as playlists referencing the same library items. You only need one copy of each film. The [episode map](episodes.json) gives the positions in `main` and `full`. Count from 1 and leave out a film when its position is 0. Paths in that file start in this `tv/` directory.
 
 ## Review status
 
-All 88 recipes are drafts. FansCut accepted each timeline. The full route covers every numbered source and uses no overlapping interval from the same source. Every film stays below 4 h 30 min. The [replay edit](edits.md#replay-edit) changes 62 joins in 34 films. The other films keep their previous timings. Check the joins against your source edition.
+All 88 recipes are drafts. They passed import and timing checks in [FansCut 0.1.23](https://github.com/jhd3197/FansCut/releases/tag/v0.1.23). The longest film is S02E03 at **4:17:30**. The full journey uses each selected source interval once. We reviewed picture and English audio at the 62 revised joins. Other recaps, title cards and repeated shots can still appear.
 
-Season 1 and the first 13 specials use the original scene decisions. The [edit notes](edits.md) list changes made for the shorter edition. The second series uses chapter markers and selected scene breaks. It keeps the material before the opening and the two story sections, the epilogue in 479 and the final credits in 500. Embedded recaps, title cards and repeated shots may remain.
+FansCut can pause its Plex update for a [repeated-scene review](https://github.com/jhd3197/FansCut/blob/main/docs/timelines.md#check-for-repeated-scenes-before-plex). Check both timestamps before deciding whether a repeat belongs in the story.
 
-**Spoilers** appear in some titles, covers and edit notes.
+**Reading the tables.** Lengths are hours, minutes and seconds before encoding. A dagger (†) marks a partial episode or a scene shared across films. The [edit notes](edits.md) explain where those scenes go. Titles, artwork and notes may contain spoilers.
 
 ## Season 1
+
+First series · TVDB 78857. For the main story, finish with NE. For the full journey, follow the **Full** column across both seasons and Specials.
 
 | TV slot | Film | Source episodes | Length | Full | Recipe | Cover |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -50,7 +95,11 @@ Season 1 and the first 13 specials use the original scene decisions. The [edit n
 | S01E13 | The Final Valley | 128–135 | 2:34:50 | 15 | [N13](cuts/N13.cut.json) | [Art](art/N13.jpg) |
 | S01E14 | The Road Ahead | 141–142, 220 [†](edits.md) | 0:16:37 | — | [NE](cuts/NE.cut.json) | [Art](art/NE.jpg) |
 
+[Back to routes](#choose-a-route) · [Specials](#specials)
+
 ## Season 2
+
+Second series · TVDB 79824. Source numbers start again at 1. The gaps in the main story lead to the optional [specials](#specials).
 
 | TV slot | Film | Source episodes | Length | Full | Recipe | Cover |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -88,7 +137,11 @@ Season 1 and the first 13 specials use the original scene decisions. The [edit n
 | S02E32 | Sunrise and Drifting Clouds | 484–493 | 3:15:28 | 86 | [S32](cuts/S32.cut.json) | [Art](art/S32.jpg) |
 | S02E33 | A Perfect Day | 494–500 | 2:18:43 | 87 | [S33](cuts/S33.cut.json) | [Art](art/S33.jpg) |
 
+[Back to routes](#choose-a-route) · [Season 1](#season-1)
+
 ## Specials
+
+S00E01–S00E13 use the first series. S00E14–S00E41 use the second. The **Full** column tells you when each film fits.
 
 | TV slot | Film | Source episodes | Length | Full | Recipe | Cover |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -136,10 +189,29 @@ Season 1 and the first 13 specials use the original scene decisions. The [edit n
 
 ## Full viewing order
 
-**TVDB 78857**
+Read each row from left to right. Play the season episodes, then the specials beside them, then move down one row. These are **Leaf Cut TV slots**. You can follow this order without opening the titles or posters.
 
-N01 → N02 → N03 → N04 → N05 → N06 → N07 → N08 → N09 → N10 → A → B → N11 → N12 → N13 → C → D → E → F → G → H → I → J → K → L → M
+| Playlist positions | Play these films | Then play these specials |
+| ---: | --- | --- |
+| 1–12 | S01E01–S01E10 | S00E01–S00E02 |
+| 13–26 | S01E11–S01E13 | S00E03–S00E13 |
+| 27–33 | S02E01–S02E05 | S00E14–S00E15 |
+| 34–37 | S02E06–S02E07 | S00E16–S00E17 |
+| 38–42 | S02E08–S02E11 | S00E18 |
+| 43–47 | S02E12–S02E13 | S00E19–S00E21 |
+| 48–52 | S02E14–S02E16 | S00E22–S00E23 |
+| 53–55 | S02E17–S02E18 | S00E24 |
+| 56–57 | S02E19 | S00E25 |
+| 58–60 | S02E20 | S00E26–S00E27 |
+| 61–63 | S02E21 | S00E28–S00E29 |
+| 64–67 | S02E22–S02E24 | S00E30 |
+| 68–70 | S02E25–S02E26 | S00E31 |
+| 71–74 | S02E27 | S00E32–S00E34 |
+| 75–79 | S02E28 | S00E35–S00E38 |
+| 80–83 | S02E29–S02E30 | S00E39–S00E40 |
+| 84–85 | S02E31 | S00E41 |
+| 86–87 | S02E32–S02E33 | — |
 
-**TVDB 79824**
+**For strict source order**, Special A (S00E01) is episode 97. Pause S01E10 at about **2:13:41**, play S00E01 and return to S01E10. Then go straight to S00E02. The playlist above keeps S01E10 uninterrupted.
 
-S01 → S02 → S03 → S04 → S05 → X01 → X02 → S06 → S07 → X03 → X04 → S08 → S09 → S10 → S11 → X05 → S12 → S13 → X06 → X07 → X08 → S14 → S15 → S16 → X09 → X10 → S17 → S18 → X11 → S19 → X12 → S20 → X13 → X14 → S21 → X15 → X16 → S22 → S23 → S24 → X17 → S25 → S26 → X18 → S27 → X19 → X20 → X21 → S28 → X22 → X23 → X24 → X25 → S29 → S30 → X26 → X27 → S31 → X28 → S32 → S33
+[Back to the film list](#season-1) · [Episode map](episodes.json) · [Artwork](art) · [Report an issue](../README.md#tell-me-what-needs-work)

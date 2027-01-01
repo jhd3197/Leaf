@@ -1,6 +1,6 @@
 # Leaf Side E · The Fallen Star (draft)
 
-[Recipe](cuts/fallen-star.cut.json) · [Watch order and all volumes](README.md)
+[Recipe](cuts/fallen-star.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E07](tv/cuts/G.cut.json) · [S00E08](tv/cuts/H.cut.json)
 
 **Spoilers ahead.** A closed ramen shop, trouble at sea and a letter in the wrong hands lead up to a mission in a village built around a meteorite.
 

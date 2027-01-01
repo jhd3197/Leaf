@@ -1,6 +1,6 @@
 # Leaf Side G · Paint and Ash (draft)
 
-[Recipe](cuts/paint-and-ash.cut.json) · [Watch order and all volumes](README.md)
+[Recipe](cuts/paint-and-ash.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E11](tv/cuts/K.cut.json) · [S00E12](tv/cuts/L.cut.json)
 
 **Spoilers ahead.** A painting changes what a team sees. On the road, a prisoner and a boy with a flute each have a past to reckon with.
 

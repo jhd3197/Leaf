@@ -1,6 +1,6 @@
 # Leaf Side C · The Trail Goes Cold (draft)
 
-[Recipe](cuts/trail-goes-cold.cut.json) · [Watch order and all volumes](README.md)
+[Recipe](cuts/trail-goes-cold.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E03](tv/cuts/C.cut.json) · [S00E04](tv/cuts/D.cut.json)
 
 **Spoilers ahead.** The search leads to a town of outlaws, a prison break and a hunt for a rare beetle. The end of 141 and start of 142 also appear in Volume V.
 
