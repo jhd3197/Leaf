@@ -1,0 +1,189 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s27-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S27 - The Ten-Tails - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S27.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E27. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S17E17": {
+      "duration": 1383.401
+    },
+    "S17E18": {
+      "duration": 1385.149
+    },
+    "S17E19": {
+      "duration": 1384.617
+    },
+    "S17E20": {
+      "duration": 1386.793
+    },
+    "S17E21": {
+      "duration": 1385.982
+    },
+    "S17E22": {
+      "duration": 1385.108
+    },
+    "S17E23": {
+      "duration": 1386.196
+    },
+    "S17E24": {
+      "duration": 1386.494
+    },
+    "S17E25": {
+      "duration": 1384.98
+    },
+    "S17E26": {
+      "duration": 1385.94
+    },
+    "S17E27": {
+      "duration": 1384.98
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S27 - The Ten-Tails - With songs",
+      "segments": [
+        {
+          "src": "S17E17",
+          "start": 0,
+          "end": 11.845,
+          "desc": "378 · Before the opening"
+        },
+        {
+          "src": "S17E17",
+          "start": 11.845,
+          "end": 100.6,
+          "desc": "378 · Opening credits"
+        },
+        {
+          "src": "S17E17",
+          "start": 100.6,
+          "end": 1262.43,
+          "desc": "378 · Main story"
+        },
+        {
+          "src": "S17E18",
+          "start": 90.09,
+          "end": 1264.18,
+          "desc": "379 · Main story"
+        },
+        {
+          "src": "S17E19",
+          "start": 90.591,
+          "end": 1259.801,
+          "desc": "380 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E20",
+          "start": 74.531,
+          "end": 358.024,
+          "desc": "381 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S17E20",
+          "start": 447.948,
+          "end": 1265.43,
+          "desc": "381 · Main story"
+        },
+        {
+          "src": "S17E21",
+          "start": 0,
+          "end": 142.017,
+          "desc": "382 · Before the opening"
+        },
+        {
+          "src": "S17E21",
+          "start": 232.023,
+          "end": 1264.97,
+          "desc": "382 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E22",
+          "start": 133.133,
+          "end": 1264.14,
+          "desc": "383 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S17E23",
+          "start": 0,
+          "end": 89.047,
+          "desc": "384 · Before the opening"
+        },
+        {
+          "src": "S17E23",
+          "start": 179.054,
+          "end": 1265.22,
+          "desc": "384 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E24",
+          "start": 166.042,
+          "end": 1265.51,
+          "desc": "385 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E25",
+          "start": 107.316,
+          "end": 1263.93,
+          "desc": "386 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S17E26",
+          "start": 90.632,
+          "end": 1264.97,
+          "desc": "387 · Main story"
+        },
+        {
+          "src": "S17E27",
+          "start": 90.632,
+          "end": 1264.01,
+          "desc": "388 · Main story"
+        },
+        {
+          "src": "S17E27",
+          "start": 1264.01,
+          "end": 1353.98,
+          "desc": "388 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x12-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X12 - Road to Sakura - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X12.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E25. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S13E11": {
+      "duration": 1385.747
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X12 - Road to Sakura - With songs",
+      "segments": [
+        {
+          "src": "S13E11",
+          "start": 0,
+          "end": 52.344,
+          "desc": "271 · Before the opening"
+        },
+        {
+          "src": "S13E11",
+          "start": 52.344,
+          "end": 142.059,
+          "desc": "271 · Opening credits"
+        },
+        {
+          "src": "S13E11",
+          "start": 142.059,
+          "end": 1264.76,
+          "desc": "271 · Main story"
+        },
+        {
+          "src": "S13E11",
+          "start": 1264.76,
+          "end": 1354.69,
+          "desc": "271 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

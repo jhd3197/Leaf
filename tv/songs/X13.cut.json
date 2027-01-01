@@ -1,0 +1,186 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x13-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut X13 - On the Front Lines - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X13.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E26. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S13E19": {
+      "duration": 1386.196
+    },
+    "S13E20": {
+      "duration": 1385.982
+    },
+    "S13E21": {
+      "duration": 1385.705
+    },
+    "S13E24": {
+      "duration": 1386.153
+    },
+    "S13E25": {
+      "duration": 1385.491
+    },
+    "S13E26": {
+      "duration": 1386.196
+    },
+    "S13E27": {
+      "duration": 1386.196
+    },
+    "S13E28": {
+      "duration": 1384.276
+    },
+    "S13E29": {
+      "duration": 1385.854
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X13 - On the Front Lines - With songs",
+      "segments": [
+        {
+          "src": "S13E19",
+          "start": 0,
+          "end": 181.973,
+          "desc": "279 · Before the opening"
+        },
+        {
+          "src": "S13E19",
+          "start": 181.973,
+          "end": 272.022,
+          "desc": "279 · Opening credits"
+        },
+        {
+          "src": "S13E19",
+          "start": 272.022,
+          "end": 1265.39,
+          "desc": "279 · Main story"
+        },
+        {
+          "src": "S13E20",
+          "start": 0,
+          "end": 93.051,
+          "desc": "280 · Before the opening"
+        },
+        {
+          "src": "S13E20",
+          "start": 183.016,
+          "end": 1265.18,
+          "desc": "280 · Main story"
+        },
+        {
+          "src": "S13E21",
+          "start": 0,
+          "end": 70.028,
+          "desc": "281 · Before the opening"
+        },
+        {
+          "src": "S13E21",
+          "start": 160.035,
+          "end": 1264.89,
+          "desc": "281 · Main story"
+        },
+        {
+          "src": "S13E24",
+          "start": 0,
+          "end": 349.015,
+          "desc": "284 · Before the opening"
+        },
+        {
+          "src": "S13E24",
+          "start": 439.022,
+          "end": 1265.18,
+          "desc": "284 · Main story"
+        },
+        {
+          "src": "S13E25",
+          "start": 0,
+          "end": 181.056,
+          "desc": "285 · Before the opening"
+        },
+        {
+          "src": "S13E25",
+          "start": 271.021,
+          "end": 1264.51,
+          "desc": "285 · Main story"
+        },
+        {
+          "src": "S13E26",
+          "start": 0,
+          "end": 165.04,
+          "desc": "286 · Before the opening"
+        },
+        {
+          "src": "S13E26",
+          "start": 255.005,
+          "end": 1265.22,
+          "desc": "286 · Main story"
+        },
+        {
+          "src": "S13E27",
+          "start": 91.049,
+          "end": 1265.14,
+          "desc": "287 · Main story"
+        },
+        {
+          "src": "S13E28",
+          "start": 0,
+          "end": 311.978,
+          "desc": "288 · Before the opening"
+        },
+        {
+          "src": "S13E28",
+          "start": 402.027,
+          "end": 1263.3,
+          "desc": "288 · Main story"
+        },
+        {
+          "src": "S13E29",
+          "start": 0,
+          "end": 57.057,
+          "desc": "289 · Before the opening"
+        },
+        {
+          "src": "S13E29",
+          "start": 147.022,
+          "end": 653.631,
+          "desc": "289 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S13E29",
+          "start": 677.154,
+          "end": 1264.89,
+          "desc": "289 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S13E29",
+          "start": 1264.89,
+          "end": 1354.89,
+          "desc": "289 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

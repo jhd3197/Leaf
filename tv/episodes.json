@@ -3,6 +3,7 @@
   "title": "Leaf Cut",
   "poster": "art/poster.jpg",
   "background": "art/background.jpg",
+  "songs_default": true,
   "seasons": [
     {
       "number": 1,
@@ -32,7 +33,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N01.cut.json",
       "poster": "art/N01.jpg",
-      "seconds": 5480.055
+      "seconds": 5480.055,
+      "songs": "songs/N01.cut.json",
+      "song_seconds": 5575.598
     },
     {
       "id": "N02",
@@ -45,7 +48,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N02.cut.json",
       "poster": "art/N02.jpg",
-      "seconds": 14667.529
+      "seconds": 14667.529,
+      "songs": "songs/N02.cut.json",
+      "song_seconds": 14758.535
     },
     {
       "id": "N03",
@@ -58,7 +63,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N03.cut.json",
       "poster": "art/N03.jpg",
-      "seconds": 6542.828
+      "seconds": 6542.828,
+      "songs": "songs/N03.cut.json",
+      "song_seconds": 6638.221
     },
     {
       "id": "N04",
@@ -71,7 +78,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N04.cut.json",
       "poster": "art/N04.jpg",
-      "seconds": 11738.93
+      "seconds": 11738.93,
+      "songs": "songs/N04.cut.json",
+      "song_seconds": 11924.794
     },
     {
       "id": "N05",
@@ -84,7 +93,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N05.cut.json",
       "poster": "art/N05.jpg",
-      "seconds": 13443.52
+      "seconds": 13443.52,
+      "songs": "songs/N05.cut.json",
+      "song_seconds": 13630.544
     },
     {
       "id": "N06",
@@ -97,7 +108,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N06.cut.json",
       "poster": "art/N06.jpg",
-      "seconds": 9979.705
+      "seconds": 9979.705,
+      "songs": "songs/N06.cut.json",
+      "song_seconds": 10167.73
     },
     {
       "id": "N07",
@@ -110,7 +123,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N07.cut.json",
       "poster": "art/N07.jpg",
-      "seconds": 8800.361
+      "seconds": 8800.361,
+      "songs": "songs/N07.cut.json",
+      "song_seconds": 8996.171
     },
     {
       "id": "N08",
@@ -123,7 +138,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N08.cut.json",
       "poster": "art/N08.jpg",
-      "seconds": 13903.064
+      "seconds": 13903.064,
+      "songs": "songs/N08.cut.json",
+      "song_seconds": 13993.988
     },
     {
       "id": "N09",
@@ -136,7 +153,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N09.cut.json",
       "poster": "art/N09.jpg",
-      "seconds": 10437.427
+      "seconds": 10437.427,
+      "songs": "songs/N09.cut.json",
+      "song_seconds": 10623.471
     },
     {
       "id": "N10",
@@ -149,7 +168,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N10.cut.json",
       "poster": "art/N10.jpg",
-      "seconds": 11531.524
+      "seconds": 11531.524,
+      "songs": "songs/N10.cut.json",
+      "song_seconds": 11717.667
     },
     {
       "id": "N11",
@@ -162,7 +183,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N11.cut.json",
       "poster": "art/N11.jpg",
-      "seconds": 12588.116
+      "seconds": 12588.116,
+      "songs": "songs/N11.cut.json",
+      "song_seconds": 12772.836
     },
     {
       "id": "N12",
@@ -175,7 +198,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N12.cut.json",
       "poster": "art/N12.jpg",
-      "seconds": 11154.603
+      "seconds": 11154.603,
+      "songs": "songs/N12.cut.json",
+      "song_seconds": 11339.35
     },
     {
       "id": "N13",
@@ -188,7 +213,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N13.cut.json",
       "poster": "art/N13.jpg",
-      "seconds": 9290.279
+      "seconds": 9290.279,
+      "songs": "songs/N13.cut.json",
+      "song_seconds": 9476.152
     },
     {
       "id": "NE",
@@ -201,7 +228,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/NE.cut.json",
       "poster": "art/NE.jpg",
-      "seconds": 997.371
+      "seconds": 997.371,
+      "songs": "songs/NE.cut.json",
+      "song_seconds": 1182.202
     },
     {
       "id": "A",
@@ -214,7 +243,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/A.cut.json",
       "poster": "art/A.jpg",
-      "seconds": 1169.294
+      "seconds": 1169.294,
+      "songs": "songs/A.cut.json",
+      "song_seconds": 1355.296
     },
     {
       "id": "B",
@@ -227,7 +258,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/B.cut.json",
       "poster": "art/B.jpg",
-      "seconds": 6991.61
+      "seconds": 6991.61,
+      "songs": "songs/B.cut.json",
+      "song_seconds": 7177.326
     },
     {
       "id": "C",
@@ -240,7 +273,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/C.cut.json",
       "poster": "art/C.jpg",
-      "seconds": 6961.495
+      "seconds": 6961.495,
+      "songs": "songs/C.cut.json",
+      "song_seconds": 7147.051
     },
     {
       "id": "D",
@@ -253,7 +288,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/D.cut.json",
       "poster": "art/D.jpg",
-      "seconds": 11667.196
+      "seconds": 11667.196,
+      "songs": "songs/D.cut.json",
+      "song_seconds": 11852.246
     },
     {
       "id": "E",
@@ -266,7 +303,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/E.cut.json",
       "poster": "art/E.jpg",
-      "seconds": 11643.299
+      "seconds": 11643.299,
+      "songs": "songs/E.cut.json",
+      "song_seconds": 11829.113
     },
     {
       "id": "F",
@@ -279,7 +318,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/F.cut.json",
       "poster": "art/F.jpg",
-      "seconds": 6988.65
+      "seconds": 6988.65,
+      "songs": "songs/F.cut.json",
+      "song_seconds": 7174.665
     },
     {
       "id": "G",
@@ -292,7 +333,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/G.cut.json",
       "poster": "art/G.jpg",
-      "seconds": 11710.537
+      "seconds": 11710.537,
+      "songs": "songs/G.cut.json",
+      "song_seconds": 11896.568
     },
     {
       "id": "H",
@@ -305,7 +348,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/H.cut.json",
       "poster": "art/H.jpg",
-      "seconds": 7029.146
+      "seconds": 7029.146,
+      "songs": "songs/H.cut.json",
+      "song_seconds": 7215.226
     },
     {
       "id": "I",
@@ -318,7 +363,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/I.cut.json",
       "poster": "art/I.jpg",
-      "seconds": 9264.921
+      "seconds": 9264.921,
+      "songs": "songs/I.cut.json",
+      "song_seconds": 9451.534
     },
     {
       "id": "J",
@@ -331,7 +378,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/J.cut.json",
       "poster": "art/J.jpg",
-      "seconds": 11875.82
+      "seconds": 11875.82,
+      "songs": "songs/J.cut.json",
+      "song_seconds": 12062.296
     },
     {
       "id": "K",
@@ -344,7 +393,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/K.cut.json",
       "poster": "art/K.jpg",
-      "seconds": 6845.213
+      "seconds": 6845.213,
+      "songs": "songs/K.cut.json",
+      "song_seconds": 7031.115
     },
     {
       "id": "L",
@@ -357,7 +408,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/L.cut.json",
       "poster": "art/L.jpg",
-      "seconds": 8076.236
+      "seconds": 8076.236,
+      "songs": "songs/L.cut.json",
+      "song_seconds": 8261.727
     },
     {
       "id": "M",
@@ -370,7 +423,9 @@
       "tvdb_id": 78857,
       "recipe": "cuts/M.cut.json",
       "poster": "art/M.jpg",
-      "seconds": 5840.104
+      "seconds": 5840.104,
+      "songs": "songs/M.cut.json",
+      "song_seconds": 6024.593
     },
     {
       "id": "S01",
@@ -383,7 +438,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S01.cut.json",
       "poster": "art/S01.jpg",
-      "seconds": 8768.435
+      "seconds": 8768.435,
+      "songs": "songs/S01.cut.json",
+      "song_seconds": 8948.486
     },
     {
       "id": "S02",
@@ -396,7 +453,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S02.cut.json",
       "poster": "art/S02.jpg",
-      "seconds": 11076.962
+      "seconds": 11076.962,
+      "songs": "songs/S02.cut.json",
+      "song_seconds": 11257.015
     },
     {
       "id": "S03",
@@ -409,7 +468,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S03.cut.json",
       "poster": "art/S03.jpg",
-      "seconds": 15449.966
+      "seconds": 15449.966,
+      "songs": "songs/S03.cut.json",
+      "song_seconds": 15629.943
     },
     {
       "id": "S04",
@@ -422,7 +483,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S04.cut.json",
       "poster": "art/S04.jpg",
-      "seconds": 13292.692
+      "seconds": 13292.692,
+      "songs": "songs/S04.cut.json",
+      "song_seconds": 13472.665
     },
     {
       "id": "S05",
@@ -435,7 +498,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S05.cut.json",
       "poster": "art/S05.jpg",
-      "seconds": 13447.414
+      "seconds": 13447.414,
+      "songs": "songs/S05.cut.json",
+      "song_seconds": 13627.39
     },
     {
       "id": "S06",
@@ -448,7 +513,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S06.cut.json",
       "poster": "art/S06.jpg",
-      "seconds": 12437.161
+      "seconds": 12437.161,
+      "songs": "songs/S06.cut.json",
+      "song_seconds": 12618.137
     },
     {
       "id": "S07",
@@ -461,7 +528,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S07.cut.json",
       "poster": "art/S07.jpg",
-      "seconds": 7842.952
+      "seconds": 7842.952,
+      "songs": "songs/S07.cut.json",
+      "song_seconds": 8023.459
     },
     {
       "id": "S08",
@@ -474,7 +543,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S08.cut.json",
       "poster": "art/S08.jpg",
-      "seconds": 9240.573
+      "seconds": 9240.573,
+      "songs": "songs/S08.cut.json",
+      "song_seconds": 9420.557
     },
     {
       "id": "S09",
@@ -487,7 +558,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S09.cut.json",
       "poster": "art/S09.jpg",
-      "seconds": 6814.806
+      "seconds": 6814.806,
+      "songs": "songs/S09.cut.json",
+      "song_seconds": 6994.782
     },
     {
       "id": "S10",
@@ -500,7 +573,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S10.cut.json",
       "poster": "art/S10.jpg",
-      "seconds": 8066.632
+      "seconds": 8066.632,
+      "songs": "songs/S10.cut.json",
+      "song_seconds": 8246.845
     },
     {
       "id": "S11",
@@ -513,7 +588,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S11.cut.json",
       "poster": "art/S11.jpg",
-      "seconds": 11247.259
+      "seconds": 11247.259,
+      "songs": "songs/S11.cut.json",
+      "song_seconds": 11427.302
     },
     {
       "id": "S12",
@@ -526,7 +603,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S12.cut.json",
       "poster": "art/S12.jpg",
-      "seconds": 12763.482
+      "seconds": 12763.482,
+      "songs": "songs/S12.cut.json",
+      "song_seconds": 12943.54
     },
     {
       "id": "S13",
@@ -539,7 +618,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S13.cut.json",
       "poster": "art/S13.jpg",
-      "seconds": 12408.917
+      "seconds": 12408.917,
+      "songs": "songs/S13.cut.json",
+      "song_seconds": 12590.265
     },
     {
       "id": "S14",
@@ -552,7 +633,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S14.cut.json",
       "poster": "art/S14.jpg",
-      "seconds": 10541.24
+      "seconds": 10541.24,
+      "songs": "songs/S14.cut.json",
+      "song_seconds": 10720.135
     },
     {
       "id": "S15",
@@ -565,7 +648,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S15.cut.json",
       "poster": "art/S15.jpg",
-      "seconds": 12812.428
+      "seconds": 12812.428,
+      "songs": "songs/S15.cut.json",
+      "song_seconds": 12990.357
     },
     {
       "id": "S16",
@@ -578,7 +663,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S16.cut.json",
       "poster": "art/S16.jpg",
-      "seconds": 7047.463
+      "seconds": 7047.463,
+      "songs": "songs/S16.cut.json",
+      "song_seconds": 7227.26
     },
     {
       "id": "S17",
@@ -591,7 +678,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S17.cut.json",
       "poster": "art/S17.jpg",
-      "seconds": 8224.226
+      "seconds": 8224.226,
+      "songs": "songs/S17.cut.json",
+      "song_seconds": 8404.023
     },
     {
       "id": "S18",
@@ -604,7 +693,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S18.cut.json",
       "poster": "art/S18.jpg",
-      "seconds": 8073.655
+      "seconds": 8073.655,
+      "songs": "songs/S18.cut.json",
+      "song_seconds": 8253.38
     },
     {
       "id": "S19",
@@ -617,7 +708,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S19.cut.json",
       "poster": "art/S19.jpg",
-      "seconds": 11721.632
+      "seconds": 11721.632,
+      "songs": "songs/S19.cut.json",
+      "song_seconds": 11901.348
     },
     {
       "id": "S20",
@@ -630,7 +723,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S20.cut.json",
       "poster": "art/S20.jpg",
-      "seconds": 10561.581
+      "seconds": 10561.581,
+      "songs": "songs/S20.cut.json",
+      "song_seconds": 10741.142
     },
     {
       "id": "S21",
@@ -643,7 +738,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S21.cut.json",
       "poster": "art/S21.jpg",
-      "seconds": 8207.661
+      "seconds": 8207.661,
+      "songs": "songs/S21.cut.json",
+      "song_seconds": 8387.167
     },
     {
       "id": "S22",
@@ -656,7 +753,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S22.cut.json",
       "poster": "art/S22.jpg",
-      "seconds": 9337.087
+      "seconds": 9337.087,
+      "songs": "songs/S22.cut.json",
+      "song_seconds": 9516.932
     },
     {
       "id": "S23",
@@ -669,7 +768,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S23.cut.json",
       "poster": "art/S23.jpg",
-      "seconds": 13920.183
+      "seconds": 13920.183,
+      "songs": "songs/S23.cut.json",
+      "song_seconds": 14099.819
     },
     {
       "id": "S24",
@@ -682,7 +783,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S24.cut.json",
       "poster": "art/S24.jpg",
-      "seconds": 9397.142
+      "seconds": 9397.142,
+      "songs": "songs/S24.cut.json",
+      "song_seconds": 9576.354
     },
     {
       "id": "S25",
@@ -695,7 +798,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S25.cut.json",
       "poster": "art/S25.jpg",
-      "seconds": 10560.063
+      "seconds": 10560.063,
+      "songs": "songs/S25.cut.json",
+      "song_seconds": 10739.698
     },
     {
       "id": "S26",
@@ -708,7 +813,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S26.cut.json",
       "poster": "art/S26.jpg",
-      "seconds": 7861.438
+      "seconds": 7861.438,
+      "songs": "songs/S26.cut.json",
+      "song_seconds": 8041.365
     },
     {
       "id": "S27",
@@ -721,7 +828,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S27.cut.json",
       "poster": "art/S27.jpg",
-      "seconds": 12702.932
+      "seconds": 12702.932,
+      "songs": "songs/S27.cut.json",
+      "song_seconds": 12881.657
     },
     {
       "id": "S28",
@@ -734,7 +843,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S28.cut.json",
       "poster": "art/S28.jpg",
-      "seconds": 14262.937
+      "seconds": 14262.937,
+      "songs": "songs/S28.cut.json",
+      "song_seconds": 14442.532
     },
     {
       "id": "S29",
@@ -747,7 +858,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S29.cut.json",
       "poster": "art/S29.jpg",
-      "seconds": 8713.237
+      "seconds": 8713.237,
+      "songs": "songs/S29.cut.json",
+      "song_seconds": 8892.791
     },
     {
       "id": "S30",
@@ -760,7 +873,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S30.cut.json",
       "poster": "art/S30.jpg",
-      "seconds": 12409.864
+      "seconds": 12409.864,
+      "songs": "songs/S30.cut.json",
+      "song_seconds": 12590.46
     },
     {
       "id": "S31",
@@ -773,7 +888,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S31.cut.json",
       "poster": "art/S31.jpg",
-      "seconds": 5853.557
+      "seconds": 5853.557,
+      "songs": "songs/S31.cut.json",
+      "song_seconds": 6033.112
     },
     {
       "id": "S32",
@@ -786,7 +903,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S32.cut.json",
       "poster": "art/S32.jpg",
-      "seconds": 11727.631
+      "seconds": 11727.631,
+      "songs": "songs/S32.cut.json",
+      "song_seconds": 11907.108
     },
     {
       "id": "S33",
@@ -799,7 +918,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S33.cut.json",
       "poster": "art/S33.jpg",
-      "seconds": 8323.239
+      "seconds": 8323.239,
+      "songs": "songs/S33.cut.json",
+      "song_seconds": 8413.245
     },
     {
       "id": "X01",
@@ -812,7 +933,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X01.cut.json",
       "poster": "art/X01.jpg",
-      "seconds": 7793.296
+      "seconds": 7793.296,
+      "songs": "songs/X01.cut.json",
+      "song_seconds": 7973.269
     },
     {
       "id": "X02",
@@ -825,7 +948,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X02.cut.json",
       "poster": "art/X02.jpg",
-      "seconds": 8986.52
+      "seconds": 8986.52,
+      "songs": "songs/X02.cut.json",
+      "song_seconds": 9166.564
     },
     {
       "id": "X03",
@@ -838,7 +963,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X03.cut.json",
       "poster": "art/X03.jpg",
-      "seconds": 13574.84
+      "seconds": 13574.84,
+      "songs": "songs/X03.cut.json",
+      "song_seconds": 13754.747
     },
     {
       "id": "X04",
@@ -851,7 +978,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X04.cut.json",
       "poster": "art/X04.jpg",
-      "seconds": 12656.124
+      "seconds": 12656.124,
+      "songs": "songs/X04.cut.json",
+      "song_seconds": 12836.167
     },
     {
       "id": "X05",
@@ -864,7 +993,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X05.cut.json",
       "poster": "art/X05.jpg",
-      "seconds": 9193.418
+      "seconds": 9193.418,
+      "songs": "songs/X05.cut.json",
+      "song_seconds": 9373.462
     },
     {
       "id": "X06",
@@ -877,7 +1008,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X06.cut.json",
       "poster": "art/X06.jpg",
-      "seconds": 2351.097
+      "seconds": 2351.097,
+      "songs": "songs/X06.cut.json",
+      "song_seconds": 2532.315
     },
     {
       "id": "X07",
@@ -890,7 +1023,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X07.cut.json",
       "poster": "art/X07.jpg",
-      "seconds": 12879.785
+      "seconds": 12879.785,
+      "songs": "songs/X07.cut.json",
+      "song_seconds": 13059.708
     },
     {
       "id": "X08",
@@ -903,7 +1038,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X08.cut.json",
       "poster": "art/X08.jpg",
-      "seconds": 11772.49
+      "seconds": 11772.49,
+      "songs": "songs/X08.cut.json",
+      "song_seconds": 11952.54
     },
     {
       "id": "X09",
@@ -916,7 +1053,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X09.cut.json",
       "poster": "art/X09.jpg",
-      "seconds": 10571.807
+      "seconds": 10571.807,
+      "songs": "songs/X09.cut.json",
+      "song_seconds": 10752.032
     },
     {
       "id": "X10",
@@ -929,7 +1068,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X10.cut.json",
       "poster": "art/X10.jpg",
-      "seconds": 12925.756
+      "seconds": 12925.756,
+      "songs": "songs/X10.cut.json",
+      "song_seconds": 13105.391
     },
     {
       "id": "X11",
@@ -942,7 +1083,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X11.cut.json",
       "poster": "art/X11.jpg",
-      "seconds": 4669.25
+      "seconds": 4669.25,
+      "songs": "songs/X11.cut.json",
+      "song_seconds": 4849.145
     },
     {
       "id": "X12",
@@ -955,7 +1098,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X12.cut.json",
       "poster": "art/X12.jpg",
-      "seconds": 1175.045
+      "seconds": 1175.045,
+      "songs": "songs/X12.cut.json",
+      "song_seconds": 1354.69
     },
     {
       "id": "X13",
@@ -968,7 +1113,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X13.cut.json",
       "poster": "art/X13.jpg",
-      "seconds": 10549.156
+      "seconds": 10549.156,
+      "songs": "songs/X13.cut.json",
+      "song_seconds": 10729.205
     },
     {
       "id": "X14",
@@ -981,7 +1128,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X14.cut.json",
       "poster": "art/X14.jpg",
-      "seconds": 7467.87
+      "seconds": 7467.87,
+      "songs": "songs/X14.cut.json",
+      "song_seconds": 7650.845
     },
     {
       "id": "X15",
@@ -994,7 +1143,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X15.cut.json",
       "poster": "art/X15.jpg",
-      "seconds": 9402.429
+      "seconds": 9402.429,
+      "songs": "songs/X15.cut.json",
+      "song_seconds": 9582.314
     },
     {
       "id": "X16",
@@ -1007,7 +1158,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X16.cut.json",
       "poster": "art/X16.jpg",
-      "seconds": 11747.946
+      "seconds": 11747.946,
+      "songs": "songs/X16.cut.json",
+      "song_seconds": 11928.741
     },
     {
       "id": "X17",
@@ -1020,7 +1173,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X17.cut.json",
       "poster": "art/X17.jpg",
-      "seconds": 15264.116
+      "seconds": 15264.116,
+      "songs": "songs/X17.cut.json",
+      "song_seconds": 15442.503
     },
     {
       "id": "X18",
@@ -1033,7 +1188,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X18.cut.json",
       "poster": "art/X18.jpg",
-      "seconds": 2347.103
+      "seconds": 2347.103,
+      "songs": "songs/X18.cut.json",
+      "song_seconds": 2527.073
     },
     {
       "id": "X19",
@@ -1046,7 +1203,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X19.cut.json",
       "poster": "art/X19.jpg",
-      "seconds": 2348.766
+      "seconds": 2348.766,
+      "songs": "songs/X19.cut.json",
+      "song_seconds": 2529.358
     },
     {
       "id": "X20",
@@ -1059,7 +1218,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X20.cut.json",
       "poster": "art/X20.jpg",
-      "seconds": 11742.365
+      "seconds": 11742.365,
+      "songs": "songs/X20.cut.json",
+      "song_seconds": 11922.132
     },
     {
       "id": "X21",
@@ -1072,7 +1233,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X21.cut.json",
       "poster": "art/X21.jpg",
-      "seconds": 11744.69
+      "seconds": 11744.69,
+      "songs": "songs/X21.cut.json",
+      "song_seconds": 11924.667
     },
     {
       "id": "X22",
@@ -1085,7 +1248,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X22.cut.json",
       "poster": "art/X22.jpg",
-      "seconds": 2355.07
+      "seconds": 2355.07,
+      "songs": "songs/X22.cut.json",
+      "song_seconds": 2534.953
     },
     {
       "id": "X23",
@@ -1098,7 +1263,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X23.cut.json",
       "poster": "art/X23.jpg",
-      "seconds": 5866.496
+      "seconds": 5866.496,
+      "songs": "songs/X23.cut.json",
+      "song_seconds": 6046.294
     },
     {
       "id": "X24",
@@ -1111,7 +1278,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X24.cut.json",
       "poster": "art/X24.jpg",
-      "seconds": 11689.049
+      "seconds": 11689.049,
+      "songs": "songs/X24.cut.json",
+      "song_seconds": 11869.237
     },
     {
       "id": "X25",
@@ -1124,7 +1293,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X25.cut.json",
       "poster": "art/X25.jpg",
-      "seconds": 10499.36
+      "seconds": 10499.36,
+      "songs": "songs/X25.cut.json",
+      "song_seconds": 10679.372
     },
     {
       "id": "X26",
@@ -1137,7 +1308,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X26.cut.json",
       "poster": "art/X26.jpg",
-      "seconds": 5846.052
+      "seconds": 5846.052,
+      "songs": "songs/X26.cut.json",
+      "song_seconds": 6025.687
     },
     {
       "id": "X27",
@@ -1150,7 +1323,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X27.cut.json",
       "poster": "art/X27.jpg",
-      "seconds": 1174.675
+      "seconds": 1174.675,
+      "songs": "songs/X27.cut.json",
+      "song_seconds": 1354.27
     },
     {
       "id": "X28",
@@ -1163,7 +1338,9 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X28.cut.json",
       "poster": "art/X28.jpg",
-      "seconds": 4697.239
+      "seconds": 4697.239,
+      "songs": "songs/X28.cut.json",
+      "song_seconds": 4876.794
     }
   ]
 }

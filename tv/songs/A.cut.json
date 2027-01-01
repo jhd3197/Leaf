@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-a-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut A - A Stop at the Springs - With songs",
+  "series": {
+    "title": "Leaf",
+    "tvdb_id": 78857
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/A.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Leaf, the original edition",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E01. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S03E14": {
+      "duration": 1361.277
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut A - A Stop at the Springs - With songs",
+      "segments": [
+        {
+          "src": "S03E14",
+          "start": 0,
+          "end": 90.595,
+          "desc": "97 · Opening credits",
+          "anchors": {
+            "end": {
+              "a": "a1:oss2JUt6161eVV1Zd2pDUqFJj6iteOcHkZN62MNVQhxjQfGkeNS2pOrDMqxJLxRtlVFusw8as0NoWJo0bat0tF1TXkWXpXJSrS7LKK5ZqxZypdzbZETK23OrOXSxUaakVtYiU1KkqzSk1UxIKYqsJRN0TKiK2yGZVSWm1G1dVlNrFposZtaJRN2I1bu19lK1WqbKyEqtHR6R1VpmNXczIs3K2pmNFzMpI1XI4laZiyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABh+RllleWzNpUua1NaaJtiZiVLRnTsSraaYcQlQk3GitPEp2ijKrTQbZRW7UrZS0VOqlRtYtm0KlqjhnJ0q3S5ZqRWUW5KqVW1hJVaq2vK3dKtxRU6tVq8clUcUcMrVmHlDxaozrq+JFbVJu0y3al0O1aMqqRaKVtXK16llNZslVpZ6RKNGWyTrLtm2W1xUrWFOTO2Zap2A",
+              "v": "v1:UGggcMjAyHhgcFDQkODIQAAAAAAAAAAAAAAAAAAAAAAAABAQEAAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAFGHBwcEBGWAU48HByakZYBRjwcHJgRlgFGPBwcmpGWEU48HByakZYBTjwcHJqRlhFGPBwcmpGWAU48HByakZYRTjwcHJqRlhFOPBwcmpGWEU48HByakZYQ=="
+            }
+          }
+        },
+        {
+          "src": "S03E14",
+          "start": 90.595,
+          "end": 158.747,
+          "desc": "97A · A stop at the hot springs",
+          "anchors": {
+            "start": {
+              "a": "a1:oss2JUt6161eVV1Zd2pDUqFJj6iteOcHkZN62MNVQhxjQfGkeNS2pOrDMqxJLxRtlVFusw8as0NoWJo0bat0tF1TXkWXpXJSrS7LKK5ZqxZypdzbZETK23OrOXSxUaakVtYiU1KkqzSk1UxIKYqsJRN0TKiK2yGZVSWm1G1dVlNrFposZtaJRN2I1bu19lK1WqbKyEqtHR6R1VpmNXczIs3K2pmNFzMpI1XI4laZiyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABh+RllleWzNpUua1NaaJtiZiVLRnTsSraaYcQlQk3GitPEp2ijKrTQbZRW7UrZS0VOqlRtYtm0KlqjhnJ0q3S5ZqRWUW5KqVW1hJVaq2vK3dKtxRU6tVq8clUcUcMrVmHlDxaozrq+JFbVJu0y3al0O1aMqqRaKVtXK16llNZslVpZ6RKNGWyTrLtm2W1xUrWFOTO2Zap2A",
+              "v": "v1:UGggcMjAyHhgcFDQkODIQAAAAAAAAAAAAAAAAAAAAAAAABAQEAAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAABAYGBAAAAAAEBgYEAAAAAAQGBgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAFGHBwcEBGWAU48HByakZYBRjwcHJgRlgFGPBwcmpGWEU48HByakZYBTjwcHJqRlhFGPBwcmpGWAU48HByakZYRTjwcHJqRlhFOPBwcmpGWEU48HByakZYQ=="
+            },
+            "end": {
+              "a": "a1:c8OTRUirrBSs0pOyuatVYqRrVbGdWZW7KnSbCmtoypUlepetDNq0SHrqolQA0c2N344MzdOqvLzbpYM6TZK9U4S4uVrbDWc25MFtnTiRlsZaMSreXDMpoayolldAgdGlqVtHg2BCdZM0VKyT5LSl02uDLKkm4A0tavVbGYnX5FyYihEpFbLQo2OMeJ8ZMxy1uTNjLDVXIja9aTtWU5yqu+YxY11WbJkLFjFNEnOaMq0y0qWqSiml6VameteDHMxxrTq1bjI6dQrGbEnFUEYykoqXaGRtyy50XNiaV1p8ydqNN2katQj0vS6VmON7dSvaZDRqkZQymxFolGe2JoahNxUoYudTcUqHGyNqnXIaUtWy4g0ku2smC42ZhVdLzRJJp8WsjGtv6McwzCVqDNGTavTnatffD5yds1FfUppgo4aVKPImjblWJVGFKg565skSpV5RErdylHCZeGqGuDU2XLrRpxJXpXMqps0EsVM0KXJ6Z2Zp5HTtLmOcmEtA",
+              "v": "v1:mJycmR2ZG56YnJyZHZkbnns3Nx87Nzdeazc3PzM3Nz5rNzc/MzY3vms3Nz82Pre+azc3PzY+t75rNzc/Nj63vus3Nz82Lre+6yc3PzYut77rJz8/Nq63vu8nPz82Lre//yc/PzYupz//Zz8/Ni6nP/9nPz82bic//2d/P3ZuJ39/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnPw=="
+            }
+          }
+        },
+        {
+          "src": "S03E14",
+          "start": 164.711,
+          "end": 1265.853,
+          "desc": "97B · Two debt collectors, a necklace that changed hands and a suitcase with no money in it",
+          "anchors": {
+            "start": {
+              "a": "a1:tP6NEwmmVqHHGSSvQnK1Wex4ydm9w/ETokK4aVKOBGjbtWpFmXOi5+h8kUpd1NEidTvLK8euoK+BWwyRXRrzZX5TMqJs+K5VMkO2Nix2ZO5HTHSkvY+ctKbG0pth5Z31xKVFI6cCvEnOGmXghXFy1WEaw6m6K78+NaB7J7Row0sqarWKamNvU1LWqpamuO1VWNNwmqikypMa8yqouLVSVVk1IraqsmxwbUqji6VtVbdLWsqpY/ctFKVF6ppZbWJl2mSMYdO2yWmOnIQt25mzBVmlEW5OdJWmVGpJbhwK6i2OJlVQ7WpUqtXaRUitrOPZbVlptCzakXFoWpSqe08ulxy6XHEpXVS3RspqhWqKJNWrstXLq1BVU2yqyLionFWadLIpsli1XWWmmzmxVV0xOmStGtM1XKGP5GqpgxSM1VVPbY5FRyrQjKozqqGbFSdVmWcnKbV8HStipTyyRtVLmiltqqctVpqLZkdOyzUpTs2WSk7c4SFGXOGYapqA",
+              "v": "v1:fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9/Jz/+5gYnP38nP/7mBic/fyc//uYGJz9e2ujpQ2Uykl5a6OlDYSKyXlro6cNqYrTcVOzpw+pitJzV5NvD6mYlvbXR04bKZCW9tdHShspkZbm12dKG1sVpua3J0obUxWk4q8m2BtTNS3pri6YOlM1Lemq6pg6UyctySpKkDKyLwnBakqQMrIvScdaSjAyoi5L11hZMHKiblg=="
+            },
+            "end": {
+              "a": "a1:CvXIneZOyNM1Y5xMzIRVxNyVqcjOKS3jmaqFG1M9Q0ZbErpeqpazGrP2YSazxabAb4eq2sZlHZksvMFpXUkcQ0NC2RxPPmJSmLNy5Z85xm7oczU2WM3HEZzts/OCrNGr43mZ2Wqo5dLwBrO6yJjVXWMwM64yTPHElwuRkZNBdJkaJbPJojVhC6UI0s00wnGnW6EjZtTLouWZObVl23IhKTNY7MzSYFnRW1uKvj7stiqYepJPwAAAAAAAAAAAAAAAAAAAAAAAAACZmmi98Fb9qOuxCbLZUm7CoVVSkl0TtoUDViOqhDglndKLuMVS0YadS1SRRx7sMbKoSM6snm0qTqF0VlbNZq69pN1r7H4lmxdOmUjOnUdvmRcSZZ5WVWh8m7lql2hHtqkOQacxUjjG6qJYxsNiduyN5t11TnzldqbN0vUtalKOyknc7sejSlS1x07YlWQJ8vcqeObbnJX12VQq1iRNVo2oKDa20rwkyqlq1FJo7NWB+q7Sak4A",
+              "v": "v1:J29LHZGTg4dnb4sdkJOHh+dPix2ak4eH52+LnZqTh4fnb4udmpOHh8dPi5WTk4eHx0+PnZOTh4dHT4+dk5PHh0dvi5uRk8eHRy+Lm4OTx4dbL4uLg4PHh19nz8vDg8eHX2fPy8ODR5dfZ8/Lw8fHl18vz8vDx0eXXyfPy8PHR5fAgAgAAIDAwMCICAAAAIiYwIgAQEBAiJDAiABAwEDAkMCIwEDAwMCAwIjAQMCAwADAiMBAgICAAMCIwECAgIBAwIjAwICAgADAiODAgICAQMD4+MCAgIAAwPjYwICAgADA+JhAgICAAMD4mEiAgIAAwPAYSACAgADA8BgIAICAAA=="
+            }
+          }
+        },
+        {
+          "src": "S03E14",
+          "start": 1265.853,
+          "end": 1361.26,
+          "desc": "97 · Closing credits",
+          "anchors": {
+            "start": {
+              "a": "a1:CvXIneZOyNM1Y5xMzIRVxNyVqcjOKS3jmaqFG1M9Q0ZbErpeqpazGrP2YSazxabAb4eq2sZlHZksvMFpXUkcQ0NC2RxPPmJSmLNy5Z85xm7oczU2WM3HEZzts/OCrNGr43mZ2Wqo5dLwBrO6yJjVXWMwM64yTPHElwuRkZNBdJkaJbPJojVhC6UI0s00wnGnW6EjZtTLouWZObVl23IhKTNY7MzSYFnRW1uKvj7stiqYepJPwAAAAAAAAAAAAAAAAAAAAAAAAACZmmi98Fb9qOuxCbLZUm7CoVVSkl0TtoUDViOqhDglndKLuMVS0YadS1SRRx7sMbKoSM6snm0qTqF0VlbNZq69pN1r7H4lmxdOmUjOnUdvmRcSZZ5WVWh8m7lql2hHtqkOQacxUjjG6qJYxsNiduyN5t11TnzldqbN0vUtalKOyknc7sejSlS1x07YlWQJ8vcqeObbnJX12VQq1iRNVo2oKDa20rwkyqlq1FJo7NWB+q7Sak4A",
+              "v": "v1:J29LHZGTg4dnb4sdkJOHh+dPix2ak4eH52+LnZqTh4fnb4udmpOHh8dPi5WTk4eHx0+PnZOTh4dHT4+dk5PHh0dvi5uRk8eHRy+Lm4OTx4dbL4uLg4PHh19nz8vDg8eHX2fPy8ODR5dfZ8/Lw8fHl18vz8vDx0eXXyfPy8PHR5fAgAgAAIDAwMCICAAAAIiYwIgAQEBAiJDAiABAwEDAkMCIwEDAwMCAwIjAQMCAwADAiMBAgICAAMCIwECAgIBAwIjAwICAgADAiODAgICAQMD4+MCAgIAAwPjYwICAgADA+JhAgICAAMD4mEiAgIAAwPAYSACAgADA8BgIAICAAA=="
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

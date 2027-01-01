@@ -1,0 +1,201 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x24-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut X24 - Jiraiya’s Scroll I - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X24.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E37. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S20E01": {
+      "duration": 1384.98
+    },
+    "S20E02": {
+      "duration": 1384.617
+    },
+    "S20E03": {
+      "duration": 1384.489
+    },
+    "S20E04": {
+      "duration": 1384.019
+    },
+    "S20E05": {
+      "duration": 1382.356
+    },
+    "S20E06": {
+      "duration": 1384.062
+    },
+    "S20E07": {
+      "duration": 1383.614
+    },
+    "S20E08": {
+      "duration": 1383.892
+    },
+    "S20E09": {
+      "duration": 1383.882
+    },
+    "S20E10": {
+      "duration": 1384.98
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X24 - Jiraiya’s Scroll I - With songs",
+      "segments": [
+        {
+          "src": "S20E01",
+          "start": 0.0,
+          "end": 90.298,
+          "desc": "432 · Opening credits"
+        },
+        {
+          "src": "S20E01",
+          "start": 90.298,
+          "end": 1263.97,
+          "desc": "432 · Main story"
+        },
+        {
+          "src": "S20E02",
+          "start": 0,
+          "end": 86.628,
+          "desc": "433 · Before the opening"
+        },
+        {
+          "src": "S20E02",
+          "start": 175.884,
+          "end": 1263.6,
+          "desc": "433 · Main story"
+        },
+        {
+          "src": "S20E03",
+          "start": 90.34,
+          "end": 1264.01,
+          "desc": "434 · Main story"
+        },
+        {
+          "src": "S20E04",
+          "start": 0,
+          "end": 54.804,
+          "desc": "435 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S20E04",
+          "start": 161.87,
+          "end": 1263.22,
+          "desc": "435 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S20E05",
+          "start": 0,
+          "end": 135.01,
+          "desc": "436 · Before the opening"
+        },
+        {
+          "src": "S20E05",
+          "start": 224.349,
+          "end": 1261.39,
+          "desc": "436 · Main story"
+        },
+        {
+          "src": "S20E06",
+          "start": 0,
+          "end": 191.566,
+          "desc": "437 · Before the opening"
+        },
+        {
+          "src": "S20E06",
+          "start": 280.947,
+          "end": 1263.18,
+          "desc": "437 · Main story"
+        },
+        {
+          "src": "S20E07",
+          "start": 0,
+          "end": 76.326,
+          "desc": "438 · Before the opening"
+        },
+        {
+          "src": "S20E07",
+          "start": 165.791,
+          "end": 1262.76,
+          "desc": "438 · Main story"
+        },
+        {
+          "src": "S20E08",
+          "start": 0,
+          "end": 81.456,
+          "desc": "439 · Before the opening"
+        },
+        {
+          "src": "S20E08",
+          "start": 170.671,
+          "end": 1263.18,
+          "desc": "439 · Main story"
+        },
+        {
+          "src": "S20E09",
+          "start": 0,
+          "end": 25.53,
+          "desc": "440 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S20E09",
+          "start": 56.269,
+          "end": 92.05,
+          "desc": "440 · Before the opening",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S20E09",
+          "start": 181.223,
+          "end": 1263.3,
+          "desc": "440 · Main story"
+        },
+        {
+          "src": "S20E10",
+          "start": 0,
+          "end": 149.024,
+          "desc": "441 · Before the opening"
+        },
+        {
+          "src": "S20E10",
+          "start": 238.363,
+          "end": 1264.05,
+          "desc": "441 · Main story"
+        },
+        {
+          "src": "S20E10",
+          "start": 1264.05,
+          "end": 1353.94,
+          "desc": "441 · Closing credits"
+        }
+      ]
+    }
+  ]
+}
