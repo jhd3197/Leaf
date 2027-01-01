@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s04",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S04 - Tenchi Bridge",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E04. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E04. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S02E01": {
@@ -142,13 +143,19 @@
           "src": "S02E07",
           "start": 426.96,
           "end": 1206.41,
-          "desc": "39 · Main story"
+          "desc": "39 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S02E08",
-          "start": 0,
+          "start": 52.353,
           "end": 160.027,
-          "desc": "40 · Before the opening"
+          "desc": "40 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S02E08",
@@ -166,19 +173,19 @@
           "src": "S02E09",
           "start": 138.005,
           "end": 1207.41,
-          "desc": "41 · Main story"
+          "desc": "41 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S02E10",
-          "start": 0,
-          "end": 55.055,
-          "desc": "42 · Before the opening"
-        },
-        {
-          "src": "S02E10",
-          "start": 145.012,
+          "start": 145.98,
           "end": 1206.07,
-          "desc": "42 · Main story"
+          "desc": "42 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S02E11",

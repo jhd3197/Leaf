@@ -71,7 +71,7 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N04.cut.json",
       "poster": "art/N04.jpg",
-      "seconds": 11748.773
+      "seconds": 11738.93
     },
     {
       "id": "N05",
@@ -84,7 +84,7 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N05.cut.json",
       "poster": "art/N05.jpg",
-      "seconds": 13532.193
+      "seconds": 13443.52
     },
     {
       "id": "N06",
@@ -123,7 +123,7 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N08.cut.json",
       "poster": "art/N08.jpg",
-      "seconds": 13911.99
+      "seconds": 13903.064
     },
     {
       "id": "N09",
@@ -136,7 +136,7 @@
       "tvdb_id": 78857,
       "recipe": "cuts/N09.cut.json",
       "poster": "art/N09.jpg",
-      "seconds": 10440.931
+      "seconds": 10437.427
     },
     {
       "id": "N10",
@@ -240,7 +240,7 @@
       "tvdb_id": 78857,
       "recipe": "cuts/C.cut.json",
       "poster": "art/C.jpg",
-      "seconds": 6974.425
+      "seconds": 6961.495
     },
     {
       "id": "D",
@@ -383,7 +383,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S01.cut.json",
       "poster": "art/S01.jpg",
-      "seconds": 8931.799
+      "seconds": 8768.435
     },
     {
       "id": "S02",
@@ -396,7 +396,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S02.cut.json",
       "poster": "art/S02.jpg",
-      "seconds": 11162.28
+      "seconds": 11076.962
     },
     {
       "id": "S03",
@@ -409,7 +409,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S03.cut.json",
       "poster": "art/S03.jpg",
-      "seconds": 15633.083
+      "seconds": 15449.966
     },
     {
       "id": "S04",
@@ -422,7 +422,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S04.cut.json",
       "poster": "art/S04.jpg",
-      "seconds": 13401.068
+      "seconds": 13292.692
     },
     {
       "id": "S05",
@@ -435,7 +435,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S05.cut.json",
       "poster": "art/S05.jpg",
-      "seconds": 13463.43
+      "seconds": 13447.414
     },
     {
       "id": "S06",
@@ -448,7 +448,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S06.cut.json",
       "poster": "art/S06.jpg",
-      "seconds": 12464.998
+      "seconds": 12437.161
     },
     {
       "id": "S07",
@@ -461,7 +461,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S07.cut.json",
       "poster": "art/S07.jpg",
-      "seconds": 7878.619
+      "seconds": 7842.952
     },
     {
       "id": "S08",
@@ -487,7 +487,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S09.cut.json",
       "poster": "art/S09.jpg",
-      "seconds": 6883.754
+      "seconds": 6814.806
     },
     {
       "id": "S10",
@@ -513,7 +513,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S11.cut.json",
       "poster": "art/S11.jpg",
-      "seconds": 11538.142
+      "seconds": 11247.259
     },
     {
       "id": "S12",
@@ -539,7 +539,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S13.cut.json",
       "poster": "art/S13.jpg",
-      "seconds": 12515.687
+      "seconds": 12408.917
     },
     {
       "id": "S14",
@@ -552,7 +552,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S14.cut.json",
       "poster": "art/S14.jpg",
-      "seconds": 10598.213
+      "seconds": 10541.24
     },
     {
       "id": "S15",
@@ -565,7 +565,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S15.cut.json",
       "poster": "art/S15.jpg",
-      "seconds": 12827.36
+      "seconds": 12812.428
     },
     {
       "id": "S16",
@@ -617,7 +617,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S19.cut.json",
       "poster": "art/S19.jpg",
-      "seconds": 11760.671
+      "seconds": 11721.632
     },
     {
       "id": "S20",
@@ -630,7 +630,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S20.cut.json",
       "poster": "art/S20.jpg",
-      "seconds": 10575.095
+      "seconds": 10561.581
     },
     {
       "id": "S21",
@@ -643,7 +643,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S21.cut.json",
       "poster": "art/S21.jpg",
-      "seconds": 8227.848
+      "seconds": 8207.661
     },
     {
       "id": "S22",
@@ -669,7 +669,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S23.cut.json",
       "poster": "art/S23.jpg",
-      "seconds": 13992.933
+      "seconds": 13920.183
     },
     {
       "id": "S24",
@@ -695,7 +695,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S25.cut.json",
       "poster": "art/S25.jpg",
-      "seconds": 10571.575
+      "seconds": 10560.063
     },
     {
       "id": "S26",
@@ -708,7 +708,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S26.cut.json",
       "poster": "art/S26.jpg",
-      "seconds": 7970.798
+      "seconds": 7861.438
     },
     {
       "id": "S27",
@@ -721,7 +721,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S27.cut.json",
       "poster": "art/S27.jpg",
-      "seconds": 12916.563
+      "seconds": 12702.932
     },
     {
       "id": "S28",
@@ -734,7 +734,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S28.cut.json",
       "poster": "art/S28.jpg",
-      "seconds": 14346.437
+      "seconds": 14262.937
     },
     {
       "id": "S29",
@@ -786,7 +786,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/S32.cut.json",
       "poster": "art/S32.jpg",
-      "seconds": 11737.641
+      "seconds": 11727.631
     },
     {
       "id": "S33",
@@ -812,7 +812,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X01.cut.json",
       "poster": "art/X01.jpg",
-      "seconds": 7818.088
+      "seconds": 7793.296
     },
     {
       "id": "X02",
@@ -864,7 +864,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X05.cut.json",
       "poster": "art/X05.jpg",
-      "seconds": 9243.177
+      "seconds": 9193.418
     },
     {
       "id": "X06",
@@ -942,7 +942,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X11.cut.json",
       "poster": "art/X11.jpg",
-      "seconds": 4699.53
+      "seconds": 4669.25
     },
     {
       "id": "X12",
@@ -968,7 +968,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X13.cut.json",
       "poster": "art/X13.jpg",
-      "seconds": 10572.679
+      "seconds": 10549.156
     },
     {
       "id": "X14",
@@ -981,7 +981,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X14.cut.json",
       "poster": "art/X14.jpg",
-      "seconds": 7470.206
+      "seconds": 7467.87
     },
     {
       "id": "X15",
@@ -1111,7 +1111,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X24.cut.json",
       "poster": "art/X24.jpg",
-      "seconds": 11737.556
+      "seconds": 11689.049
     },
     {
       "id": "X25",
@@ -1124,7 +1124,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X25.cut.json",
       "poster": "art/X25.jpg",
-      "seconds": 10567.428
+      "seconds": 10499.36
     },
     {
       "id": "X26",
@@ -1137,7 +1137,7 @@
       "tvdb_id": 79824,
       "recipe": "cuts/X26.cut.json",
       "poster": "art/X26.jpg",
-      "seconds": 5866.615
+      "seconds": 5846.052
     },
     {
       "id": "X27",

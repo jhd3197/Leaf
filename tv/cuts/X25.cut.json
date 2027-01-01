@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x25",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut X25 - Jiraiya’s Scroll II",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E38. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E38. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S20E11": {
@@ -66,20 +67,20 @@
         {
           "src": "S20E12",
           "start": 165.29,
-          "end": 1264.14,
-          "desc": "443 · Main story"
-        },
-        {
-          "src": "S20E13",
-          "start": 0,
-          "end": 29.029,
-          "desc": "444 · Before the opening"
+          "end": 1262.138,
+          "desc": "443 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S20E13",
           "start": 118.66,
           "end": 1264.47,
-          "desc": "444 · Main story"
+          "desc": "444 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S20E14",
@@ -121,19 +122,19 @@
           "src": "S20E18",
           "start": 242.576,
           "end": 1264.3,
-          "desc": "449 · Main story"
-        },
-        {
-          "src": "S20E19",
-          "start": 0,
-          "end": 37.037,
-          "desc": "450 · Before the opening"
+          "desc": "449 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S20E19",
           "start": 126.793,
           "end": 1264.85,
-          "desc": "450 · Main story"
+          "desc": "450 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         }
       ]
     }

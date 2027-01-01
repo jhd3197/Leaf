@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x01",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut X01 - The Twelve Guardians",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E14. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E14. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S03E04": {
@@ -72,14 +73,20 @@
         {
           "src": "S03E06",
           "start": 276.009,
-          "end": 1207.41,
-          "desc": "59 · Main story"
+          "end": 1200.098,
+          "desc": "59 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S03E07",
-          "start": 0,
+          "start": 17.48,
           "end": 192.993,
-          "desc": "60 · Before the opening"
+          "desc": "60 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S03E07",

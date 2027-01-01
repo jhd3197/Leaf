@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x26",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut X26 - The Two Sons",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E39. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E39. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S22E06": {
@@ -72,14 +73,20 @@
         {
           "src": "S22E09",
           "start": 180.055,
-          "end": 1264.68,
-          "desc": "467 · Main story"
+          "end": 1245.121,
+          "desc": "467 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E10",
-          "start": 0,
+          "start": 1.004,
           "end": 127.002,
-          "desc": "468 · Before the opening"
+          "desc": "468 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E10",

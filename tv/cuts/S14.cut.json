@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s14",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S14 - The Five Kage Summit",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E14. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E14. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S10E01": {
@@ -60,14 +61,20 @@
         {
           "src": "S10E01",
           "start": 202.494,
-          "end": 1267.27,
-          "desc": "197 · Main story"
+          "end": 1265.975,
+          "desc": "197 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S10E02",
-          "start": 0,
+          "start": 55.678,
           "end": 224.891,
-          "desc": "198 · Before the opening"
+          "desc": "198 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S10E02",

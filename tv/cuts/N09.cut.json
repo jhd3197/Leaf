@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n09",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut N09 - The Two Visitors",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E09. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E09. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S02E46": {
@@ -86,17 +87,20 @@
         {
           "src": "S02E47",
           "start": 139.644,
+          "end": 539.629,
+          "desc": "82A · An invitation to go on a research trip. How to fight without looking the other man in the eye",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E47",
+          "start": 543.133,
           "end": 1265.644,
           "desc": "82A · An invitation to go on a research trip. How to fight without looking the other man in the eye",
-          "anchors": {
-            "start": {
-              "a": "a1:eVz4jo2KuDGVCxrUc27qRxc9z8qG+GUlbtWLmkZNKjxNY9vsibbSbVMJrLS6ZU5ots1LmNVuRuPWdG3Hzy0adSxwbm5qqUIWpzk2jM5eVV1VJTuXLS5GRS5ap2stVVF1pkyWp42S2UrKuXbVrLFNFRrQs1KlHCEmbTM0lUrUSbNbCKlQ5NK7aTM0o5tRjKnHS2JROTTWqaNW7cltzI3asgo3SSkiXlom5lXWtNsrKaM3ImbFl2tVWZVCVotfGDKLFq6yJOVerd62a6dLM1RbRN3VHzlxmyK0Y6WgKomueVllEPjzK0XE4/J86rzVKdj6ZLomaWVpsk3ZOTcOdpZqbS7IHRJTVLSkVKamMrs8qulvb6w1VF0nmVF0cWdGrEyzTZ1SjVripcZM0sqqqY2k/WTalPTVhYlJ0tz0lSxzKdtS1LbWtK9NM1iWpQhycSk7e3TMuLOONlJ/MmpsyTwzWcKrk7rzL1Vjdpj1UbEUM+KqYiSN6ZlNCTU1zdVA",
-              "v": "v1:4eDpzO50OTPh4OnM7nQ5M+Hg6czudDkz4eDpzO50OTPh4OnM7nQ5M+Hg6czudDkz4eDpzO50OTPh4OnM7nQ5M+Hg6czudDkz4eDpzO50OTPh4OnM7nQ5M+Hg6czudDkz4eDpzO50OTPh4OnM7nQ5M+Hg6czudDkz4eDpzO50OTMAAgICAgICAh8eHj4+fn72Pz5+fn7+/vZ/fn7+/v7+/n9+fv7+/v7+fX5+/v7+/vZ9f37+/v7+9n13dvb3//76ezt6/vbq6u5/Pn7+9u7Ozn9+fv7+/r6+f35+/v5+fv5/fn7+/v7+/n9+fv7+/v7+AAAAAAAAAAAAAAAQEBAAAA=="
-            },
-            "end": {
-              "a": "a1:ZFMdSpRkrFLVlIiUzM2+bVaEmWqVzJ1bky0tSranSsqRiMrqi9U1bpDUiSndNetKq1UrjNtTKlWY0UIuEUSyw1agjdqMgdlztJkk9NWpKlRZ8SbTKBWrO1fOqapeb1YsrUhWrxlSkM2WNIVypUWWpNxZuzVpOZeYZFKarbLJqRldJlFu1StktLOp5GGrBluQUW5ZanRjU6KVVFTqPSi5Yyx5UvKGWAAAAAAAAAAAAAnfluqzMrWtVMXVK06VKTJU6KriZla1ZXSUpWqi22SrY1Jk7WbVLpquVmKsfnYrU1hcVdc1pqIjlrNcioqjEyRTS6y6i9TxebNYztbpVZzVq1FpTMQlnInDKFK5W8zWzUXYK4ySmaylLc1iXVFKlWlasulu0tKcFIyNtSRajSNO3aNaphkrNolWcDMPK2SSRmlSomU10tWlduNTNRbtiqSqdTmqk3KozK2sV7mZSxI1lcabDJRVipqzKeUFFli2phs51d9oxrXHJEURUq6A",
-              "v": "v1:ZnJzcVFhaBhmc3NxUWFsGGZyc3FRYWgYZnJzcVFhaDhmcnNzUXBoOEZyc3NRcmgoRnJzc1FyaChGcnNzUXJoKEZyc3NRYmgoRnJzc1FiaChGcnNzUWJoKEZyc3NRYmgoRnJzc1FiaChGcnNzUXJoKEZSc3NRYGgoAgIwEUAgIAAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAAYODg4GBgIABg4ODgYGAgAGDg4OBgYCAQ4OhguBgoCA=="
-            }
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

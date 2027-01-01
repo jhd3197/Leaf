@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s09",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S09 - The Hunt",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E09. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E09. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S06E09": {
@@ -69,20 +70,30 @@
         {
           "src": "S06E11",
           "start": 0,
-          "end": 34.034,
-          "desc": "123 · Before the opening"
+          "end": 27.945,
+          "desc": "123 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S06E11",
-          "start": 123.991,
-          "end": 1266.4,
-          "desc": "123 · Main story"
+          "start": 134.922,
+          "end": 1262.67,
+          "desc": "123 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S06E12",
-          "start": 0,
+          "start": 48.198,
           "end": 148.015,
-          "desc": "124 · Before the opening"
+          "desc": "124 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S06E12",

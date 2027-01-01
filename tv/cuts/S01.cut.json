@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s01",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S01 - Homecoming",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E01. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E01. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S01E01": {
@@ -57,14 +58,20 @@
         {
           "src": "S01E01",
           "start": 602.001,
-          "end": 1206.41,
-          "desc": "1 · Main story"
+          "end": 1199.574,
+          "desc": "1 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S01E02",
-          "start": 0,
+          "start": 30.535,
           "end": 119.052,
-          "desc": "2 · Before the opening"
+          "desc": "2 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S01E02",
@@ -75,26 +82,49 @@
         {
           "src": "S01E03",
           "start": 0,
-          "end": 130.997,
-          "desc": "3 · Before the opening"
+          "end": 116.26,
+          "desc": "3 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S01E03",
-          "start": 221.021,
+          "start": 221.065,
+          "end": 732.61,
+          "desc": "3 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E03",
+          "start": 750.028,
           "end": 1206.41,
-          "desc": "3 · Main story"
+          "desc": "3 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S01E04",
           "start": 0,
           "end": 170.037,
-          "desc": "4 · Before the opening"
+          "desc": "4 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S01E04",
-          "start": 259.993,
+          "start": 325.492,
           "end": 1207.41,
-          "desc": "4 · Main story"
+          "desc": "4 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S01E05",
@@ -111,14 +141,20 @@
         {
           "src": "S01E06",
           "start": 0,
-          "end": 191.992,
-          "desc": "6 · Before the opening"
+          "end": 175.578,
+          "desc": "6 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S01E06",
-          "start": 282.015,
+          "start": 293.896,
           "end": 1205.07,
-          "desc": "6 · Main story"
+          "desc": "6 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S01E07",
