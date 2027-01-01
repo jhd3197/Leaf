@@ -1,35 +1,37 @@
-# Leaf: a guide for AI agents
+# Leaf Cut guide for agents
 
-## What this is
+[FansCut](https://github.com/jhd3197/FansCut) reads the viewer's own episode files and builds a new film from a JSON timeline. This repository supplies recipes, artwork and notes. Keep the viewer's source files intact. Don't look for episodes online or help to download them. Scene guides contain spoilers. Ask before discussing story details.
 
-- **For the TV edition**, start with [the TV guide](tv/README.md) and [episode map](tv/episodes.json). Each of the 88 films has a separate draft recipe. Read paths relative to `tv/`. Match the chosen source series by TVDB number 78857 or 79824. Follow `main` or `full` in numerical order and omit zero positions. Import a selected recipe from `tv/cuts/` in step 1 below. The episode map itself is an index. See [the edit notes](tv/edits.md) for changed and shared scenes.
-- **For the original edition**, follow the guide below. The root `fanscut.json` still opens the original first volume.
+## Identify the edition
 
-- **Leaf is a cut made with FansCut.** The [watch order](README.md#watch-order) covers all 220 episodes. For the main story, use I–V. For every episode, use I–IV with Sides A–H in the order shown there. Skip V on that route because C and H include its scenes. II–V and A–H are drafts.
-- **There is no video here.** [`fanscut.json`](fanscut.json) is a list of times: which episode, from which second to
-  which second. [FansCut](https://github.com/jhd3197/FansCut) builds the movie from the person's own files, and only reads them.
-- All scene guides contain spoilers. Ask before discussing them.
+- **TV edition** covers both series. Start with the [TV guide](tv/README.md) and [episode map](tv/episodes.json). Each of the 88 films has its own JSON. Use this edition for a Leaf Cut TV slot, season, special or playlist.
+- **Original edition** covers the first series in long volumes. [Volume I](fanscut.json) is the Community entry. Use the [main table](README.md#main-volumes) or [side table](README.md#optional-side-stories) for another volume. The [original watch order](README.md#watch-order) uses I–V for the main story, or I–IV and Sides A–H for all 220 episodes. Leave V out of the longer route because C and H include its ending. II–V and the side stories are drafts.
 
-## Helping somebody watch it
+Names can overlap. For example, the TV film *The Hidden Leaf* uses five episodes and the original Volume I uses 19. Resolve the edition and ID before importing.
 
-Use only the episodes for the selected volume as files, and FansCut 0.1.18 or newer. The show is number 78857 on TVDB and
-[46260 on TMDB](https://www.themoviedb.org/tv/46260/season/1). Don't look for the episodes online, and don't help to download them.
+## Match a TV film
 
-The app's own [guide for agents](https://github.com/jhd3197/FansCut/blob/main/AGENTS.md) has the steps for installing it and
-showing it the files. Then:
+1. Find the row in `episodes` by `code` (such as `S02E05`) or `id` (`S05`). Resolve `recipe` and `poster` relative to `tv/`. Import the selected recipe file. The map is an index.
+2. Match the source show by `tvdb_id`. First series **78857** (TMDB **46260**) supplies Season 1 and specials A–M. Second series **79824** supplies Season 2 and specials X01–X28. Both series start at episode 1. Use the recipe's aired `sources` keys to check the library. Use the TV slot only for the finished film.
+3. For a playlist, sort the positive `main` or `full` positions numerically and omit zero. Main Story has 47 films including NE. Full Journey has 87 and omits NE because TV specials C, D and M include those scenes. Both playlists can reference the same files. The [full order](tv/README.md#full-viewing-order) includes the optional pause for Special A.
 
-1. Look up the chosen **Recipe** in the [main table](README.md#main-volumes) or [side table](README.md#optional-side-stories). Send just that JSON file to `POST /api/series/KEY/timelines`. `KEY` is the show's key in `GET /api/library/series`.
-2. `GET /api/timelines/ID` has `missing`, the episodes FansCut didn't find. It has to be empty.
-3. Ask which language they want. FansCut takes the first sound track, often the Japanese one. For English, send
-   `{"render": {"language": "eng"}}` to `PUT /api/settings`. This counts for the next cuts too, so say so.
-   On the cut's page it is the **Sound** menu.
-4. If their files are another release than the author's, `POST /api/timelines/ID/sync` finds the cut points in them.
-5. `GET /api/timelines/ID/estimate` says how long the build takes and how big it gets. Ask before you start it.
+## Import and review
+
+Follow the [FansCut agent guide](https://github.com/jhd3197/FansCut/blob/main/AGENTS.md). Use FansCut 0.1.18 or newer for the original volumes. Version 0.1.23 or newer includes the pre-Plex review.
+
+1. Find the source series key with `GET /api/library/series`. Send one timeline JSON to `POST /api/series/KEY/timelines`. In the app, open the source show and choose **Cuts → Open a cut file**.
+2. Check `missing` in `GET /api/timelines/ID`. Resolve missing required files before building. A fresh import creates a new timeline. Leave existing custom edits intact.
+3. Confirm the audio language. We timed the edits in English. FansCut can default to the first track. The **Sound** choice can affect future builds. If the viewer chooses English, the equivalent API setting is `{"render":{"language":"eng"}}` via `PUT /api/settings`.
+4. If editions differ, use `POST /api/timelines/ID/sync` and inspect uncertain boundaries. Changed scenes and chapter cuts can lack fingerprints. Compare both picture and sound with the viewer's files.
+5. Check `GET /api/timelines/ID/estimate` and get permission before building or adding anything to Plex. Each TV recipe creates one film. For a show, build outside watched folders, review the output, then follow the [Plex layout](tv/README.md#plex). The automatic movie option and the TV library are separate destinations.
+
+## Update an existing TV edition
+
+The [34 revised recipes](README.md#tv-update) use `0.1.1-draft`. The other 54 remain on `0.1.0-draft`. Check the version of the individual recipe before rebuilding. The [replay edit](tv/edits.md#replay-edit) records 62 changes. S06 and S13 intentionally advance picture without moving the audio cut. Review visible and audible transitions separately.
 
 ## Changing the cut
 
-- A scene is an entry in `parts[0].segments`, with a code in `desc` that is also in the linked outline. Change both. V uses an E before the scene letter to distinguish its shorter ending from C and H.
-- A cut point is about 2 ms before the first frame of a shot, and never inside a word of the English sound.
-- After you move a cut point, its `anchors` are wrong. Make them again, or take them out.
-- No video, sound, pictures, subtitles or quoted dialogue from the show in this repository.
-- The show's name isn't written here, only its number.
+- A scene is an entry in `parts[0].segments`. For the original edition, keep the code in `desc` and the linked outline in sync. Volume V uses an E before the scene letter to distinguish its shorter ending from C and H.
+- A shot cut typically falls about 2 ms before the first frame. Keep English speech intact. Regenerate or remove stale `anchors` whenever a boundary moves.
+- For TV changes, update the affected recipes, runtimes in `tv/episodes.json`, [film guide](tv/README.md) and [edit notes](tv/edits.md). Check route order, shared episode ranges and the 4 h 30 min limit.
+- Keep video, sound, frames, subtitles and quoted dialogue from the shows out of this repository. Refer to the source series by number.

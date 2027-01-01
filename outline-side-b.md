@@ -1,6 +1,6 @@
 # Leaf Side B · The Shrine Race (draft)
 
-[Recipe](cuts/shrine-race.cut.json) · [Watch order and all volumes](README.md)
+[Recipe](cuts/shrine-race.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E02](tv/cuts/B.cut.json)
 
 **Spoilers ahead.** Three pupils try to catch their teacher without his mask. Their next job is to escort a runner on a race between two shrines.
 

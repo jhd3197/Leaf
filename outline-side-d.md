@@ -1,6 +1,6 @@
 # Leaf Side D · The White Warrior (draft)
 
-[Recipe](cuts/white-warrior.cut.json) · [Watch order and all volumes](README.md)
+[Recipe](cuts/white-warrior.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E05](tv/cuts/E.cut.json) · [S00E06](tv/cuts/F.cut.json)
 
 **Spoilers ahead.** A curry shop stands on the way to the mines. Later, a traveler in white armor haunts the Land of Birds.
 
