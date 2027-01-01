@@ -1,0 +1,133 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s24-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S24 - Behind the Mask - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S24.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E24. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S15E21": {
+      "duration": 1384.404
+    },
+    "S15E22": {
+      "duration": 1385.108
+    },
+    "S15E23": {
+      "duration": 1384.318
+    },
+    "S15E24": {
+      "duration": 1384.83
+    },
+    "S15E25": {
+      "duration": 1383.934
+    },
+    "S15E26": {
+      "duration": 1384.851
+    },
+    "S15E27": {
+      "duration": 1384.574
+    },
+    "S15E28": {
+      "duration": 1383.742
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S24 - Behind the Mask - With songs",
+      "segments": [
+        {
+          "src": "S15E21",
+          "start": 0.0,
+          "end": 89.672,
+          "desc": "341 · Opening credits"
+        },
+        {
+          "src": "S15E21",
+          "start": 89.672,
+          "end": 1263.85,
+          "desc": "341 · Main story"
+        },
+        {
+          "src": "S15E22",
+          "start": 0,
+          "end": 129.003,
+          "desc": "342 · Before the opening"
+        },
+        {
+          "src": "S15E22",
+          "start": 218.552,
+          "end": 1264.6,
+          "desc": "342 · Main story"
+        },
+        {
+          "src": "S15E23",
+          "start": 0,
+          "end": 273.023,
+          "desc": "343 · Before the opening"
+        },
+        {
+          "src": "S15E23",
+          "start": 361.57,
+          "end": 1263.72,
+          "desc": "343 · Main story"
+        },
+        {
+          "src": "S15E24",
+          "start": 0,
+          "end": 71.029,
+          "desc": "344 · Before the opening"
+        },
+        {
+          "src": "S15E24",
+          "start": 159.618,
+          "end": 1264.26,
+          "desc": "344 · Main story"
+        },
+        {
+          "src": "S15E25",
+          "start": 89.631,
+          "end": 1263.35,
+          "desc": "345 · Main story"
+        },
+        {
+          "src": "S15E26",
+          "start": 89.297,
+          "end": 1264.26,
+          "desc": "346 · Main story"
+        },
+        {
+          "src": "S15E27",
+          "start": 89.381,
+          "end": 1264.05,
+          "desc": "347 · Main story"
+        },
+        {
+          "src": "S15E28",
+          "start": 89.422,
+          "end": 1263.14,
+          "desc": "348 · Main story"
+        },
+        {
+          "src": "S15E28",
+          "start": 1263.14,
+          "end": 1352.68,
+          "desc": "348 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

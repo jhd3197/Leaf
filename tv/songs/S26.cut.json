@@ -1,0 +1,143 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s26-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S26 - Team Seven - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S26.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E26. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S17E10": {
+      "duration": 1386.579
+    },
+    "S17E11": {
+      "duration": 1384.658
+    },
+    "S17E12": {
+      "duration": 1385.342
+    },
+    "S17E13": {
+      "duration": 1384.658
+    },
+    "S17E14": {
+      "duration": 1386.091
+    },
+    "S19E03": {
+      "duration": 1385.235
+    },
+    "S19E04": {
+      "duration": 1385.577
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S26 - Team Seven - With songs",
+      "segments": [
+        {
+          "src": "S17E10",
+          "start": 0,
+          "end": 28.028,
+          "desc": "371 · Before the opening"
+        },
+        {
+          "src": "S17E10",
+          "start": 28.028,
+          "end": 118.035,
+          "desc": "371 · Opening credits"
+        },
+        {
+          "src": "S17E10",
+          "start": 118.035,
+          "end": 1256.006,
+          "desc": "371 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E11",
+          "start": 125.961,
+          "end": 1263.68,
+          "desc": "372 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S17E12",
+          "start": 0,
+          "end": 66.107,
+          "desc": "373 · Before the opening"
+        },
+        {
+          "src": "S17E12",
+          "start": 156.281,
+          "end": 1264.35,
+          "desc": "373 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E13",
+          "start": 153.445,
+          "end": 1263.89,
+          "desc": "374 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S17E14",
+          "start": 0,
+          "end": 120.078,
+          "desc": "375 · Before the opening"
+        },
+        {
+          "src": "S17E14",
+          "start": 209.418,
+          "end": 351.724,
+          "desc": "375 · On the battlefield"
+        },
+        {
+          "src": "S19E03",
+          "start": 90.507,
+          "end": 1264.26,
+          "desc": "416 · Memories of the team"
+        },
+        {
+          "src": "S19E04",
+          "start": 90.507,
+          "end": 1014.053,
+          "desc": "417 · The rescue"
+        },
+        {
+          "src": "S17E14",
+          "start": 351.724,
+          "end": 1265.14,
+          "desc": "375 · The duel"
+        },
+        {
+          "src": "S17E14",
+          "start": 1265.14,
+          "end": 1355.06,
+          "desc": "375 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

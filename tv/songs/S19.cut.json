@@ -1,0 +1,207 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s19-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S19 - The First Front - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S19.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E19. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S13E01": {
+      "duration": 1390.305
+    },
+    "S13E02": {
+      "duration": 1390.847
+    },
+    "S13E03": {
+      "duration": 1391.03
+    },
+    "S13E04": {
+      "duration": 1390.889
+    },
+    "S13E05": {
+      "duration": 1390.764
+    },
+    "S13E06": {
+      "duration": 1390.74
+    },
+    "S13E07": {
+      "duration": 1391.514
+    },
+    "S13E08": {
+      "duration": 1386.408
+    },
+    "S13E09": {
+      "duration": 1386.238
+    },
+    "S13E10": {
+      "duration": 1386.153
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S19 - The First Front - With songs",
+      "segments": [
+        {
+          "src": "S13E01",
+          "start": 0,
+          "end": 130.005,
+          "desc": "261 · Before the opening"
+        },
+        {
+          "src": "S13E01",
+          "start": 130.005,
+          "end": 220.011,
+          "desc": "261 · Opening credits"
+        },
+        {
+          "src": "S13E01",
+          "start": 220.011,
+          "end": 1265.68,
+          "desc": "261 · Main story"
+        },
+        {
+          "src": "S13E02",
+          "start": 0,
+          "end": 142.059,
+          "desc": "262 · Before the opening"
+        },
+        {
+          "src": "S13E02",
+          "start": 232.065,
+          "end": 1266.22,
+          "desc": "262 · Main story"
+        },
+        {
+          "src": "S13E03",
+          "start": 0,
+          "end": 93.093,
+          "desc": "263 · Before the opening"
+        },
+        {
+          "src": "S13E03",
+          "start": 183.016,
+          "end": 1266.52,
+          "desc": "263 · Main story"
+        },
+        {
+          "src": "S13E04",
+          "start": 0,
+          "end": 169.169,
+          "desc": "264 · Before the opening"
+        },
+        {
+          "src": "S13E04",
+          "start": 259.134,
+          "end": 1266.31,
+          "desc": "264 · Main story"
+        },
+        {
+          "src": "S13E05",
+          "start": 0,
+          "end": 174.174,
+          "desc": "265 · Before the opening"
+        },
+        {
+          "src": "S13E05",
+          "start": 264.139,
+          "end": 1266.1,
+          "desc": "265 · Main story"
+        },
+        {
+          "src": "S13E06",
+          "start": 0,
+          "end": 240.157,
+          "desc": "266 · Before the opening"
+        },
+        {
+          "src": "S13E06",
+          "start": 330.121,
+          "end": 1266.1,
+          "desc": "266 · Main story"
+        },
+        {
+          "src": "S13E07",
+          "start": 0,
+          "end": 46.088,
+          "desc": "267 · Before the opening"
+        },
+        {
+          "src": "S13E07",
+          "start": 136.094,
+          "end": 1266.93,
+          "desc": "267 · Main story"
+        },
+        {
+          "src": "S13E08",
+          "start": 0,
+          "end": 301.092,
+          "desc": "268 · Before the opening"
+        },
+        {
+          "src": "S13E08",
+          "start": 391.057,
+          "end": 1265.39,
+          "desc": "268 · Main story"
+        },
+        {
+          "src": "S13E09",
+          "start": 0,
+          "end": 9.427,
+          "desc": "269 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S13E09",
+          "start": 48.466,
+          "end": 263.054,
+          "desc": "269 · Before the opening",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S13E09",
+          "start": 353.061,
+          "end": 1265.51,
+          "desc": "269 · Main story"
+        },
+        {
+          "src": "S13E10",
+          "start": 0,
+          "end": 139.348,
+          "desc": "270 · Before the opening"
+        },
+        {
+          "src": "S13E10",
+          "start": 229.02,
+          "end": 1265.39,
+          "desc": "270 · Main story"
+        },
+        {
+          "src": "S13E10",
+          "start": 1265.39,
+          "end": 1355.1,
+          "desc": "270 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

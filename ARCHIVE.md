@@ -11,10 +11,7 @@ This archive keeps the original watch order, scene guides and Community imports 
   <a href="#ii--the-chunin-trials"><img src="assets/volume-2.jpg" width="24%" alt="Volume II · The Chunin Trials"></a>
 </p>
 
-<p align="center">
-  <a href="https://fanscut.com/community/jhd3197/leaf/"><img src="https://fanscut.com/badge/open-in-fanscut.svg" width="196" height="40" alt="Open the original volumes in FansCut"></a><br>
-  <sub>The Community link opens Volume I. Find the other original cuts under <strong>More from</strong>.</sub>
-</p>
+**Already added a long volume?** Open it from **My cuts**. The [TV picker](tv/README.md#build-one-film) in Community keeps those imports separate.
 
 ## Watch order
 
@@ -93,10 +90,8 @@ This volume builds as one long movie. The five stretches below can help you plan
 
 Use your own files of the [first series](https://thetvdb.com/?tab=series&id=78857). Check the space estimate before starting. For scale, our builds used about 7.5 GB for Volume I and 27 GB for Volume II.
 
-[Open the Community listing](https://fanscut.com/community/jhd3197/leaf/) or paste `https://github.com/jhd3197/Leaf` into **Community**. Volume I remains the entry point. Find the other twelve cuts under **More from**.
+In FansCut 0.1.24 and newer the Community link opens the TV edition. For a long cut, download [Volume I](fanscut.json) or another recipe from the tables above. On the source show's page, choose **Cuts → Open a cut file**. Check the episode list and audio language, then preview the joins. The cuts were timed in English.
 
-**Already imported these volumes?** Moving this guide into the archive left every recipe unchanged. You can skip a Community update for this documentation change. No rebuild is needed.
-
-You can also download a recipe from the tables above and open it under **Cuts → Open a cut file** on the source show's page. Check the episode list and audio language, then preview the joins. The cuts were timed in English.
+Older versions still open Volume I in Community. Its **More from** list has the other twelve cuts. The TV picker leaves the archived scene timings unchanged, so existing builds need no update.
 
 [Report a problem](https://github.com/jhd3197/Leaf/issues) with the long volume or side letter, the scene code, timestamp and audio language. The Volume II cover was illustrated with AI assistance. [License and credits](README.md#fair-play).

@@ -1,0 +1,210 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s06-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S06 - The Two Kings - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S06.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E06. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S04E01": {
+      "duration": 1388.414
+    },
+    "S04E02": {
+      "duration": 1387.412
+    },
+    "S04E03": {
+      "duration": 1389.374
+    },
+    "S04E04": {
+      "duration": 1397.812
+    },
+    "S04E05": {
+      "duration": 1388.511
+    },
+    "S04E06": {
+      "duration": 1389.721
+    },
+    "S04E07": {
+      "duration": 1389.374
+    },
+    "S04E08": {
+      "duration": 1397.854
+    },
+    "S04E09": {
+      "duration": 1389.417
+    },
+    "S04E10": {
+      "duration": 1388.414
+    },
+    "S04E11": {
+      "duration": 1391.056
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S06 - The Two Kings - With songs",
+      "segments": [
+        {
+          "src": "S04E01",
+          "start": 0,
+          "end": 223.023,
+          "desc": "72 · Before the opening"
+        },
+        {
+          "src": "S04E01",
+          "start": 223.023,
+          "end": 312.979,
+          "desc": "72 · Opening credits"
+        },
+        {
+          "src": "S04E01",
+          "start": 312.979,
+          "end": 1206.41,
+          "desc": "72 · Main story"
+        },
+        {
+          "src": "S04E02",
+          "start": 0,
+          "end": 178.045,
+          "desc": "73 · Before the opening"
+        },
+        {
+          "src": "S04E02",
+          "start": 268.068,
+          "end": 1205.14,
+          "desc": "73 · Main story"
+        },
+        {
+          "src": "S04E03",
+          "start": 0,
+          "end": 81.014,
+          "desc": "74 · Before the opening"
+        },
+        {
+          "src": "S04E03",
+          "start": 171.038,
+          "end": 1207.41,
+          "desc": "74 · Main story"
+        },
+        {
+          "src": "S04E04",
+          "start": 0,
+          "end": 79.012,
+          "desc": "75 · Before the opening"
+        },
+        {
+          "src": "S04E04",
+          "start": 169.036,
+          "end": 1207.41,
+          "desc": "75 · Main story"
+        },
+        {
+          "src": "S04E05",
+          "start": 0,
+          "end": 314.981,
+          "desc": "76 · Before the opening"
+        },
+        {
+          "src": "S04E05",
+          "start": 405.005,
+          "end": 1206.0,
+          "desc": "76 · Main story"
+        },
+        {
+          "src": "S04E06",
+          "start": 0,
+          "end": 360.026,
+          "desc": "77 · Before the opening"
+        },
+        {
+          "src": "S04E06",
+          "start": 449.983,
+          "end": 1207.41,
+          "desc": "77 · Main story"
+        },
+        {
+          "src": "S04E07",
+          "start": 0,
+          "end": 82.882,
+          "desc": "78 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S04E07",
+          "start": 200.743,
+          "end": 1207.41,
+          "desc": "78 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          },
+          "l_cut": 0.134
+        },
+        {
+          "src": "S04E08",
+          "start": 0,
+          "end": 192.993,
+          "desc": "79 · Before the opening"
+        },
+        {
+          "src": "S04E08",
+          "start": 283.016,
+          "end": 1267.4,
+          "desc": "79 · Main story"
+        },
+        {
+          "src": "S04E09",
+          "start": 0,
+          "end": 112.045,
+          "desc": "80 · Before the opening"
+        },
+        {
+          "src": "S04E09",
+          "start": 202.002,
+          "end": 1266.93,
+          "desc": "80 · Main story"
+        },
+        {
+          "src": "S04E10",
+          "start": 90.023,
+          "end": 1206.07,
+          "desc": "81 · Main story"
+        },
+        {
+          "src": "S04E11",
+          "start": 0,
+          "end": 36.036,
+          "desc": "82 · Before the opening"
+        },
+        {
+          "src": "S04E11",
+          "start": 125.993,
+          "end": 1267.4,
+          "desc": "82 · Main story"
+        },
+        {
+          "src": "S04E11",
+          "start": 1267.4,
+          "end": 1358.42,
+          "desc": "82 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

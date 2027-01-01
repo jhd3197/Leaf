@@ -1,0 +1,136 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s17-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S17 - The Island - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S17.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E17. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S12E01": {
+      "duration": 1389.971
+    },
+    "S12E02": {
+      "duration": 1389.095
+    },
+    "S12E03": {
+      "duration": 1389.428
+    },
+    "S12E04": {
+      "duration": 1389.512
+    },
+    "S12E05": {
+      "duration": 1389.428
+    },
+    "S12E06": {
+      "duration": 1390.035
+    },
+    "S12E07": {
+      "duration": 1389.095
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S17 - The Island - With songs",
+      "segments": [
+        {
+          "src": "S12E01",
+          "start": 0,
+          "end": 164.164,
+          "desc": "243 · Before the opening"
+        },
+        {
+          "src": "S12E01",
+          "start": 164.164,
+          "end": 254.171,
+          "desc": "243 · Opening credits"
+        },
+        {
+          "src": "S12E01",
+          "start": 254.171,
+          "end": 1265.26,
+          "desc": "243 · Main story"
+        },
+        {
+          "src": "S12E02",
+          "start": 0,
+          "end": 217.092,
+          "desc": "244 · Before the opening"
+        },
+        {
+          "src": "S12E02",
+          "start": 307.098,
+          "end": 1264.68,
+          "desc": "244 · Main story"
+        },
+        {
+          "src": "S12E03",
+          "start": 0,
+          "end": 150.192,
+          "desc": "245 · Before the opening"
+        },
+        {
+          "src": "S12E03",
+          "start": 240.198,
+          "end": 1264.89,
+          "desc": "245 · Main story"
+        },
+        {
+          "src": "S12E04",
+          "start": 0,
+          "end": 188.021,
+          "desc": "246 · Before the opening"
+        },
+        {
+          "src": "S12E04",
+          "start": 278.069,
+          "end": 1264.81,
+          "desc": "246 · Main story"
+        },
+        {
+          "src": "S12E05",
+          "start": 0,
+          "end": 377.002,
+          "desc": "247 · Before the opening"
+        },
+        {
+          "src": "S12E05",
+          "start": 467.008,
+          "end": 1265.06,
+          "desc": "247 · Main story"
+        },
+        {
+          "src": "S12E06",
+          "start": 90.173,
+          "end": 1265.22,
+          "desc": "248 · Main story"
+        },
+        {
+          "src": "S12E07",
+          "start": 90.048,
+          "end": 1264.6,
+          "desc": "249 · Main story"
+        },
+        {
+          "src": "S12E07",
+          "start": 1264.6,
+          "end": 1354.39,
+          "desc": "249 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

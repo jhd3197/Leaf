@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x27-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X27 - A Special Mission - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X27.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E40. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S22E11": {
+      "duration": 1384.937
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X27 - A Special Mission - With songs",
+      "segments": [
+        {
+          "src": "S22E11",
+          "start": 0,
+          "end": 64.022,
+          "desc": "469 · Before the opening"
+        },
+        {
+          "src": "S22E11",
+          "start": 64.022,
+          "end": 153.987,
+          "desc": "469 · Opening credits"
+        },
+        {
+          "src": "S22E11",
+          "start": 153.987,
+          "end": 1264.64,
+          "desc": "469 · Main story"
+        },
+        {
+          "src": "S22E11",
+          "start": 1264.64,
+          "end": 1354.27,
+          "desc": "469 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

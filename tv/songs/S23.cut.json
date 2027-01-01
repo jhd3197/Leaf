@@ -1,0 +1,212 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s23-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S23 - Brothers in Arms - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S23.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E23. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S15E02": {
+      "duration": 1385.662
+    },
+    "S15E03": {
+      "duration": 1384.36
+    },
+    "S15E11": {
+      "duration": 1386.665
+    },
+    "S15E12": {
+      "duration": 1386.324
+    },
+    "S15E13": {
+      "duration": 1382.825
+    },
+    "S15E14": {
+      "duration": 1385.406
+    },
+    "S15E15": {
+      "duration": 1384.702
+    },
+    "S15E16": {
+      "duration": 1385.896
+    },
+    "S15E17": {
+      "duration": 1382.825
+    },
+    "S15E18": {
+      "duration": 1384.36
+    },
+    "S15E19": {
+      "duration": 1384.531
+    },
+    "S15E20": {
+      "duration": 1384.66
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S23 - Brothers in Arms - With songs",
+      "segments": [
+        {
+          "src": "S15E02",
+          "start": 0,
+          "end": 121.997,
+          "desc": "322 · Before the opening"
+        },
+        {
+          "src": "S15E02",
+          "start": 121.997,
+          "end": 212.003,
+          "desc": "322 · Opening credits"
+        },
+        {
+          "src": "S15E02",
+          "start": 212.003,
+          "end": 1260.51,
+          "desc": "322 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S15E03",
+          "start": 38.124,
+          "end": 166.041,
+          "desc": "323 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S15E03",
+          "start": 256.005,
+          "end": 1233.689,
+          "desc": "323 · The five leaders"
+        },
+        {
+          "src": "S15E11",
+          "start": 0,
+          "end": 61.061,
+          "desc": "331 · Before the opening"
+        },
+        {
+          "src": "S15E11",
+          "start": 151.026,
+          "end": 1265.68,
+          "desc": "331 · Main story"
+        },
+        {
+          "src": "S15E12",
+          "start": 0,
+          "end": 157.032,
+          "desc": "332 · Before the opening"
+        },
+        {
+          "src": "S15E12",
+          "start": 246.997,
+          "end": 1265.35,
+          "desc": "332 · Main story"
+        },
+        {
+          "src": "S15E13",
+          "start": 161.411,
+          "end": 1262.34,
+          "desc": "333 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S15E14",
+          "start": 120.423,
+          "end": 1265.18,
+          "desc": "334 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S15E15",
+          "start": 0,
+          "end": 203.995,
+          "desc": "335 · Before the opening"
+        },
+        {
+          "src": "S15E15",
+          "start": 294.002,
+          "end": 1264.18,
+          "desc": "335 · Main story"
+        },
+        {
+          "src": "S15E16",
+          "start": 91.008,
+          "end": 1265.6,
+          "desc": "336 · Main story"
+        },
+        {
+          "src": "S15E17",
+          "start": 0,
+          "end": 308.975,
+          "desc": "337 · Before the opening"
+        },
+        {
+          "src": "S15E17",
+          "start": 397.814,
+          "end": 1262.18,
+          "desc": "337 · Main story"
+        },
+        {
+          "src": "S15E18",
+          "start": 0,
+          "end": 173.048,
+          "desc": "338 · Before the opening"
+        },
+        {
+          "src": "S15E18",
+          "start": 261.636,
+          "end": 1263.8,
+          "desc": "338 · Main story"
+        },
+        {
+          "src": "S15E19",
+          "start": 0,
+          "end": 161.036,
+          "desc": "339 · Before the opening"
+        },
+        {
+          "src": "S15E19",
+          "start": 249.541,
+          "end": 1264.1,
+          "desc": "339 · Main story"
+        },
+        {
+          "src": "S15E20",
+          "start": 89.631,
+          "end": 1264.01,
+          "desc": "340 · Main story"
+        },
+        {
+          "src": "S15E20",
+          "start": 1264.01,
+          "end": 1353.64,
+          "desc": "340 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

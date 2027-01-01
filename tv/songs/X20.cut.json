@@ -1,0 +1,151 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x20-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X20 - The New Chunin Exams - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X20.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E33. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S18E01": {
+      "duration": 1385.747
+    },
+    "S18E02": {
+      "duration": 1384.787
+    },
+    "S18E03": {
+      "duration": 1384.617
+    },
+    "S18E04": {
+      "duration": 1385.533
+    },
+    "S18E05": {
+      "duration": 1385.705
+    },
+    "S18E06": {
+      "duration": 1385.235
+    },
+    "S18E07": {
+      "duration": 1386.11
+    },
+    "S18E08": {
+      "duration": 1384.745
+    },
+    "S18E09": {
+      "duration": 1385.812
+    },
+    "S18E10": {
+      "duration": 1385.94
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X20 - The New Chunin Exams - With songs",
+      "segments": [
+        {
+          "src": "S18E01",
+          "start": 0,
+          "end": 235.026,
+          "desc": "394 · Before the opening"
+        },
+        {
+          "src": "S18E01",
+          "start": 235.026,
+          "end": 325.033,
+          "desc": "394 · Opening credits"
+        },
+        {
+          "src": "S18E01",
+          "start": 325.033,
+          "end": 1265.06,
+          "desc": "394 · Main story"
+        },
+        {
+          "src": "S18E02",
+          "start": 0,
+          "end": 71.571,
+          "desc": "395 · Before the opening"
+        },
+        {
+          "src": "S18E02",
+          "start": 161.578,
+          "end": 1264.1,
+          "desc": "395 · Main story"
+        },
+        {
+          "src": "S18E03",
+          "start": 90.632,
+          "end": 1263.89,
+          "desc": "396 · Main story"
+        },
+        {
+          "src": "S18E04",
+          "start": 90.632,
+          "end": 1264.76,
+          "desc": "397 · Main story"
+        },
+        {
+          "src": "S18E05",
+          "start": 90.632,
+          "end": 1264.97,
+          "desc": "398 · Main story"
+        },
+        {
+          "src": "S18E06",
+          "start": 90.632,
+          "end": 1264.47,
+          "desc": "399 · Main story"
+        },
+        {
+          "src": "S18E07",
+          "start": 90.632,
+          "end": 1265.35,
+          "desc": "400 · Main story"
+        },
+        {
+          "src": "S18E08",
+          "start": 90.632,
+          "end": 1263.97,
+          "desc": "401 · Main story"
+        },
+        {
+          "src": "S18E09",
+          "start": 90.674,
+          "end": 1265.06,
+          "desc": "402 · Main story"
+        },
+        {
+          "src": "S18E10",
+          "start": 0,
+          "end": 165.04,
+          "desc": "403 · Before the opening"
+        },
+        {
+          "src": "S18E10",
+          "start": 255.005,
+          "end": 1265.18,
+          "desc": "403 · Main story"
+        },
+        {
+          "src": "S18E10",
+          "start": 1265.18,
+          "end": 1354.94,
+          "desc": "403 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

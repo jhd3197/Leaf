@@ -1,0 +1,130 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s33-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S33 - A Perfect Day - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S33.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E33. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S22E36": {
+      "duration": 1385.149
+    },
+    "S22E37": {
+      "duration": 1384.894
+    },
+    "S22E38": {
+      "duration": 1387.966
+    },
+    "S22E39": {
+      "duration": 1385.149
+    },
+    "S22E40": {
+      "duration": 1384.574
+    },
+    "S22E41": {
+      "duration": 1385.278
+    },
+    "S22E42": {
+      "duration": 1365.331
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S33 - A Perfect Day - With songs",
+      "segments": [
+        {
+          "src": "S22E36",
+          "start": 0,
+          "end": 144.019,
+          "desc": "494 · Before the opening"
+        },
+        {
+          "src": "S22E36",
+          "start": 144.019,
+          "end": 234.025,
+          "desc": "494 · Opening credits"
+        },
+        {
+          "src": "S22E36",
+          "start": 234.025,
+          "end": 1264.64,
+          "desc": "494 · Main story"
+        },
+        {
+          "src": "S22E37",
+          "start": 90.966,
+          "end": 1264.35,
+          "desc": "495 · Main story"
+        },
+        {
+          "src": "S22E38",
+          "start": 0,
+          "end": 42.042,
+          "desc": "496 · Before the opening"
+        },
+        {
+          "src": "S22E38",
+          "start": 132.007,
+          "end": 1267.39,
+          "desc": "496 · Main story"
+        },
+        {
+          "src": "S22E39",
+          "start": 0,
+          "end": 16.015,
+          "desc": "497 · Before the opening"
+        },
+        {
+          "src": "S22E39",
+          "start": 106.023,
+          "end": 1264.64,
+          "desc": "497 · Main story"
+        },
+        {
+          "src": "S22E40",
+          "start": 0,
+          "end": 157.032,
+          "desc": "498 · Before the opening"
+        },
+        {
+          "src": "S22E40",
+          "start": 246.997,
+          "end": 1264.01,
+          "desc": "498 · Main story"
+        },
+        {
+          "src": "S22E41",
+          "start": 91.008,
+          "end": 1264.76,
+          "desc": "499 · Main story"
+        },
+        {
+          "src": "S22E42",
+          "start": 0,
+          "end": 100.017,
+          "desc": "500 · Before the opening"
+        },
+        {
+          "src": "S22E42",
+          "start": 189.981,
+          "end": 1365.331,
+          "desc": "500 · The final day and closing credits"
+        }
+      ]
+    }
+  ]
+}

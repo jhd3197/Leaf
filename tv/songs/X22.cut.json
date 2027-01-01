@@ -1,0 +1,67 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x22-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X22 - The Next Rival - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X22.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E35. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S19E09": {
+      "duration": 1390.91
+    },
+    "S19E10": {
+      "duration": 1386.968
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X22 - The Next Rival - With songs",
+      "segments": [
+        {
+          "src": "S19E09",
+          "start": 0,
+          "end": 100.058,
+          "desc": "422 · Before the opening"
+        },
+        {
+          "src": "S19E09",
+          "start": 100.058,
+          "end": 189.981,
+          "desc": "422 · Opening credits"
+        },
+        {
+          "src": "S19E09",
+          "start": 189.981,
+          "end": 1268.98,
+          "desc": "422 · Main story"
+        },
+        {
+          "src": "S19E10",
+          "start": 90.007,
+          "end": 1266.02,
+          "desc": "423 · Main story"
+        },
+        {
+          "src": "S19E10",
+          "start": 1266.02,
+          "end": 1355.98,
+          "desc": "423 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

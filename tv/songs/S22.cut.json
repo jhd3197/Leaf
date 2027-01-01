@@ -1,0 +1,154 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s22-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S22 - The Masked Man - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S22.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E22. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S15E01": {
+      "duration": 1386.238
+    },
+    "S15E03": {
+      "duration": 1384.36
+    },
+    "S15E04": {
+      "duration": 1385.705
+    },
+    "S15E05": {
+      "duration": 1386.068
+    },
+    "S15E06": {
+      "duration": 1385.449
+    },
+    "S15E07": {
+      "duration": 1385.982
+    },
+    "S15E08": {
+      "duration": 1386.452
+    },
+    "S15E09": {
+      "duration": 1385.278
+    },
+    "S15E10": {
+      "duration": 1386.196
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S22 - The Masked Man - With songs",
+      "segments": [
+        {
+          "src": "S15E01",
+          "start": 0,
+          "end": 213.004,
+          "desc": "321 · Before the opening"
+        },
+        {
+          "src": "S15E01",
+          "start": 213.004,
+          "end": 302.969,
+          "desc": "321 · Opening credits"
+        },
+        {
+          "src": "S15E01",
+          "start": 302.969,
+          "end": 1265.31,
+          "desc": "321 · Main story"
+        },
+        {
+          "src": "S15E03",
+          "start": 1233.689,
+          "end": 1263.43,
+          "desc": "323 · The masked opponent"
+        },
+        {
+          "src": "S15E04",
+          "start": 180.595,
+          "end": 1264.77,
+          "desc": "324 · After the clash"
+        },
+        {
+          "src": "S15E05",
+          "start": 0,
+          "end": 346.012,
+          "desc": "325 · Before the opening"
+        },
+        {
+          "src": "S15E05",
+          "start": 435.977,
+          "end": 1265.1,
+          "desc": "325 · Main story"
+        },
+        {
+          "src": "S15E06",
+          "start": 0,
+          "end": 117.034,
+          "desc": "326 · Before the opening"
+        },
+        {
+          "src": "S15E06",
+          "start": 207.04,
+          "end": 1264.55,
+          "desc": "326 · Main story"
+        },
+        {
+          "src": "S15E07",
+          "start": 0,
+          "end": 159.034,
+          "desc": "327 · Before the opening"
+        },
+        {
+          "src": "S15E07",
+          "start": 248.957,
+          "end": 1265.01,
+          "desc": "327 · Main story"
+        },
+        {
+          "src": "S15E08",
+          "start": 91.007,
+          "end": 1265.47,
+          "desc": "328 · Main story"
+        },
+        {
+          "src": "S15E09",
+          "start": 91.007,
+          "end": 1264.3,
+          "desc": "329 · Main story"
+        },
+        {
+          "src": "S15E10",
+          "start": 0,
+          "end": 134.009,
+          "desc": "330 · Before the opening"
+        },
+        {
+          "src": "S15E10",
+          "start": 224.015,
+          "end": 1265.31,
+          "desc": "330 · Main story"
+        },
+        {
+          "src": "S15E10",
+          "start": 1265.31,
+          "end": 1355.19,
+          "desc": "330 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

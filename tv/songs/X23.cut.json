@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x23-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X23 - Other Lives - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X23.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E36. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S19E14": {
+      "duration": 1383.742
+    },
+    "S19E15": {
+      "duration": 1384.851
+    },
+    "S19E16": {
+      "duration": 1382.697
+    },
+    "S19E17": {
+      "duration": 1382.825
+    },
+    "S19E18": {
+      "duration": 1383.23
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X23 - Other Lives - With songs",
+      "segments": [
+        {
+          "src": "S19E14",
+          "start": 0.0,
+          "end": 90.048,
+          "desc": "427 · Opening credits"
+        },
+        {
+          "src": "S19E14",
+          "start": 90.048,
+          "end": 1263.18,
+          "desc": "427 · Main story"
+        },
+        {
+          "src": "S19E15",
+          "start": 90.59,
+          "end": 1264.6,
+          "desc": "428 · Main story"
+        },
+        {
+          "src": "S19E16",
+          "start": 0,
+          "end": 32.866,
+          "desc": "429 · Before the opening"
+        },
+        {
+          "src": "S19E16",
+          "start": 121.872,
+          "end": 1262.14,
+          "desc": "429 · Main story"
+        },
+        {
+          "src": "S19E17",
+          "start": 90.09,
+          "end": 1262.51,
+          "desc": "430 · Main story"
+        },
+        {
+          "src": "S19E18",
+          "start": 0,
+          "end": 58.558,
+          "desc": "431 · Before the opening"
+        },
+        {
+          "src": "S19E18",
+          "start": 147.648,
+          "end": 1262.89,
+          "desc": "431 · Main story"
+        },
+        {
+          "src": "S19E18",
+          "start": 1262.89,
+          "end": 1352.64,
+          "desc": "431 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

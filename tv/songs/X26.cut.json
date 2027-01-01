@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x26-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut X26 - The Two Sons - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X26.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E39. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S22E06": {
+      "duration": 1382.782
+    },
+    "S22E07": {
+      "duration": 1384.02
+    },
+    "S22E08": {
+      "duration": 1383.572
+    },
+    "S22E09": {
+      "duration": 1385.364
+    },
+    "S22E10": {
+      "duration": 1385.364
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X26 - The Two Sons - With songs",
+      "segments": [
+        {
+          "src": "S22E06",
+          "start": 0,
+          "end": 118.66,
+          "desc": "464 · Before the opening"
+        },
+        {
+          "src": "S22E06",
+          "start": 118.66,
+          "end": 208.625,
+          "desc": "464 · Opening credits"
+        },
+        {
+          "src": "S22E06",
+          "start": 208.625,
+          "end": 1262.09,
+          "desc": "464 · Main story"
+        },
+        {
+          "src": "S22E07",
+          "start": 90.59,
+          "end": 1263.39,
+          "desc": "465 · Main story"
+        },
+        {
+          "src": "S22E08",
+          "start": 90.507,
+          "end": 1262.89,
+          "desc": "466 · Main story"
+        },
+        {
+          "src": "S22E09",
+          "start": 0,
+          "end": 90.048,
+          "desc": "467 · Before the opening"
+        },
+        {
+          "src": "S22E09",
+          "start": 180.055,
+          "end": 1245.121,
+          "desc": "467 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S22E10",
+          "start": 1.004,
+          "end": 127.002,
+          "desc": "468 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S22E10",
+          "start": 217.008,
+          "end": 1264.64,
+          "desc": "468 · Main story"
+        },
+        {
+          "src": "S22E10",
+          "start": 1264.64,
+          "end": 1354.31,
+          "desc": "468 · Closing credits"
+        }
+      ]
+    }
+  ]
+}
