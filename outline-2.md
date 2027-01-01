@@ -1,6 +1,6 @@
 # Leaf II · The Chunin Trials (draft)
 
-[Volume II recipe](cuts/chunin-trials.cut.json) · [Cover](assets/volume-2.jpg) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E03](tv/cuts/N03.cut.json) · [S01E04](tv/cuts/N04.cut.json) · [S01E05](tv/cuts/N05.cut.json) · [S01E06](tv/cuts/N06.cut.json) · [S01E07](tv/cuts/N07.cut.json) · [S01E08](tv/cuts/N08.cut.json)
+[Volume II recipe](cuts/chunin-trials.cut.json) · [Cover](assets/volume-2.jpg) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E03](tv/cuts/N03.cut.json) · [S01E04](tv/cuts/N04.cut.json) · [S01E05](tv/cuts/N05.cut.json) · [S01E06](tv/cuts/N06.cut.json) · [S01E07](tv/cuts/N07.cut.json) · [S01E08](tv/cuts/N08.cut.json)
 
 What stays, what goes, and why. It gives away the whole story.
 

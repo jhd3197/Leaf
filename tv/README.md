@@ -1,6 +1,6 @@
 # Leaf Cut · TV edition
 
-[Choose a route](#choose-a-route) · [Build one film](#build-one-film) · [Update](#updating-an-older-build) · [Plex](#plex) · [Full viewing order](#full-viewing-order) · [Original volumes](../README.md#original-edition)
+[Choose a route](#choose-a-route) · [Build one film](#build-one-film) · [Update](#updating-an-older-build) · [Plex](#plex) · [Full viewing order](#full-viewing-order) · [Leaf Cut](../README.md)
 
 <p align="center">
   <a href="#season-1"><img src="art/N01.jpg" width="29%" alt="Season 1 · The Hidden Leaf"></a>
@@ -27,7 +27,7 @@ Each Leaf Cut episode plays as a single film. You can build just one. **[The Hid
 ## Build one film
 
 1. **Add the source files.** Use the table below to pick the series in [FansCut](https://fanscut.com/install/). If you use folders, give each series its own folder under **Settings → All → Sources**.
-2. **Save one recipe.** Open the link under **Recipe** and download the raw `.json` file. For S01E01, use [N01.cut.json](cuts/N01.cut.json). The [episode map](episodes.json) is a directory of recipes. The Community listing opens the [original volumes](../README.md#original-edition).
+2. **Save one recipe.** Open the link under **Recipe** and download the raw `.json` file. For S01E01, use [N01.cut.json](cuts/N01.cut.json). The [episode map](episodes.json) is a directory of recipes. For these films, use the individual JSON links. The Community listing opens an older set of long cuts.
 3. **Import it on the source show's page.** Scroll to **Cuts → Open a cut file** and select the JSON. FansCut opens the timeline in the editor. The separate **Cut file** menu handles a different kind of file.
 4. **Check the match.** Choose **Build** and confirm that no required episodes are missing. The tables count each series from episode 1. The recipes use aired season and episode numbers, so episode 215 of the second series appears as `S10E19`. Use **Match them to my files** to check timing. Preview any uncertain joins, especially chapter cuts and revised boundaries that lack fingerprints.
 5. **Check the estimate and build.** On the Build screen, select **Keep the file**. For the season layout below, clear **Add it to Plex when it’s done** if shown, then select **Start build**. Review the result before placing it in your TV library.

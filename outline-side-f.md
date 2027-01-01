@@ -1,6 +1,6 @@
 # Leaf Side F · The Village on Alert (draft)
 
-[Recipe](cuts/village-on-alert.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E09](tv/cuts/I.cut.json) · [S00E10](tv/cuts/J.cut.json)
+[Recipe](cuts/village-on-alert.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E09](tv/cuts/I.cut.json) · [S00E10](tv/cuts/J.cut.json)
 
 **Spoilers ahead.** An escort job and a series of traps bring the teams together. The countdown of earlier fights in 202 is left out. Its closing interview plays as a short extra at the end.
 

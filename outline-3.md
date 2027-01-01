@@ -1,6 +1,6 @@
 # Leaf III · The Fifth Seat (draft)
 
-[Recipe](cuts/fifth-seat.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E09](tv/cuts/N09.cut.json) · [S01E10](tv/cuts/N10.cut.json)
+[Recipe](cuts/fifth-seat.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E09](tv/cuts/N09.cut.json) · [S01E10](tv/cuts/N10.cut.json)
 
 **Spoilers ahead.** The search takes the two travelers from a roadside inn to the gambling houses. The journey home skips the stop at the hot springs, which has its own cut in Side A.
 

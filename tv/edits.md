@@ -1,8 +1,8 @@
 # TV edition edit notes
 
-[Film guide](README.md) · [Episode map](episodes.json) · [Revised timestamps](#replay-edit) · [Original volumes](../README.md#watch-order)
+[Film guide](README.md) · [Episode map](episodes.json) · [Revised timestamps](#replay-edit)
 
-**Spoilers ahead.** These notes describe how the TV films use the source episodes. The original long volumes keep their own timings. For a scene code such as `46A`, use the scene guide linked from the [original tables](../README.md#main-volumes).
+**Spoilers ahead.** These notes describe how the TV films use the source episodes. The original long volumes keep their own timings. For a scene code such as `46A`, use the scene guide linked from the [archived volume tables](../ARCHIVE.md#main-volumes).
 
 ## First series · TVDB 78857
 

@@ -1,6 +1,6 @@
 # Leaf I, scene by scene
 
-[Recipe](fanscut.json) · [Cover](assets/poster.jpg) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E01](tv/cuts/N01.cut.json) · [S01E02](tv/cuts/N02.cut.json)
+[Recipe](fanscut.json) · [Cover](assets/poster.jpg) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E01](tv/cuts/N01.cut.json) · [S01E02](tv/cuts/N02.cut.json)
 
 What stays, what goes, and why. It gives away the whole story.
 

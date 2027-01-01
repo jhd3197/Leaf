@@ -1,6 +1,6 @@
 # Leaf Side A · A Stop at the Springs (draft)
 
-[Recipe](cuts/hot-springs.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E01](tv/cuts/A.cut.json)
+[Recipe](cuts/hot-springs.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E01](tv/cuts/A.cut.json)
 
 **Spoilers ahead.** A short detour on the way home. It fits between episodes 96 and 98 of Volume III, or works on its own after III.
 
