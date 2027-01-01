@@ -2,10 +2,10 @@
 
 [FansCut](https://github.com/jhd3197/FansCut) reads the viewer's own episode files and builds a new film from a JSON timeline. This repository supplies recipes, artwork and notes. Keep the viewer's source files intact. Don't look for episodes online or help to download them. Scene guides contain spoilers. Ask before discussing story details.
 
-## Identify the edition
+## Start with the TV edition
 
 - **TV edition** covers both series. Start with the [TV guide](tv/README.md) and [episode map](tv/episodes.json). Each of the 88 films has its own JSON. Use this edition for a Leaf Cut TV slot, season, special or playlist.
-- **Original edition** covers the first series in long volumes. [Volume I](fanscut.json) is the Community entry. Use the [main table](README.md#main-volumes) or [side table](README.md#optional-side-stories) for another volume. The [original watch order](README.md#watch-order) uses I–V for the main story, or I–IV and Sides A–H for all 220 episodes. Leave V out of the longer route because C and H include its ending. II–V and the side stories are drafts.
+- **Archived long cuts** cover the first series only. Use the [archive](ARCHIVE.md) for an existing Community import or a request for a long volume. [Volume I](fanscut.json) is the Community entry. Use the [main table](ARCHIVE.md#main-volumes) or [side table](ARCHIVE.md#optional-side-stories) for another volume. The [original watch order](ARCHIVE.md#watch-order) uses I–V for the main story, or I–IV and Sides A–H for all 220 episodes. Leave V out of the longer route because C and H include its ending. II–V and the side stories are drafts.
 
 Names can overlap. For example, the TV film *The Hidden Leaf* uses five episodes and the original Volume I uses 19. Resolve the edition and ID before importing.
 
@@ -17,7 +17,7 @@ Names can overlap. For example, the TV film *The Hidden Leaf* uses five episodes
 
 ## Import and review
 
-Follow the [FansCut agent guide](https://github.com/jhd3197/FansCut/blob/main/AGENTS.md). Use FansCut 0.1.18 or newer for the original volumes. Version 0.1.23 or newer includes the pre-Plex review.
+Follow the [FansCut agent guide](https://github.com/jhd3197/FansCut/blob/main/AGENTS.md). Use FansCut 0.1.18 or newer for the archived volumes. Version 0.1.23 or newer includes the pre-Plex review.
 
 1. Find the source series key with `GET /api/library/series`. Send one timeline JSON to `POST /api/series/KEY/timelines`. In the app, open the source show and choose **Cuts → Open a cut file**.
 2. Check `missing` in `GET /api/timelines/ID`. Resolve missing required files before building. A fresh import creates a new timeline. Leave existing custom edits intact.
@@ -31,7 +31,7 @@ The [34 revised recipes](README.md#tv-update) use `0.1.1-draft`. The other 54 re
 
 ## Changing the cut
 
-- A scene is an entry in `parts[0].segments`. For the original edition, keep the code in `desc` and the linked outline in sync. Volume V uses an E before the scene letter to distinguish its shorter ending from C and H.
+- A scene is an entry in `parts[0].segments`. For the archived long cuts, keep the code in `desc` and the linked outline in sync. Volume V uses an E before the scene letter to distinguish its shorter ending from C and H.
 - A shot cut typically falls about 2 ms before the first frame. Keep English speech intact. Regenerate or remove stale `anchors` whenever a boundary moves.
 - For TV changes, update the affected recipes, runtimes in `tv/episodes.json`, [film guide](tv/README.md) and [edit notes](tv/edits.md). Check route order, shared episode ranges and the 4 h 30 min limit.
 - Keep video, sound, frames, subtitles and quoted dialogue from the shows out of this repository. Refer to the source series by number.

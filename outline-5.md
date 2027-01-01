@@ -1,6 +1,6 @@
 # Leaf V · The Road Ahead (draft)
 
-[Recipe](cuts/road-ahead.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E14](tv/cuts/NE.cut.json)
+[Recipe](cuts/road-ahead.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E14](tv/cuts/NE.cut.json)
 
 **Spoilers ahead.** This is the short ending after IV. It joins the end of 141, the start of 142 and two scenes from 220. Skip V if you watch Sides C and H, which already include these scenes.
 

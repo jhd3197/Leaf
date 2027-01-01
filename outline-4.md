@@ -1,6 +1,6 @@
 # Leaf IV · A Promise to Keep (draft)
 
-[Recipe](cuts/a-promise-to-keep.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E11](tv/cuts/N11.cut.json) · [S01E12](tv/cuts/N12.cut.json) · [S01E13](tv/cuts/N13.cut.json)
+[Recipe](cuts/a-promise-to-keep.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#season-1) · [S01E11](tv/cuts/N11.cut.json) · [S01E12](tv/cuts/N12.cut.json) · [S01E13](tv/cuts/N13.cut.json)
 
 **Spoilers ahead.** A challenge on the hospital roof leads to a night on the road. The film stays with the pursuit until the team is back home.
 

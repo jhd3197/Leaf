@@ -1,6 +1,6 @@
 # Leaf Side H · An Old Debt (draft)
 
-[Recipe](cuts/an-old-debt.cut.json) · [Original volumes](README.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E13](tv/cuts/M.cut.json)
+[Recipe](cuts/an-old-debt.cut.json) · [Long cuts archive](ARCHIVE.md#watch-order) · [TV edition](tv/README.md#specials) · [S00E13](tv/cuts/M.cut.json)
 
 **Spoilers ahead.** The village returns a favor to its allies in the sand. This film includes the farewell in episode 220 and closes the longer route.
 
