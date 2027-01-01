@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n04",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut N04 - The Forest of Death",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E04. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E04. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S01E27": {
@@ -267,18 +268,21 @@
         {
           "src": "S02E01",
           "start": 454.994,
-          "end": 1265.012,
+          "end": 642.031,
           "desc": "36B · Two scrolls. What Kabuto really is",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:jVVKnFI824zIpZTKt1ZlodBsjukk0yiWyXiWTVUTJLVarNJPDokZsW1JkWeiylMi7aNLSWsUU5I1Vi5atOmYVRJqajr3pDyUVqKzVysdY4a17Ri51LFTMGrtqouVwuswtTpU1WJKmWYbte2mKWYjG0p22QYz90rmcnTtJczMoybJrs6uS1tanXZE2e0ZzMJRxpZc5rYZLMnquOJijWM2ZkRZUU3qyGoXI3GckmrJVRJVSlljDy5Yd3rJs2SvttFmyjtVqTZPUtVifLKkt0oqsoxuTox5yYD2FiNKDIdVZVysVzcS6SnDPMqSRoZRlY57USvxnrNmrP0mdqqWPDEzNA5+525sxLdympujGvJwJW0qQa0fWtQ1jqplSakQk0abkW1Ua8HRGTHLiaozLOQNEjNZw1XBiXXHp4dyg8snTkoi5WPGSvDK5YRmfGLzxlc2bcnMTix2SpqnKmqVNcxKxXWVenMUrWqqSKLZtFZxHCrTK001XbZGCzxynVKA",
-              "v": "v1:fN7a2tjY0vZ83tra2NjS9nza2trY2NL2fNra2tjY0vZ83tra2NjS9nze2trY2NL2fN7a2tjY0vZ82tra2NjS9nza2trY2NL2fN7a2tjY0vZ83tra2NjS9nza2trY2NL2fNra2tjY0vZ83tra2NjS9nze2trY2NL2fN7a2tjY0vY2NjZWZmTE1DY2NlZmZMTUNjY2VmZkxNQ2NjZWZmTE1DY2NlZmZMTUNjY2VmZkxNQ2NjZWZkTE1DY2NlZmZMTUNjY2VmZkxNQ2NjZWZmTE1DY2NlZmZMTUNjY2VkZExNQ2NjZWRkTE1OxkbWmji8PG7ORtaaOjw8bJ5GxpoqLCxg=="
-            },
-            "end": {
-              "a": "a1:MrpSxa71R50kUzSWNvlScas3eqqtljSydqsxVL0WTWkrAo1Sm5JJtrlTNf9Ktdkrz0TYEy7iqDpzmcZoVovizpy8ctTihqSdI+XdCyRFaaVUi9FtnRleqFGIMXUzHYy8kZKrnSUKM9rVahV5bNHOiqiSqRT6UkSo711cgt1Mmi1R3bVyVLSirONL10q6Mi3loxTaecpZRee3fXOTll5K0iNJLKSlVYWCdDVzSwxoaqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2plyZjlVUuyiUR2aMWda+rVpVqpdRUtmnGUqHuVk4ZY5yso64oVpTHTlStaenVKynL264u1V5zTVWK1SUXKq+mM26pYatq5m/SpHrFWnEImrVqtRGtapc7LVlRViZaylWmiK3Iqm1qxs0s1EUpzFSqyNbYqVZUqRWVcPSWqzqYpQladVkqEnVqHkl7VqqaF6UqV5WbQlVXabVNsqVrGjTFVZZhaSkq0sZOUim1rE2SA",
-              "v": "v1:z8fC21Q2MmzvwsrLVLYyPGPiy8lUsjI8Z2Lr6UaaMDRnY2Htbps5NmdjYW2qmxm2Z2FhZaqbGZ4xcWVkqtmZnjNxdXSjyZiaMzEwttPNnJs7MDCS3c2cjzk4MJLNzYzPORg4ms3MjM0ZGBia7WTMTRkYmJtvZs5NHRiYyW5mTkcAGBgYGBgYGBgYGBgYGBgYGBgYGGg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGBgYGAhoOBgYGBgYCGgYGBgYGBgYaEgYGBgYGBhgSBgYGBgYGGBIGBgYGBgYYEgYGBgYOBhgSBgYGBg4GGBIGBgYGBgYcEgYGA=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E01",
+          "start": 651.874,
+          "end": 1265.012,
+          "desc": "36B · Two scrolls. What Kabuto really is",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

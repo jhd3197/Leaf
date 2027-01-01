@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x13",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut X13 - On the Front Lines",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E26. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E26. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S13E19": {
@@ -150,8 +151,21 @@
         {
           "src": "S13E29",
           "start": 147.022,
+          "end": 653.631,
+          "desc": "289 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S13E29",
+          "start": 677.154,
           "end": 1264.89,
-          "desc": "289 · Main story"
+          "desc": "289 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
         }
       ]
     }

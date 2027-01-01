@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s27",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S27 - The Ten-Tails",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E27. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E27. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S17E17": {
@@ -78,14 +79,20 @@
         {
           "src": "S17E19",
           "start": 90.591,
-          "end": 1263.64,
-          "desc": "380 · Main story"
+          "end": 1259.801,
+          "desc": "380 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E20",
-          "start": 0,
+          "start": 74.531,
           "end": 358.024,
-          "desc": "381 · Before the opening"
+          "desc": "381 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E20",
@@ -103,13 +110,19 @@
           "src": "S17E21",
           "start": 232.023,
           "end": 1264.97,
-          "desc": "382 · Main story"
+          "desc": "382 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E22",
-          "start": 90.591,
+          "start": 133.133,
           "end": 1264.14,
-          "desc": "383 · Main story"
+          "desc": "383 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E23",
@@ -121,25 +134,29 @@
           "src": "S17E23",
           "start": 179.054,
           "end": 1265.22,
-          "desc": "384 · Main story"
+          "desc": "384 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E24",
-          "start": 0,
-          "end": 76.034,
-          "desc": "385 · Before the opening"
-        },
-        {
-          "src": "S17E24",
-          "start": 166.041,
+          "start": 166.042,
           "end": 1265.51,
-          "desc": "385 · Main story"
+          "desc": "385 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E25",
-          "start": 90.632,
+          "start": 107.316,
           "end": 1263.93,
-          "desc": "386 · Main story"
+          "desc": "386 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E26",

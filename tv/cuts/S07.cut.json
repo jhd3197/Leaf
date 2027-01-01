@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s07",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S07 - Shikamaru’s Plan",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E07. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E07. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S04E12": {
@@ -66,8 +67,21 @@
         {
           "src": "S04E13",
           "start": 212.345,
+          "end": 515.98,
+          "desc": "84 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S04E13",
+          "start": 551.647,
           "end": 1206.54,
-          "desc": "84 · Main story"
+          "desc": "84 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E14",

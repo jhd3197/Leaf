@@ -7,6 +7,19 @@
 
 **[TV edition · both series](tv/README.md)** covers all 720 numbered episodes. Pick one of 47 main films or 41 optional specials. Each draft runs under 4 h 30 min. [Episode map](tv/episodes.json) · [Illustrations](tv/art)
 
+**TV update · 0.1.1-draft** removes 62 repeated passages across 34 films, saving 35 min 23 s. New builds from the [TV recipes](tv/README.md#build-one-film) include these edits. If you already built a film listed below, download its revised JSON, import it as a new timeline and build from that timeline. The other 54 films need no update.
+
+<details>
+<summary>Which films changed? Open the revised recipes by TV slot</summary>
+
+- **Season 1** · [S01E04](tv/cuts/N04.cut.json) · [S01E05](tv/cuts/N05.cut.json) · [S01E08](tv/cuts/N08.cut.json) · [S01E09](tv/cuts/N09.cut.json)
+- **Season 2** · [S02E01](tv/cuts/S01.cut.json) · [S02E02](tv/cuts/S02.cut.json) · [S02E03](tv/cuts/S03.cut.json) · [S02E04](tv/cuts/S04.cut.json) · [S02E05](tv/cuts/S05.cut.json) · [S02E06](tv/cuts/S06.cut.json) · [S02E07](tv/cuts/S07.cut.json) · [S02E09](tv/cuts/S09.cut.json) · [S02E11](tv/cuts/S11.cut.json) · [S02E13](tv/cuts/S13.cut.json) · [S02E14](tv/cuts/S14.cut.json) · [S02E15](tv/cuts/S15.cut.json) · [S02E19](tv/cuts/S19.cut.json) · [S02E20](tv/cuts/S20.cut.json) · [S02E21](tv/cuts/S21.cut.json) · [S02E23](tv/cuts/S23.cut.json) · [S02E25](tv/cuts/S25.cut.json) · [S02E26](tv/cuts/S26.cut.json) · [S02E27](tv/cuts/S27.cut.json) · [S02E28](tv/cuts/S28.cut.json) · [S02E32](tv/cuts/S32.cut.json)
+- **Specials** · [S00E03](tv/cuts/C.cut.json) · [S00E14](tv/cuts/X01.cut.json) · [S00E18](tv/cuts/X05.cut.json) · [S00E24](tv/cuts/X11.cut.json) · [S00E26](tv/cuts/X13.cut.json) · [S00E27](tv/cuts/X14.cut.json) · [S00E37](tv/cuts/X24.cut.json) · [S00E38](tv/cuts/X25.cut.json) · [S00E39](tv/cuts/X26.cut.json)
+
+The [edit notes](tv/edits.md#replay-edit) list the new times and the two cuts where the picture changes ahead of the sound. We checked the joins with English audio. If your files come from another release, preview the joins before building. [FansCut 0.1.23](https://github.com/jhd3197/FansCut/releases/tag/v0.1.23) can flag possible repeats before it updates Plex.
+
+</details>
+
 ## Original edition
 
 The Community button below opens the original volumes for the first series. For shorter films, [choose an individual TV recipe](tv/README.md#season-1).

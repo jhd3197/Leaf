@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s13",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut S13 - The Two Students",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E13. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E13. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S08E12": {
@@ -78,8 +79,21 @@
         {
           "src": "S08E13",
           "start": 322.989,
+          "end": 754.295,
+          "desc": "164 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S08E13",
+          "start": 765.557,
           "end": 1205.79,
-          "desc": "164 · Main story"
+          "desc": "164 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S08E14",
@@ -90,20 +104,29 @@
         {
           "src": "S08E14",
           "start": 153.111,
-          "end": 1206.96,
+          "end": 1205.704,
           "desc": "165 · Main story"
         },
         {
           "src": "S08E15",
-          "start": 0,
+          "start": 78.741,
           "end": 79.997,
-          "desc": "166 · Before the opening"
+          "desc": "166 · Before the opening",
+          "audio": {
+            "src": "S08E14",
+            "start": 1205.704,
+            "fade_out": 0.012
+          },
+          "note": "Keep the final look before the opening while the previous scene’s sound continues."
         },
         {
           "src": "S08E15",
           "start": 170.003,
           "end": 1205.79,
-          "desc": "166 · Main story"
+          "desc": "166 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S08E16",
@@ -151,13 +174,19 @@
           "src": "S08E22",
           "start": 210.961,
           "end": 1206.33,
-          "desc": "173 · Main story"
+          "desc": "173 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S08E23",
-          "start": 0,
+          "start": 15.511,
           "end": 109.026,
-          "desc": "174 · Before the opening"
+          "desc": "174 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S08E23",

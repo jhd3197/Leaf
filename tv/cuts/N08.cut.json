@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n08",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut N08 - The Invasion",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E08. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E08. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S02E33": {
@@ -443,26 +444,9 @@
         },
         {
           "src": "S02E41",
-          "start": 91.047,
-          "end": 99.973,
-          "desc": "76A · Just in time",
-          "anchors": {
-            "start": {
-              "a": "a1:mTMqo6wjZmzYkNZs+VFtVaJqpAnExFXKOrEGdWrKZKzqxVzhq1EVJitbKlzUsWpWuZNyU+W2GYHTrRhzAg3LJ5k4O7dnI/HFb2Xdjplc41kryrJsi8zfjFCbeI0wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAByN2qtbFmtm1LyN8NVSmytS5k1XulYqrMLqpNTEkzWKkMvURYkNyds72duntnOTypibNiyVZWZqmk2sk0pdmdYqUrbZKqe3LrTkVyVmWdLiDrVyrVZMUlk0Zcs2dkurhuqpdLcun1ZRLFmcqmXeNauVW847Vza6t3ZujKtuZKw1NlbttNlaTK3HCqSStXqZScxK9J0QsSqVWrVE1E04qYlUzpVSpPObNUlKp6ZplSV12jIzVKA",
-              "v": "v1:sGBgMICIgIAwoGA4gIiAgHDgwNCAiICAcODg2ICIgIBw4ODQwIiAgHDg4PDAiICAcODgwMSIgIBw4ODwwIiAgHDg4MDEiICA8ODg8MCIgIBw4ODAxIiAgPDg4PDAiICA8ODgwMSIgIDw4ODwwIiAgHDg4MDEiICAcODg8MCIgIAAJAQEICAAAayshNRmYmMHHCwEVGZiY0f8rCT0ZuJiRsKsBdHj42NGGCShHVk4ZFbpFp/dzMLjtB5/a/HEDQyJ5wcVNSbG353nBxU1JcbenOcPFTUmxtqc5wcVNyba1pznBxU3MmLtnMDgaGhlYWGnhIRqaGVlZafA6GhoZWFhJQ=="
-            },
-            "end": {
-              "a": "a1:yunFWVGTJMi1VG5VipMspUzcaaTFKth3ROpri0WsyxSW0kpadTVsVxHl6VqSWgs67quuNlrV1mTqtFXdQ0ZdombVXrHpyzqlC3L5I1SasvKSq9dq3aa9XFarKTKjdajlG0rNl1U1ejlNSnrUyzpbKUjajJtYDGWrM5bR14zVB95pWjkeSqTt7GqXSlObBrVO62bbicu2YuUypWSo6VrnVNQrdUrlZhhVcqnVTWKuulXcylV6rVpFUR0pnKyzVIqxrOLbo6pI1LRVWRw02VRUnNu2uJGbbMEutaSxpRstmFULSqVmWpeVyZSrtKlqZ1epGt67sSlaTFK0VrSOFRk61MidxrS9ZrWaXJrdrCe2MjFJxk2sjUvVtTE8zKciUQkUi0EbSU1yF06okWQGjNrozeDm9cqD5cjUGF4eN6yjwcz48tacJMzPYDtMH963HizO0nYPmJGqsrdxdLUl8M2pXAcHOiKCPBxtSpfrwm8dVM9MvMuh3L5Ryi5WStmA",
-              "v": "v1:I2dpw9HTkeFiZmFDW1MjYSJmYWNbUyNhImZhY0tTY2EiZmFjS0NjYSJmIWNLY2NhIiYhY2sjY3EiJiEjayNjMSI2MSMrIjMxIjYwIysiM7EyNjIjKyIzsbI2MiMrMhO5sjIyIyoyE7CSMjIjIpISuJKyMjMikhKYirIwNzKSEtiasjCQkJCS2JqyMJCQkJLYmrIwkJCQktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2JqyMJCQkpLYmrIwkJCSktiasjCQkJKS2A=="
-            }
-          }
-        },
-        {
-          "src": "S02E41",
           "start": 105.979,
           "end": 230.019,
           "desc": "76B · Sakura stands in front of him",
-          "xfade_ms": 250,
           "anchors": {
             "start": {
               "a": "a1:VSB0Zo8aQHjNroyfDm9WkD5cnUOFoedyxjwez48t6YJEzPYHJIHzy3nyzM0n8PmJGisbdxVLUj4M2pWBcGMiKCrBztSp9rwm8dVs/MvMuh3L5Rii5WStmbqN4IqNJWtdGZ0SmmWkTMiWqqKKRLRqYemM5FVFnZU81pMTWrSYSlSrhKm8o9WpX/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADVqy1KQytEujO8yU9IN3VSrbNi8sXHUyLlaRNTQxjY5q1mlVPVOqqIrSV3rbstqlVFVVsti10TiVxNi2yiCdGvlY6XkcqqFarbnS1rseMVVy1zoTNvULpTDrZhcqyeis3EmSUqUqVN6UhJs5pjlpctvFrTWzdWazq7aSjTtnbqpVeb1xdarSqaSaWKVMljq0lMkXHIxSnaSlW61UiUuWmZkZs6STq5olnq1VZEmkq0NLyZXEq+Ropdsz2FlnRXKEVVzaNNyac6oLk0qq1TKJijGVA",
@@ -472,6 +456,9 @@
               "a": "a1:pWzbIGYrIr1QeW5I01Rn1HUGmN0Y2o+nNL6KYPu5HozhY02ZHetzOgJ1hG6YX4wadVfgO2DDN6hF1o76bBGs2ypC7XkGXW1oarFW1apu4tlnVVpurMvW7Xm6Uq3Uxiaq5F5zprVKjSkWTN7OIm6IHdpXh9QkVUd3zMzPZ4O2FKrLFa5qUiVxJuStnrlDUycMUpmsT4y65nKp2K2aReFRXy8N24lpn+weNNJD0x1iXYeOibVNqZcDhslFxZOemC6vJcZ4lI2UrMWsxmFikaXpxsSlDNZ1ZUZfHXVNazy8OPLEadp5zdVLtk2M3mlRym0sVW44ynR7aHowGCJOfmQeYlx8NTx0+M1o1WoqCu9pqxbKTpLNBXAMOTFAcjB2UsryZsypn1Z0qVQfty5tDYK+fFqXHQ0ZtYw3oqtZFwN21LKHLNmaS6BjJmWXU10K+rFSM6ZojrbiZnUx2aVWycQwMmNzsblHBqnPXXZWu7UakybNZto/qjWp6LN1awrA",
               "v": "v1:tGxsVFRWTgy0bGxUVFZODLRsbFRUVk4MZEZa6OxwsdBkRFro5PCx0GREWujk8LHQZERa6OTwsdBkRFro5PCx0IERcXByceHngRFxcHNx4eeBEXFwcnLj54ERcWBy8+PvgxFxYGPz48sSE3HxYWPz4xITMbHxYfLzEBFxseFxcfMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXETE2Hh4fFxcxMTYeHh8XFxExNh4eHxcXMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXMTE2Hh4fFxcRMTYeHh8XFzExNh4eHxcXETE2Hh4fFxcRMTYeHh8XFxExNh4eHxcXETE2Hh4fFxcQ=="
             }
+          },
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

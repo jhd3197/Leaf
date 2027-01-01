@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x24",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut X24 - Jiraiya’s Scroll I",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E37. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E37. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S20E01": {
@@ -81,14 +82,20 @@
         {
           "src": "S20E04",
           "start": 0,
-          "end": 72.572,
-          "desc": "435 · Before the opening"
+          "end": 54.804,
+          "desc": "435 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S20E04",
           "start": 161.87,
           "end": 1263.22,
-          "desc": "435 · Main story"
+          "desc": "435 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S20E05",
@@ -141,8 +148,21 @@
         {
           "src": "S20E09",
           "start": 0,
+          "end": 25.53,
+          "desc": "440 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S20E09",
+          "start": 56.269,
           "end": 92.05,
-          "desc": "440 · Before the opening"
+          "desc": "440 · Before the opening",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S20E09",

@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n05",
-  "version": "0.1.0-draft",
+  "version": "0.1.1-draft",
   "type": "movie",
   "title": "Leaf Cut N05 - The Preliminary Fights",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E05. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E05. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
   ],
   "sources": {
     "S02E03": {
@@ -150,18 +151,21 @@
         {
           "src": "S02E05",
           "start": 159.407,
-          "end": 1054.718,
+          "end": 681.265,
           "desc": "40B · Two arms against ten thousand insects. A teacher who can't stop shaking",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:ZqYsapQqeG1mlHzw4G2sUR5SZK5JNFY5zMqOrGlJkxmzKok2YWb51SuTMwuitx5UW2tgtatTbWOihVGaIytWgzNVtWrdRWlUYbRiOSpTlrhqonQttmbssCmp3VKrGmR8WT3TWLixUsYrUqsatk0U6vThEpVq1eTIhfMlbVMjFpiaZOm7F2qDF6ak3BxYiVqR1YuzLK0elUqpM6hVHOlWVKo40qkKiMaViRTuTbzVXZkgzOrVSlk1daqbJmwrvsqJJlWVUXbNE6DVzUI1SKonSPETKW4zfL9Wyn4pcRiXOoqyKK11UhlxJZW1KmtLKmOKVUm161la0lNRciLkodbG0IWheidk1Lpk2rGpTlbNZqiqLTZRCNLMXbdlVdt2bFsrkq0qTMVSV+0b2qTrHbyqlWRaqJqdUx1anZr3ok9TLO+pnOjtKH5Bs7LReSdGTDR8Wcu1PjNj4i8uBvFQ6mYw8LUy2CYqxlSp5DWJMFvEzNLpeQkwmtTVrr0q/ldA",
-              "v": "v1:yNTUDMNDbFzI1NQMw0NsXMjU1AzDQ2xcyNTUDENDbFzI1NQMw0NsXMjU1AzDQ2xcyNTUDENDbFzI1NQMQ0NsXMjU1AxDQ2xcyNTUDENDbFzI1NQMQ0NsXMjU1AxDQ2xcyNTUDMNDbFzI1NQMw0NsXMjU1AzDQ2xcyNTUDMNDbFwmVFJQVHAyMkZUUnR1MHZkRFRwdSU0dGRMVHVlJSRkZExtZeWoYGRkTSnl6ejg5MwJqeXpymDsyJmp6cvKQOjImdnLytJAyMiZ08vS0sDI2JPTytKQwMiYM9PSkoDA2JAzspKWpICQkDKilqSkgJCwIqaWpCSBkTChoYFRQUNCYg=="
-            },
-            "end": {
-              "a": "a1:VzNm1Zrl9HOjFKlapJq8RYZ0E23LjjLCT62GZbYIW7S+1KmrpK0gk0ZUVqkaarEXhTTFoiVI2RVpuFNMidJs2JuKxVK06Yptqpik1bsxX5npRtknTdJtVlUTW7UvZcaWyLypUqGrWUqlorkdWhpFNFo3T5UqzJOko1bRVLFYXNWtL9Kmm3uqqMgrKTSVVJJRXVh6aqlrqWzFstZaXaUs4zJY11WirOklHFUjmurS2hk1o6y8MlTUpK3dKSfNLT4Z7RkambNQtQuTTMsqtlFZk1mlYknGN2bI2vVPDZSlXU1Y6Nwq6+nR7p7CNVWOI0wp8ZK6ahLjZWTJLpUJG9NR4mJwOuPO0FHymZ20t1UijJa0jEyZK2Lawd1XIIeNN5c2PHhqOPip2SvhPw4mUxlcXYn2JhqRB7qTlInaJ22puaUU+WCKteJJS2R7zJZU3ITpGFlttKlk5NSKWUtahQP6zHxmlrTQ4O3g7kdKdSGaLnjKaGZ4yZHZhcORlfEA",
-              "v": "v1:5ODRmLDTsbHk4NGQkdPRkeTg0diR09GR5ODR2JHT0ZHk4NHY0dPRkeTg0djR09GR5ODR2NHT0ZHk4NHQ2cPRkeTg0dDRy8GR5ODR0NHDwZHk4NHY0cPBkRAIGBoRLHzuGAgYExksfO4IGBoTOWxs7ggYGhE9fGzuCBgaETx8bO4IGBoTLHxszhkYFhs5edvDGRwXMTFzg58YBTMxcXKHjxgFMzFxd4eLGAUzMXMXh2scBTExcxeHaRw3MXFzh49pDTcxcXKHj2kFMzFxd4ePaQUzMXF3hytJmqZkNC6WPiyapmQ0rpYcLIikJDSunBwsiKQkNCycHCyYpCQ0LJwcLA=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E05",
+          "start": 697.74,
+          "end": 1054.718,
+          "desc": "40B · Two arms against ten thousand insects. A teacher who can't stop shaking",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
@@ -230,23 +234,9 @@
               "a": "a1:OGZoi5SUVpa2ox0yVdUuO6XdqlraFKo2v5CNLLRVtmzEpVkSq50qa7Z1DUnTpZsbuTl5KsOauMt1rbqSm86yyyVSaRYOrZVI6NtiuNK4Rpm5RxfUdG6HXm1bWkasrKR1woZIqkOllSSrDokWaVIVMirVNUjqlLozExY2aK1WSWzXMqwRNl3E1nZsukJmrNuRql+zVWZSNQ3anTUlXWZqGVMwzqpKKudWtZthPsdIp1ZkqVraXMRTlSKAAAAAAAAAAAAAAAAAAAAAAAAAAehlz1zhVUuwmcheYMWc+67RKRqddZsptThQqluVM51a9yvUi6lSRjHXlStduzVKRrZ064s1TqpXF2qlWXWqk2euy6pV6xoxEvVRRrFWqMImLeitpElapc7LVlVJjdaylSmOTXKqkzZGplU1Eco3VSmi1aYqVLSrbHTMqNWqzqotUkadTEKFrVqHg07Nq4ZlqUqVZWrSlUuIzRFsqZbZnTlROJhaSgrGtZOUvK1qEySA",
               "v": "v1:yEGcmPKysqjIYZyY8rKyqMhhnJjysrKoyGGcmPSysqjMQZyY9LKyqMxBnJj0srKozGHcnPSysqjMYdyc9LKyqMhh3Jz0srKozGHcnPS2sqjIYdyc9LayqMhh3Jz0trKgyGHUnPS2sqDIYdyc9LayoMhhRAAwELJgAAAAAAAAAAAAABgYGBgYGBgYGBgYGBgYGBgYGGg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYCGgYGBgYGBgYaEgYGBgYGBhgSBgYGBgYGGBIGBgYGBgYYEgYGBgYOBhgSBgYGBg4GGBIGBgYGDgYcEgYGA=="
             }
-          }
-        },
-        {
-          "src": "S02E07",
-          "start": 148.396,
-          "end": 162.202,
-          "desc": "42A · No more holding back",
-          "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:K1U4qKRkT0yMaUjmWVSmaj0tTmlbDMySpVYbaEVwexzHtQrDOi6qNzE4tZBHbhPBFyM7H6k+4ldk6ZGzI4jbDF7C0FKxHdtU1f6s8aqpOpOXbKSNzptU3xW1NG3tGCli6apEy6V1B1sdZvFarZMvC2sVbsFarRox7OJSKm1Ki3NXqN0296t53fmQ2czCpJmSXM0ZuJja9UmVsI6rPRQ+lZrztdwlF4OzJy324i2FFLGipWupkU9zsas2xeTLXLLKvBtUpc001AxlXIbXbN7VpQ1NKjpi6zzPLXt8C1YUdFNZfFFpF/uljEzXWxM4iKyxFciMqItzGZ1meqZZ3WnYicyS8VUbRUVwaRjHtRrDEm6qNwZKkoHFdpblNwHVNZ1e6qWFaMGnKyqRjEj46lazE9NVvs4MEoqtOKu37KSLTRlU1x+xMC1tCs1i6SqRjw7eQ5JmPFUZtcvULOE2p4r7SinTrVwydc1Sms7pke5W+6NC2PHMWYzCpNlT1M0A",
-              "v": "v1:C2nojitzsYyzMQ/ObGlpcRdxszNVTGxpE3GzMzNVTG2SM7Mz8FRsbROTsvDwVGxtE5Oy8PBUbG0Tk7Lw8FRMbROTsvDwVGxtE7Oy8vBUTG2W1vLw8FRMbdazsvDwVExtkrLw8HBUTG2SsvDwcFRsbZKy8PBwVGxtkrLw8HBUbG2Wlmnp6Onp6Jhp6elp6eiYaelo6elYCA7p6enpmAwOjGnp6pgOjI2N6eiYDoyNjY3YiA6MjY2NjQwOjI2NjY2NjI2NjY2NzcmNjY2Njc3JyY2NjY3NycnJjY2NycmNyUmNzcnJjclJCc3JyYnJSQ1jycnJSUkNY3PNyUlJLXNzYQ=="
-            },
-            "end": {
-              "a": "a1:tYUrNqNKqFGWwzrJ0zVi1QmzpEdVMbM9PEN611RStsdrCU70PuIypfTGR1mLq5ZTenwicyS4VcbRUV2bZjX18iTFG6sIm+Zq5RNhuh9KZsSjVleqNXZajlJlaqUhVOi41Yy3KbZLcb1RradPKE08TreWRkjo1a5fCHElIubG1Klnw11TZhdI/iz2JhlwnkVjNZUYDsZ7uBIrWmqpu7TiVRk3ao7xeHMucyypJxj3Wyx/ZjdNQEOWSqpO2JY2opzVFpFl4amHIV7KqdHlOG16Gmq0Vti1a42jOZrVNKYfGpFxU0mVAzlbIaVZNJdNQ3NKjFi60zsK37Uy0VU/BGcr6MtHOr2LAnQTUFZG6B0P48Zjl/TmDNeb4Gyk8nRp44ytVR4Fbzyb7HHNYr6O64WNkUK8onH3BbFJzUOVBVc2h0M6zGk2KK+zc4WMbizTg80S9wPJyZLOovCjlqPW+Zu1xaYac6VIL3D3KaDrp2to94dDoNFvBsdD26PrtRCA",
-              "v": "v1:K5aXlrCMzOwrlpeWsMzM7CuWl5awzM7sK5aXlpDMzOwrlpaWkMzs7CuWlpaRTe/t7FDU1JaOLKxoUNTUlo4srGhw1NTWjqysaHDQ1NaMrIxocFDU1oysjGhwUNDWjKyMaHBR0NaMrIxocFHQ1oysjGhwUdDWjKyMaHBR0NaMrIxocFDQ2IysjGhwUNDYjKyMaHBQ0NiMrIxocFDQ2IysjGhwUNDYjKyMaHBQ0NiMrIxocFDQ2IysjGhwUNDYjKyMaHBQ0NiMrIxocFDQ2IysjGhwUNDYjKyMaHBQ0NiMrIxocFDQ2IysjGhwUNDYjKyMaHBQ0NiMrIxocFDQ2IysjA=="
-            }
+          },
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
@@ -254,7 +244,6 @@
           "start": 168.166,
           "end": 932.805,
           "desc": "42B · The two of them, with everything they have",
-          "xfade_ms": 250,
           "anchors": {
             "start": {
               "a": "a1:SabDHNYr6S6suNJT21gjP2pTlJpcvfYte0B0sa6Gg0omW5aw+ZTy5nA5ya0iOByZOOsvG7lKdVcdMlxaVSNy1IC3C3aoBq96tK2odajtdvDscR+JSNo9aGxsVqORmNyPY1zs3qd1Gb09TvJnbWeiCppaj1SWZvZnI9XEJcJ7rGwKoXRrzfNztFqW0VI8U29i2VgZhY5kqipzWtKO2ju3bVtGGVYKdVWXUara1d6k4rqpwtmyJLrFS2Uz1K61Gi0Sm9paeKptmzTJbJs0QtbFTWblm0aeSpMs3orFtJD1RmpyyZeO2s0zC1FnjOknMM7GtNqpSdTrc1LSLI6VuZjqbSTls1mtKXNYdTuUMViVGS6yHUq6o6NXJ6vJFUxtllUzJ5EkqireWyrSVZWzTNM2m5lZtq3StVWtZdrai2VK5atKx1Kcc5tsthHTcJS3oxSZSTso6fIpc1vNqNIzFNtRnmXKlOymW6Tj1Upy006fNJ1mkYSqrPHzIziTqtqA",
@@ -264,6 +253,9 @@
               "a": "a1:dUKJIlWMPSQ/wGAxRH6hg8O8ST5zk8sHqvDhmocYMfOSs1kYM4fJ0fjFJwKjlzBwkNgcyjLfcqNNES6bVJ+QjJb2zUH4tma56y2kdu2snSBlyVNVM+TJTw2fCprOXT4Zk9bp+GavVoPBiVKnQwdlUqmGDMqlZpzxqk0z4cDZWmfMmxast7i0TVYqzHrFzTJYY0rWQeHMlNkHjpJRk6wZtIaTw4Smza3Hia2DK4kZEiTa0yqW+leLGpdlFZNXLgq9UrS6M6s1bUVVqpymq6rLKkZq6XcsVNTU9Qamsrulcqp9OSnHeTwxY55SGjNcxZCXMnCAp4czawEvmjSl2UdES6Pi4fUkyHZwZlFT9PHbLvAngyaseaU0Sso5QDk1ATeJZkWTH5NUr2YnKmLrtwuaJeJmA0p1aGhZk6ry6zp2q0RemTNVNNTBaQlYGoGxkqi0+cMlTYXbDblFYk0RKsvFlypVorJqzKssKYEbUHGWDGVbCSHzJrKSo4YlR59A",
               "v": "v1:1tbeyOc3ITHW1t7I5zchMdbW3sjnNyEx1tbeyOc3ITHW1t7I5zchMdbW3sjnNyEx1tbeyOc3ITHW1t7I5zchMdbW3sjnNyEx1tbeyOc3ITHW1t7I5zchMdbW3sjnNyEx1tbeyOc3ITHW1t7I5zchMdbW3sjnNyEx1tbeyOc3ITHGhoenMzH7fsaGp6czMft+xoampyMx+37GhqanJzH5fsaGpqcnMfl+xoampycz8XrGhqanJzPxesaGhqcnM/H6xoaGh6czsdrGhoaHJzOx28aGhqenMzHbxoaGp6czMfnGhoanpzMx+caGhqenIzH5xoaGpqcjMfnGhoamJycx+Q=="
             }
+          },
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
@@ -422,52 +414,40 @@
         {
           "src": "S02E11",
           "start": 176.549,
-          "end": 1127.791,
+          "end": 1014.687,
           "desc": "46A · Neji tells Hinata who she is. She stays",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:8c3OMSuGdePNqZVIKYnVbi5C16Iivh3MbpDg2aDRY45JR5My8Wh0mkXGWuMzMDCsZcjqPlaGar545GV7hZ5s7MafHGlicRpWSR1lm3msNKXxplurL4MrSiVsCqak0kIyVeAmRuUrAMSWER1maspyWc0ZtLjRTVTXNSOZqTao6pLtZyphkVK02dMlLmMabHqvpLjN62TU0qzmZWylgVatc40qnGplbcVXyvKaXq42bWatVdWrXZl3E5a3Oq6tihkTchNt8qOWKFMzmXUmJkqsik2LE507R/bViqdr07WptpQFKLSosjU8dQ1CQlJlUUukraKooPSWalVbbslVSnqzsVaqljSqsmbVpTOF4eUsXSLDbVsrkVyZpqJyvoeWWbLFMKyW9WHlKBxmdS6oujQaq1XeWCtmUtArxsKr/KjWR3OWbaRIkubkrNZatVscmWp3RlKqla21NVpbMy1T5Y1vUzjapitbTvzVataN2CNrcs6Z69SlwpdyTXQ6clLA",
-              "v": "v1:68uetueHD5/ry56254cPn+vLnrbnhw+f68uetueHD5/ry56254cPn+vLnrbnhw+f68uetueHD5/ry56254cPn+vLnrbnhw+f68uetueHD5/ry56254cPn+vLnrbnhw+f68uetueHD5/ry56254cPn+vLnrbnhw+f68uetueHD5+58dGZnjgsjJn54ZmeOCyMmfHhmY44LIyY+eGJjjksjNi54cmKOSyM2Prxywo5LIzYuvHLCDmsjPi68csIOayM+Przy4i5rYz4+vPDmLmtjPj688OYuY2M+Przw5i5jYxhYy0xcm6mdmFjLTFybqZ2YWMpMXJupnZhYzkxcm6mdg=="
-            },
-            "end": {
-              "a": "a1:ZsbVqOVFrqwyDSmRtVsa+6FtFGsqsyqxvJFiS6tYdvK9mhat5tdTrikVapa0XVJVq3aIiUVZnKuTuxU1WlpyuMmSGaWbErSdGj61Wys0SZnY3kxbIndzKtQs7GaMm0rtmRjNWVoJzRrxoxOcnbuStVlyO3atwqlytWCNVnIlSBy8pSpY6y0sRtjVCcXEiVMT2vXOpKTdw9rToJI8d21iimOsytCnb41Rdc5JOVGs3tabqt2u2xIyYp2nNaXJVQctSnWYixJU2yMrVNYyr2aNrFvWlQtLEI8mlU6RlUui29XiY8OLmqfTYxZ9ZXFzkeVKo6WCmjJWmtRiJXE9KvZq4MSqauTLzlSlkFTpE8oulcxijZy5WrhUcWOlcW46+ZVKoHN3ar5nhNipFr4hJrIOWWZJmb3jSlMzZpK8SZtctVa3ljlqqUqUdNCmaTlTtGXXVnRtYroKGzKtJjxnq3dSY0F3bo9qi2DMsnZ601lDaPL6VBp3FTMp+FscET+A",
-              "v": "v1:szMzMzExmZPMk7O2MEBA2PHJiSYwdMCQ8smpJiBkwJDzyYk2MCDAkPPpiTYwJMCQm7GcgoaG4vDG9uTk1NbWRM729OzM1tbUzvb07MzW1tTO9vTszNbW1M729OzM1tbUzvb05PTW1tTO9vTszNbW1M729OzM1tbUzvb07MzW1tSzk7E5GZgYWLOTsTkZmBhYs5OxORmYGFizk7E5GZgYWLOTsTkZmBhYs5MxORmYGFizkzE5GZgYWLOTsTkZmBhYs5OxORmYGFizk7E5GZgYWLOTsTkZmBhYs9ORmZkYmFiT08HZWZjYWJPTwdlZmNhYk9PB2VmY2FiT08HZWZjYWA=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E11",
+          "start": 1023.279,
+          "end": 1127.791,
+          "desc": "46A · Neji tells Hinata who she is. She stays",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
           "src": "S02E11",
           "start": 1188.018,
-          "end": 1264.052,
+          "end": 1261.768,
           "desc": "46B · One voice for her",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:1o0bp2aNrhPkrZU2F01V1mooymG1ctFlA6l19tpWIi2RKnVSXTWTrSd5O1WKtY2s10PSW1qul5rtZZHltruVZKSnVzJZQiYzKuRcS2UULF02zKgtPEXLLnaTJP26iytp4V4qOJOVdVUt62q0Sl+YsF6q3NrNa1FoxSlGNSWb0paSRLKy1bM2NOPK8mxNdKkvEir0VHRU3UnWSyZSC4cI7KO2zJHmZ6VqJG3h1qjI2b3K2ObVvJ1E1MlO1KVT6JYuZIq5oxsulXcnfVUyaWObQmbXhxoypepytmaojKXqDWMaqXUJl8O7VeknBlpiSbRo0onPdm6CMsko1JLBw1YJdLb6jBjUidoZ2x01jMuWoYqSkWVKKUUeKHJlljpKVSot5pWmzd0VkPTXrOWJZMqZyZysoW28spHcmPqlllJxxS+kjcVKc4SeXNtmzU7rllC5kdITibdVata5bujUoVuoFjYmBlRcqW1UbLl2csU5izLmhQeWbjjjSlk1ZZoA",
-              "v": "v1:M/NiYnJjIxcz82JiYmsrF+DjY2BhaMrLYeDjY2BhYMphYeDjY2FhYHNxYWDjY2FhcXNhYeDjY2HwcXFhYeDjY+LwcXFhYeDjZOLwcXFhYOFk5vBxcWFh4ETm8HFzcWFgRGbwcXNxYWBEZvBxc3FhYERm8HFzcWFgRGbwcXNxYWDk5tHZWXkpKeTm0dlZeWsp5efR2dt5aynF59HZ21trOcXl0dnbW2s5xcXR2dtbSznFxdHZ21tLOcXF0dnTW0tZxcXR2dNbS1nFxdHZ81NLWcXF0dvzU0tbxcXR2/NTS1vFxdHb89NLW83F09Pz00tbzcXT0/LTQ1vNxdPT8tNDWw=="
-            },
-            "end": {
-              "a": "a1:TVlrrr2pa5NE4PKeQsVJalLWqqU3KWpbSVagyiZRslk16pklatNVoGjbcskaRtiUmm9ZNCNV1rHWoqNMlUpPU4nYNTRzZap2RqqS1q2pozSW9PhXLTFKd3TNbKS2ozq7e2a06ZLlQXmTJV6iml718jadcurJTVmO8Sv1klXFVc7sawZM2UkaBRrETVrGxJibt6uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAurly9jhVUuyiU12aMWNa6rVhVqdNBUt2qmEqHuV64dY5ytQ68qVpWnTlStZmnVIinBm64u1VKzzlWK1W2XKK6Ws26pYapI5m/WtHrFWn4ImrVrdpStapcHrVlRVlLaylUmpY3Kqmyzpkls0UUpzFStilbYqV7SqVWVVHS2iTqIpQtadWkKErVqDkl7VCpYl6UqV5WbQlFXazVNsqpjMnTFGOppaSkVElZMUikVzEySA",
-              "v": "v1:7LzklJyOhqbsvOSUnI6Gpuy85JScjoam7LzklJyOhqbsvOSUnI6Gpuy85JScjoam7LzklJyOhqb42MT42Pjw8PjYxPjY+PDw+NzE+Nj48PD43MT42Pjw8PjcxPjY2PDweNzE+NjY8PB43MT42Nj48BhcRHjY2HBwAAAAAAAAAAAQGBgYGBgYGBgYGBgYGBgYGBgYGGg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGBgYGAhoOBgYGBgYCGgYGBgYGBgYaEgYGBgYGBhgSBgYGBgYGGBIGBgYGBgYYEgYGBgYOBhgSBgYGBg4GGBIGBgYGDgYcEgYGA=="
-            }
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
           "src": "S02E12",
-          "start": 167.457,
+          "start": 202.961,
           "end": 560.099,
           "desc": "47A · She stands up one more time",
-          "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:atYtLTcdj65fJs2VCk4jkybXi1CqjYYLeTu6qUOVJM5hxQoFnNLQmUsxqcNK48YtBU3LmyVY3zNmSWrrmLNqtMHw5tGpA+ObVULxcraxNsZkS7egfDm1eQDg5tWi7YxQorvFJXAlZMnPt2Na6fKFejXw+db2lvgwymUgHhykJIHwOZIcP4ZlbD71PDOXT8HmOX80KV0wjgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFrjvbGwOcVZ7yo2sY07NxCymEN3YTVws6mlNRYiDkrqLKVbbC9RastkVilaEuik1JS3SylStvWUbKVtKhLbWVIUJY56rWuZs7vzDymGtXYfVwsyklNRQCDsp6LjUTrGt5J9rCtmUqIcRKTUCWzZrJVzrq1WrJpFnVzGMURa56o2uYs3NxDymEt3cfVwsimlNTZALstqLJUdrKtSS+pYVu2ikT1YrKmWWWTZtZ26jUoapyrRmVIcVYq7x3BqPbWA",
-              "v": "v1:2cnNhOQ2EhvZyc2E5DYSG9nJzYTkNhIb2cnNhOQ2EhvZyc2E5DYSG9nJzYTkNhIb2cnNhOQ2EhvZyc2E5DYSG9nJzYTkNhIb2cnNhOQ2EhvZyc2E5DYSG9nJzYTkNhIb2cnNhOQ2EhvZyc2E5DYSG9nJzYTkNhIb2cnNhOQ2Ehs5M1thIyM3IjEzW2EjIzciMTNbYSMjNyIxMxthIys3MjkzG2EjKzciOTNbYSMjNyIxM1thIyM3IjEzW2EjIzciOTMbYSMrNzI5MxthIys3IjszO2sjOy8yMTNbYSMjNyIxM1thIyM3IjEzG2EjKzciOTMbYSMrNyI5MxthMyMnIg=="
-            },
-            "end": {
-              "a": "a1:0ctPrmOskmNMTFrVw2JxZarozK5JFfNWFlUqytUGI8rVqgoGkVXbzmKkyVTSZUvQqkW3ZjFI9kbI7NbhKlIi3S5E1m3EtlaFaVtUqWnSnTOk61qq7VpYsZO1bVMVVk7arSgMLVrT2OZ01S9Wzmqss66wdNxisQZsSxEkHFm241tO1ROuKamrJ1qShJtiq68pyLDd8kiSIfHinSloyqVxctBYdSlbJpVaGjZOHClaUpXGqRvWx6datq27SNrYkqlhtZstMpM41rVUtCmxSxmz1WZKqa4ruOEVWqWxS5k3S+K3KtrJZtVbN5TdaXatlROy6mqK1lZrYrWrLdbFK12wNGpWuUoy5lcJFyZWrRrSnu1KM1iUqVp8vSsavyK6rTA5WcibLUb5VXpSk1l0nSX0rCpcaeJDBN6RCSpEurta0qmtZtk0YWlAyYnXVp5dYrYleNK1akrBqmPS1paWZtVp8ZTdtVNErWkpaLF4xZeytGSJqWxkzstawzdJlJWA",
-              "v": "v1:9uXuzObOTxvY6W1/XD4uHq72S8vvz1g46OhpZWzMWBgcmPQuWErOxhwaOjs0p6PhEzE+HRmSk/EcHBwcGZn4+L4+Hx0Y8PjxGSw9LhwY8Pjb3WgMFBaejFPF5K5OSk7GHLyUrhxazsYZFjI7JaWn4xMxPh0akrPxHBwcHZmZ+PkuPh8dGHD48DkpPT4cGOD5291oDBSWnJwAAAAIAAwOBgAAAAAAAAAAbkzWVFRIashuTtbUVEhKyE7OdtRUSErIcmRpbU1MTMhuZmTmysnJknNy4ubO5o2FZPr58efmt5Zm7m7OTEhazWZubsxMSFLAZm5uzExIUkBmbm7MTEhSQA=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
@@ -490,18 +470,21 @@
         {
           "src": "S02E13",
           "start": 170.835,
-          "end": 1043.999,
+          "end": 721.563,
           "desc": "48A · Lee takes off his weights",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:MUaGa7qFJLq/xyDk7RuNoHjnv4H4HEelWX8c4RPy/As1I6AQuHP0oD5Do+Fz3LzkhfA2RCRisAyM6ah/AMVS5Oxt1BuZGfi6seQ90xvBm3Q8NB03DLudSYYqlS8FkcYTAvlvDeMD7b4BoxQXG8HqJE5Dy3um2Arw5m7WPeDpcB/0fiRsIwjMehAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAd2XNnHXOyYtse6Noic7r5NdTTlmnQ9zW0ikisopWZuVqNL1JpKTlqu9i6plWc0ZtBRRiFNQKNmS6KGZM53QFxw5t2ES08dKio9DxjZXN4PExaSSePdrobeDis1JO56qunNTm1DrubBt1Rbya1qstVklaDPDMFKIZ1cg0dpYvlHTkqEC+bM13QYp5pVaVZPnapHzQcaUh5XhxxY4JOnTJWHMPDuxKWDw9Ws7b0WZWVJ8VXCyzcb9mJe0LKp9J8juZRqdk2k2EN8iRVkjPHA",
-              "v": "v1:GTm87ODg1MAZObzs4ODUwBk5vOzg4NTAGTm87ODg1MAZObzs4ODUwBk5vOzg4NTAGTm87ODg1MAZObzs4ODUwBk5vOzg4NTAGTm87ODg1MAZObzs4ODUwBk5vOzg4NTAGTm87ODg1MAZObzs4ODUwBk5vOzg4NTAGTm87ODg1MChwUNGdlZmNKHBQ0Z2VmY0ocFDRnZWZjShwUNGdlZmNKHBQ0Z2VmY0ocFDRnZWZjShwUNGdlZmNKHBQ0Z2VmY0ocFDRnZWZjShwUNGdlZmNKHBQ0Z2VmY0ocFDRnZWZjShwUNGdlZmNKHBQ0Z2VmY0ocFDRnZWZjShwUNGdlZmNA=="
-            },
-            "end": {
-              "a": "a1:jVNjVKlbqNaNaYbzRK6qrNas1VF0olNMyUjlFJmSsOK1V9ETZaWpazGzSpNQWi9l6nF0NomSOlLWamg8kyzUthYy1i4eNGaIDCOqnTOU5w5lW5JyZGortWPKWVw0sGdLaTJkzJaOLYsSrxRmFM08KE16slh0p3ZjJNya1VRqqZNqKSzdqWaqWqF6R10cgHDFcBv4dItkE/wswF+RVuVLwySNCZaGSDBiyvDs482V4ROnNpfsbxRIy2H8OzGox2k6xNGyDlfTXOCapu3459Y8snZtLFpkXv60MlSGSGTHUEyIy6btqd44e7Nr3OAaU1Z26hsyVKVPNFauNzdLNqpL7o7lBovM1YxN0h2oXOqk2bNOsSuZlZh1XLqiUSpV9WsHHa1MRLtVaHjJZ9n42crnsnCTsk1Y7bq2YbSZNS3NDFjnanqLxQzLyB2NU1TQ+SPoGCnrm7gqXDk0GZ0oaXU7FasSrxkKTk5PGKtYnKKVphXKhYVI65VTaWcp2bPA",
-              "v": "v1:nFFxcXFx6PCcUXFxcXHo8JRRcXFxcejwlFFxcXFx6PDUUXFxcXHo4NRRcXFxcejh1FFxcXFx6GnWUXFxcXHoadZRcXFxcehp9lFxcXFx6Gm2UXFxcXHoabRRcXFxcfhplFFxcXFx+GkUUXFxcXHwSRRRcXFxcfBJVFVxcXFx8EmUVfBxcXHwSZTVcHFxcfBJISk4pGRsbDApKSikNDRkMCkpKKR0NDQwcSkotDQ0ZDAhKSi0NHxkMDEpKLQ0fGQwISkotDR8ZDAxKSi0NHxkMDEpKLQ0fGQwMSkotDR8ZDAxKSi0NHxkMDEpGOxkfExwYRmYxMzc3HBpuTjs5FzMcA=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E13",
+          "start": 733.575,
+          "end": 1043.999,
+          "desc": "48A · Lee takes off his weights",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
