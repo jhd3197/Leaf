@@ -1,6 +1,7 @@
 {
  "schema": 2,
  "kind": "timeline",
+ "collection": "tv/episodes.json",
  "id": "jhd3197/leaf",
  "version": "0.3.0-draft",
  "title": "Leaf I: The Hidden Leaf",

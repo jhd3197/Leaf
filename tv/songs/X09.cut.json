@@ -1,0 +1,178 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x09-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X09 - The Long Crossing - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X09.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E22. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S11E01": {
+      "duration": 1388.72
+    },
+    "S11E02": {
+      "duration": 1388.887
+    },
+    "S11E03": {
+      "duration": 1388.97
+    },
+    "S11E04": {
+      "duration": 1389.178
+    },
+    "S11E05": {
+      "duration": 1390.639
+    },
+    "S11E06": {
+      "duration": 1389.471
+    },
+    "S11E07": {
+      "duration": 1389.262
+    },
+    "S11E08": {
+      "duration": 1389.471
+    },
+    "S11E09": {
+      "duration": 1387.469
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X09 - The Long Crossing - With songs",
+      "segments": [
+        {
+          "src": "S11E01",
+          "start": 0,
+          "end": 46.88,
+          "desc": "223 · Before the opening"
+        },
+        {
+          "src": "S11E01",
+          "start": 46.88,
+          "end": 136.845,
+          "desc": "223 · Opening credits"
+        },
+        {
+          "src": "S11E01",
+          "start": 136.845,
+          "end": 1264.35,
+          "desc": "223 · Main story"
+        },
+        {
+          "src": "S11E02",
+          "start": 0,
+          "end": 78.996,
+          "desc": "224 · Before the opening"
+        },
+        {
+          "src": "S11E02",
+          "start": 169.002,
+          "end": 1264.51,
+          "desc": "224 · Main story"
+        },
+        {
+          "src": "S11E03",
+          "start": 0,
+          "end": 201.993,
+          "desc": "225 · Before the opening"
+        },
+        {
+          "src": "S11E03",
+          "start": 292.083,
+          "end": 1264.64,
+          "desc": "225 · Main story"
+        },
+        {
+          "src": "S11E04",
+          "start": 0,
+          "end": 75.993,
+          "desc": "226 · Before the opening"
+        },
+        {
+          "src": "S11E04",
+          "start": 166.083,
+          "end": 1264.76,
+          "desc": "226 · Main story"
+        },
+        {
+          "src": "S11E05",
+          "start": 0,
+          "end": 80.038,
+          "desc": "227 · Before the opening"
+        },
+        {
+          "src": "S11E05",
+          "start": 170.128,
+          "end": 1266.22,
+          "desc": "227 · Main story"
+        },
+        {
+          "src": "S11E06",
+          "start": 0,
+          "end": 155.113,
+          "desc": "228 · Before the opening"
+        },
+        {
+          "src": "S11E06",
+          "start": 245.078,
+          "end": 1264.97,
+          "desc": "228 · Main story"
+        },
+        {
+          "src": "S11E07",
+          "start": 0,
+          "end": 239.03,
+          "desc": "229 · Before the opening"
+        },
+        {
+          "src": "S11E07",
+          "start": 328.995,
+          "end": 1264.93,
+          "desc": "229 · Main story"
+        },
+        {
+          "src": "S11E08",
+          "start": 0,
+          "end": 405.071,
+          "desc": "230 · Before the opening"
+        },
+        {
+          "src": "S11E08",
+          "start": 495.036,
+          "end": 1264.89,
+          "desc": "230 · Main story"
+        },
+        {
+          "src": "S11E09",
+          "start": 0,
+          "end": 122.205,
+          "desc": "231 · Before the opening"
+        },
+        {
+          "src": "S11E09",
+          "start": 212.212,
+          "end": 1262.68,
+          "desc": "231 · Main story"
+        },
+        {
+          "src": "S11E09",
+          "start": 1262.68,
+          "end": 1352.94,
+          "desc": "231 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

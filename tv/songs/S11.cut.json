@@ -1,0 +1,216 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s11-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S11 - The Uchiha Brothers - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S11.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E11. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S06E22": {
+      "duration": 1397.417
+    },
+    "S06E23": {
+      "duration": 1390.42
+    },
+    "S06E24": {
+      "duration": 1390.42
+    },
+    "S06E25": {
+      "duration": 1389.388
+    },
+    "S06E26": {
+      "duration": 1398.082
+    },
+    "S06E27": {
+      "duration": 1390.013
+    },
+    "S06E28": {
+      "duration": 1391.014
+    },
+    "S06E29": {
+      "duration": 1389.374
+    },
+    "S06E30": {
+      "duration": 1389.417
+    },
+    "S06E31": {
+      "duration": 1398.398
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S11 - The Uchiha Brothers - With songs",
+      "segments": [
+        {
+          "src": "S06E22",
+          "start": 0,
+          "end": 424.957,
+          "desc": "134 · Before the opening"
+        },
+        {
+          "src": "S06E22",
+          "start": 424.957,
+          "end": 514.98,
+          "desc": "134 · Opening credits"
+        },
+        {
+          "src": "S06E22",
+          "start": 514.98,
+          "end": 1207.41,
+          "desc": "134 · Main story"
+        },
+        {
+          "src": "S06E23",
+          "start": 0,
+          "end": 85.018,
+          "desc": "135 · Before the opening"
+        },
+        {
+          "src": "S06E23",
+          "start": 175.042,
+          "end": 1268.4,
+          "desc": "135 · Main story"
+        },
+        {
+          "src": "S06E24",
+          "start": 90.023,
+          "end": 1185.251,
+          "desc": "136 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E25",
+          "start": 59.457,
+          "end": 343.009,
+          "desc": "137 · Before the opening",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E25",
+          "start": 465.632,
+          "end": 1207.41,
+          "desc": "137 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S06E26",
+          "start": 0,
+          "end": 207.007,
+          "desc": "138 · Before the opening"
+        },
+        {
+          "src": "S06E26",
+          "start": 297.03,
+          "end": 1267.4,
+          "desc": "138 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E27",
+          "start": 49.679,
+          "end": 234.034,
+          "desc": "139 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S06E27",
+          "start": 323.99,
+          "end": 1267.4,
+          "desc": "139 · Main story"
+        },
+        {
+          "src": "S06E28",
+          "start": 0,
+          "end": 414.014,
+          "desc": "140 · Before the opening"
+        },
+        {
+          "src": "S06E28",
+          "start": 503.97,
+          "end": 1268.4,
+          "desc": "140 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E29",
+          "start": 60.257,
+          "end": 352.018,
+          "desc": "141 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S06E29",
+          "start": 441.975,
+          "end": 1267.4,
+          "desc": "141 · Main story"
+        },
+        {
+          "src": "S06E30",
+          "start": 0,
+          "end": 120.988,
+          "desc": "142 · Before the opening"
+        },
+        {
+          "src": "S06E30",
+          "start": 211.011,
+          "end": 1190.088,
+          "desc": "142 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E31",
+          "start": 48.343,
+          "end": 159.026,
+          "desc": "143 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S06E31",
+          "start": 248.982,
+          "end": 1268.4,
+          "desc": "143 · Main story"
+        },
+        {
+          "src": "S06E31",
+          "start": 1268.4,
+          "end": 1358.42,
+          "desc": "143 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s10-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut S10 - The Gallant - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S10.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E10. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S06E15": {
+      "duration": 1388.414
+    },
+    "S06E16": {
+      "duration": 1390.42
+    },
+    "S06E17": {
+      "duration": 1390.389
+    },
+    "S06E18": {
+      "duration": 1398.398
+    },
+    "S06E19": {
+      "duration": 1390.472
+    },
+    "S06E20": {
+      "duration": 1390.889
+    },
+    "S06E21": {
+      "duration": 1390.382
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S10 - The Gallant - With songs",
+      "segments": [
+        {
+          "src": "S06E15",
+          "start": 0.0,
+          "end": 90.023,
+          "desc": "127 · Opening credits"
+        },
+        {
+          "src": "S06E15",
+          "start": 90.023,
+          "end": 1266.4,
+          "desc": "127 · Main story"
+        },
+        {
+          "src": "S06E16",
+          "start": 90.023,
+          "end": 1268.4,
+          "desc": "128 · Main story"
+        },
+        {
+          "src": "S06E17",
+          "start": 0,
+          "end": 523.99,
+          "desc": "129 · Before the opening"
+        },
+        {
+          "src": "S06E17",
+          "start": 614.013,
+          "end": 1208.41,
+          "desc": "129 · Main story"
+        },
+        {
+          "src": "S06E18",
+          "start": 0,
+          "end": 406.072,
+          "desc": "130 · Before the opening"
+        },
+        {
+          "src": "S06E18",
+          "start": 495.962,
+          "end": 1208.41,
+          "desc": "130 · Main story"
+        },
+        {
+          "src": "S06E19",
+          "start": 0,
+          "end": 446.98,
+          "desc": "131 · Before the opening"
+        },
+        {
+          "src": "S06E19",
+          "start": 537.003,
+          "end": 1268.4,
+          "desc": "131 · Main story"
+        },
+        {
+          "src": "S06E20",
+          "start": 0,
+          "end": 381.982,
+          "desc": "132 · Before the opening"
+        },
+        {
+          "src": "S06E20",
+          "start": 472.005,
+          "end": 1208.41,
+          "desc": "132 · Main story"
+        },
+        {
+          "src": "S06E21",
+          "start": 90.023,
+          "end": 1268.23,
+          "desc": "133 · Main story"
+        },
+        {
+          "src": "S06E21",
+          "start": 1268.23,
+          "end": 1358.42,
+          "desc": "133 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

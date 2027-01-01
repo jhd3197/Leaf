@@ -1,0 +1,193 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s01-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S01 - Homecoming - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S01.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E01. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S01E01": {
+      "duration": 1388.414
+    },
+    "S01E02": {
+      "duration": 1388.414
+    },
+    "S01E03": {
+      "duration": 1388.388
+    },
+    "S01E04": {
+      "duration": 1397.397
+    },
+    "S01E05": {
+      "duration": 1389.417
+    },
+    "S01E06": {
+      "duration": 1387.07
+    },
+    "S01E07": {
+      "duration": 1389.182
+    },
+    "S01E08": {
+      "duration": 1395.923
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S01 - Homecoming - With songs",
+      "segments": [
+        {
+          "src": "S01E01",
+          "start": 0,
+          "end": 511.97,
+          "desc": "1 · Before the opening"
+        },
+        {
+          "src": "S01E01",
+          "start": 511.97,
+          "end": 602.001,
+          "desc": "1 · Opening credits"
+        },
+        {
+          "src": "S01E01",
+          "start": 602.001,
+          "end": 1199.574,
+          "desc": "1 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E02",
+          "start": 30.535,
+          "end": 119.052,
+          "desc": "2 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E02",
+          "start": 209.009,
+          "end": 1206.0,
+          "desc": "2 · Main story"
+        },
+        {
+          "src": "S01E03",
+          "start": 0,
+          "end": 116.26,
+          "desc": "3 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E03",
+          "start": 221.065,
+          "end": 732.61,
+          "desc": "3 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E03",
+          "start": 750.028,
+          "end": 1206.41,
+          "desc": "3 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E04",
+          "start": 0,
+          "end": 170.037,
+          "desc": "4 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E04",
+          "start": 325.492,
+          "end": 1207.41,
+          "desc": "4 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E05",
+          "start": 0,
+          "end": 81.014,
+          "desc": "5 · Before the opening"
+        },
+        {
+          "src": "S01E05",
+          "start": 171.038,
+          "end": 1207.41,
+          "desc": "5 · Main story"
+        },
+        {
+          "src": "S01E06",
+          "start": 0,
+          "end": 175.578,
+          "desc": "6 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E06",
+          "start": 293.896,
+          "end": 1205.07,
+          "desc": "6 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E07",
+          "start": 90.023,
+          "end": 1207.21,
+          "desc": "7 · Main story"
+        },
+        {
+          "src": "S01E08",
+          "start": 0,
+          "end": 121.989,
+          "desc": "8 · Before the opening"
+        },
+        {
+          "src": "S01E08",
+          "start": 212.012,
+          "end": 1205.94,
+          "desc": "8 · Main story"
+        },
+        {
+          "src": "S01E08",
+          "start": 1205.94,
+          "end": 1295.96,
+          "desc": "8 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x17-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X17 - Kakashi in the ANBU - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X17.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E30. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S16E01": {
+      "duration": 1383.87
+    },
+    "S16E02": {
+      "duration": 1385.533
+    },
+    "S16E03": {
+      "duration": 1384.702
+    },
+    "S16E04": {
+      "duration": 1384.531
+    },
+    "S16E05": {
+      "duration": 1383.315
+    },
+    "S16E06": {
+      "duration": 1381.033
+    },
+    "S16E07": {
+      "duration": 1384.894
+    },
+    "S16E08": {
+      "duration": 1384.894
+    },
+    "S16E09": {
+      "duration": 1386.366
+    },
+    "S16E10": {
+      "duration": 1385.619
+    },
+    "S16E11": {
+      "duration": 1385.149
+    },
+    "S16E12": {
+      "duration": 1386.11
+    },
+    "S16E13": {
+      "duration": 1386.494
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X17 - Kakashi in the ANBU - With songs",
+      "segments": [
+        {
+          "src": "S16E01",
+          "start": 0,
+          "end": 54.054,
+          "desc": "349 · Before the opening"
+        },
+        {
+          "src": "S16E01",
+          "start": 54.054,
+          "end": 142.601,
+          "desc": "349 · Opening credits"
+        },
+        {
+          "src": "S16E01",
+          "start": 142.601,
+          "end": 1263.47,
+          "desc": "349 · Main story"
+        },
+        {
+          "src": "S16E02",
+          "start": 90.132,
+          "end": 1264.97,
+          "desc": "350 · Main story"
+        },
+        {
+          "src": "S16E03",
+          "start": 89.923,
+          "end": 1264.14,
+          "desc": "351 · Main story"
+        },
+        {
+          "src": "S16E04",
+          "start": 89.756,
+          "end": 1264.35,
+          "desc": "352 · Main story"
+        },
+        {
+          "src": "S16E05",
+          "start": 89.255,
+          "end": 1263.43,
+          "desc": "353 · Main story"
+        },
+        {
+          "src": "S16E06",
+          "start": 89.714,
+          "end": 1261.47,
+          "desc": "354 · Main story"
+        },
+        {
+          "src": "S16E07",
+          "start": 89.714,
+          "end": 1264.26,
+          "desc": "355 · Main story"
+        },
+        {
+          "src": "S16E08",
+          "start": 89.839,
+          "end": 1264.26,
+          "desc": "356 · Main story"
+        },
+        {
+          "src": "S16E09",
+          "start": 91.008,
+          "end": 1265.47,
+          "desc": "357 · Main story"
+        },
+        {
+          "src": "S16E10",
+          "start": 90.632,
+          "end": 1264.72,
+          "desc": "358 · Main story"
+        },
+        {
+          "src": "S16E11",
+          "start": 91.008,
+          "end": 1264.26,
+          "desc": "359 · Main story"
+        },
+        {
+          "src": "S16E12",
+          "start": 91.008,
+          "end": 1265.22,
+          "desc": "360 · Main story"
+        },
+        {
+          "src": "S16E13",
+          "start": 91.008,
+          "end": 1265.64,
+          "desc": "361 · Main story"
+        },
+        {
+          "src": "S16E13",
+          "start": 1265.64,
+          "end": 1355.48,
+          "desc": "361 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s05-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S05 - The Reunion - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S05.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E05. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S02E13": {
+      "duration": 1389.417
+    },
+    "S02E14": {
+      "duration": 1388.414
+    },
+    "S02E15": {
+      "duration": 1389.389
+    },
+    "S02E16": {
+      "duration": 1396.396
+    },
+    "S02E17": {
+      "duration": 1388.414
+    },
+    "S02E18": {
+      "duration": 1388.414
+    },
+    "S02E19": {
+      "duration": 1389.389
+    },
+    "S02E20": {
+      "duration": 1389.417
+    },
+    "S02E21": {
+      "duration": 1398.398
+    },
+    "S03E01": {
+      "duration": 1389.971
+    },
+    "S03E02": {
+      "duration": 1387.411
+    },
+    "S03E03": {
+      "duration": 1389.382
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S05 - The Reunion - With songs",
+      "segments": [
+        {
+          "src": "S02E13",
+          "start": 0,
+          "end": 211.011,
+          "desc": "45 · Before the opening"
+        },
+        {
+          "src": "S02E13",
+          "start": 211.011,
+          "end": 300.967,
+          "desc": "45 · Opening credits"
+        },
+        {
+          "src": "S02E13",
+          "start": 300.967,
+          "end": 1207.41,
+          "desc": "45 · Main story"
+        },
+        {
+          "src": "S02E14",
+          "start": 0,
+          "end": 272.005,
+          "desc": "46 · Before the opening"
+        },
+        {
+          "src": "S02E14",
+          "start": 362.028,
+          "end": 1206.41,
+          "desc": "46 · Main story"
+        },
+        {
+          "src": "S02E15",
+          "start": 0,
+          "end": 127.995,
+          "desc": "47 · Before the opening"
+        },
+        {
+          "src": "S02E15",
+          "start": 218.018,
+          "end": 1207.41,
+          "desc": "47 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S02E16",
+          "start": 16.016,
+          "end": 59.059,
+          "desc": "48 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S02E16",
+          "start": 149.082,
+          "end": 1206.41,
+          "desc": "48 · Main story"
+        },
+        {
+          "src": "S02E17",
+          "start": 0,
+          "end": 96.029,
+          "desc": "49 · Before the opening"
+        },
+        {
+          "src": "S02E17",
+          "start": 185.986,
+          "end": 1206.41,
+          "desc": "49 · Main story"
+        },
+        {
+          "src": "S02E18",
+          "start": 0,
+          "end": 321.988,
+          "desc": "50 · Before the opening"
+        },
+        {
+          "src": "S02E18",
+          "start": 412.012,
+          "end": 1206.41,
+          "desc": "50 · Main story"
+        },
+        {
+          "src": "S02E19",
+          "start": 0,
+          "end": 20.02,
+          "desc": "51 · Before the opening"
+        },
+        {
+          "src": "S02E19",
+          "start": 110.043,
+          "end": 1207.41,
+          "desc": "51 · Main story"
+        },
+        {
+          "src": "S02E20",
+          "start": 90.023,
+          "end": 1207.41,
+          "desc": "52 · Main story"
+        },
+        {
+          "src": "S02E21",
+          "start": 0,
+          "end": 98.031,
+          "desc": "53 · Before the opening"
+        },
+        {
+          "src": "S02E21",
+          "start": 188.055,
+          "end": 1208.41,
+          "desc": "53 · Main story"
+        },
+        {
+          "src": "S03E01",
+          "start": 0,
+          "end": 124.992,
+          "desc": "54 · Before the opening"
+        },
+        {
+          "src": "S03E01",
+          "start": 215.015,
+          "end": 1207.41,
+          "desc": "54 · Main story"
+        },
+        {
+          "src": "S03E02",
+          "start": 0,
+          "end": 75.008,
+          "desc": "55 · Before the opening"
+        },
+        {
+          "src": "S03E02",
+          "start": 165.032,
+          "end": 1265.0,
+          "desc": "55 · Main story"
+        },
+        {
+          "src": "S03E03",
+          "start": 0,
+          "end": 98.031,
+          "desc": "56 · Before the opening"
+        },
+        {
+          "src": "S03E03",
+          "start": 187.988,
+          "end": 1207.41,
+          "desc": "56 · Main story"
+        },
+        {
+          "src": "S03E03",
+          "start": 1207.41,
+          "end": 1297.43,
+          "desc": "56 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s21-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S21 - The Reanimated Kage - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S21.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E21. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S14E01": {
+      "duration": 1386.985
+    },
+    "S14E02": {
+      "duration": 1386.366
+    },
+    "S14E03": {
+      "duration": 1386.366
+    },
+    "S14E04": {
+      "duration": 1385.854
+    },
+    "S14E05": {
+      "duration": 1386.11
+    },
+    "S14E06": {
+      "duration": 1385.812
+    },
+    "S14E07": {
+      "duration": 1385.705
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S21 - The Reanimated Kage - With songs",
+      "segments": [
+        {
+          "src": "S14E01",
+          "start": 0,
+          "end": 181.056,
+          "desc": "296 · Before the opening"
+        },
+        {
+          "src": "S14E01",
+          "start": 181.056,
+          "end": 271.062,
+          "desc": "296 · Opening credits"
+        },
+        {
+          "src": "S14E01",
+          "start": 271.062,
+          "end": 1265.93,
+          "desc": "296 · Main story"
+        },
+        {
+          "src": "S14E02",
+          "start": 91.007,
+          "end": 1265.6,
+          "desc": "297 · Main story"
+        },
+        {
+          "src": "S14E03",
+          "start": 0,
+          "end": 160.035,
+          "desc": "298 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S14E03",
+          "start": 270.187,
+          "end": 1265.68,
+          "desc": "298 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S14E04",
+          "start": 0,
+          "end": 152.027,
+          "desc": "299 · Before the opening"
+        },
+        {
+          "src": "S14E04",
+          "start": 241.95,
+          "end": 1265.31,
+          "desc": "299 · Main story"
+        },
+        {
+          "src": "S14E05",
+          "start": 0,
+          "end": 111.069,
+          "desc": "300 · Before the opening"
+        },
+        {
+          "src": "S14E05",
+          "start": 201.034,
+          "end": 1265.51,
+          "desc": "300 · Main story"
+        },
+        {
+          "src": "S14E06",
+          "start": 0,
+          "end": 99.057,
+          "desc": "301 · Before the opening"
+        },
+        {
+          "src": "S14E06",
+          "start": 188.98,
+          "end": 1265.39,
+          "desc": "301 · Main story"
+        },
+        {
+          "src": "S14E07",
+          "start": 0,
+          "end": 158.033,
+          "desc": "302 · Before the opening"
+        },
+        {
+          "src": "S14E07",
+          "start": 247.956,
+          "end": 1265.14,
+          "desc": "302 · Main story"
+        },
+        {
+          "src": "S14E07",
+          "start": 1265.14,
+          "end": 1354.64,
+          "desc": "302 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

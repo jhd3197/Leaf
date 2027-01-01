@@ -1,0 +1,208 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x10-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X10 - The Road to the Island - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X10.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E23. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S11E10": {
+      "duration": 1389.012
+    },
+    "S11E11": {
+      "duration": 1389.721
+    },
+    "S11E12": {
+      "duration": 1389.803
+    },
+    "S11E13": {
+      "duration": 1388.72
+    },
+    "S11E14": {
+      "duration": 1390.013
+    },
+    "S11E15": {
+      "duration": 1389.053
+    },
+    "S11E16": {
+      "duration": 1389.512
+    },
+    "S11E17": {
+      "duration": 1389.346
+    },
+    "S11E18": {
+      "duration": 1390.68
+    },
+    "S11E19": {
+      "duration": 1389.387
+    },
+    "S11E20": {
+      "duration": 1388.845
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X10 - The Road to the Island - With songs",
+      "segments": [
+        {
+          "src": "S11E10",
+          "start": 0,
+          "end": 140.098,
+          "desc": "232 · Before the opening"
+        },
+        {
+          "src": "S11E10",
+          "start": 140.098,
+          "end": 230.063,
+          "desc": "232 · Opening credits"
+        },
+        {
+          "src": "S11E10",
+          "start": 230.063,
+          "end": 1264.76,
+          "desc": "232 · Main story"
+        },
+        {
+          "src": "S11E11",
+          "start": 0,
+          "end": 189.981,
+          "desc": "233 · Before the opening"
+        },
+        {
+          "src": "S11E11",
+          "start": 280.03,
+          "end": 1265.14,
+          "desc": "233 · Main story"
+        },
+        {
+          "src": "S11E12",
+          "start": 0,
+          "end": 99.016,
+          "desc": "234 · Before the opening"
+        },
+        {
+          "src": "S11E12",
+          "start": 188.98,
+          "end": 1265.26,
+          "desc": "234 · Main story"
+        },
+        {
+          "src": "S11E13",
+          "start": 0,
+          "end": 123.915,
+          "desc": "235 · Before the opening"
+        },
+        {
+          "src": "S11E13",
+          "start": 213.922,
+          "end": 1264.6,
+          "desc": "235 · Main story"
+        },
+        {
+          "src": "S11E14",
+          "start": 0,
+          "end": 45.003,
+          "desc": "236 · Before the opening"
+        },
+        {
+          "src": "S11E14",
+          "start": 134.968,
+          "end": 1265.47,
+          "desc": "236 · Main story"
+        },
+        {
+          "src": "S11E15",
+          "start": 0,
+          "end": 172.047,
+          "desc": "237 · Before the opening"
+        },
+        {
+          "src": "S11E15",
+          "start": 262.053,
+          "end": 1264.81,
+          "desc": "237 · Main story"
+        },
+        {
+          "src": "S11E16",
+          "start": 0,
+          "end": 108.025,
+          "desc": "238 · Before the opening"
+        },
+        {
+          "src": "S11E16",
+          "start": 197.989,
+          "end": 1264.81,
+          "desc": "238 · Main story"
+        },
+        {
+          "src": "S11E17",
+          "start": 0,
+          "end": 206.998,
+          "desc": "239 · Before the opening"
+        },
+        {
+          "src": "S11E17",
+          "start": 297.088,
+          "end": 1264.89,
+          "desc": "239 · Main story"
+        },
+        {
+          "src": "S11E18",
+          "start": 0,
+          "end": 174.674,
+          "desc": "240 · Before the opening"
+        },
+        {
+          "src": "S11E18",
+          "start": 264.639,
+          "end": 1266.31,
+          "desc": "240 · Main story"
+        },
+        {
+          "src": "S11E19",
+          "start": 0,
+          "end": 248.999,
+          "desc": "241 · Before the opening"
+        },
+        {
+          "src": "S11E19",
+          "start": 339.005,
+          "end": 1265.18,
+          "desc": "241 · Main story"
+        },
+        {
+          "src": "S11E20",
+          "start": 0,
+          "end": 272.105,
+          "desc": "242 · Before the opening"
+        },
+        {
+          "src": "S11E20",
+          "start": 362.028,
+          "end": 1264.43,
+          "desc": "242 · Main story"
+        },
+        {
+          "src": "S11E20",
+          "start": 1264.43,
+          "end": 1354.1,
+          "desc": "242 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

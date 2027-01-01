@@ -1,0 +1,196 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x04-songs",
+  "version": "0.1.0-draft",
+  "type": "movie",
+  "title": "Leaf Cut X04 - The Sealing Barrier - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X04.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E17. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S05E14": {
+      "duration": 1389.417
+    },
+    "S05E15": {
+      "duration": 1390.377
+    },
+    "S05E16": {
+      "duration": 1397.396
+    },
+    "S05E17": {
+      "duration": 1390.078
+    },
+    "S05E18": {
+      "duration": 1390.582
+    },
+    "S05E19": {
+      "duration": 1390.377
+    },
+    "S05E20": {
+      "duration": 1397.737
+    },
+    "S05E21": {
+      "duration": 1388.414
+    },
+    "S05E22": {
+      "duration": 1388.499
+    },
+    "S05E23": {
+      "duration": 1390.764
+    },
+    "S05E24": {
+      "duration": 1398.398
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X04 - The Sealing Barrier - With songs",
+      "segments": [
+        {
+          "src": "S05E14",
+          "start": 0,
+          "end": 169.036,
+          "desc": "102 · Before the opening"
+        },
+        {
+          "src": "S05E14",
+          "start": 169.036,
+          "end": 259.059,
+          "desc": "102 · Opening credits"
+        },
+        {
+          "src": "S05E14",
+          "start": 259.059,
+          "end": 1267.4,
+          "desc": "102 · Main story"
+        },
+        {
+          "src": "S05E15",
+          "start": 0,
+          "end": 218.018,
+          "desc": "103 · Before the opening"
+        },
+        {
+          "src": "S05E15",
+          "start": 308.041,
+          "end": 1208.41,
+          "desc": "103 · Main story"
+        },
+        {
+          "src": "S05E16",
+          "start": 90.023,
+          "end": 1267.4,
+          "desc": "104 · Main story"
+        },
+        {
+          "src": "S05E17",
+          "start": 0,
+          "end": 196.063,
+          "desc": "105 · Before the opening"
+        },
+        {
+          "src": "S05E17",
+          "start": 286.019,
+          "end": 1208.41,
+          "desc": "105 · Main story"
+        },
+        {
+          "src": "S05E18",
+          "start": 0,
+          "end": 43.377,
+          "desc": "106 · Before the opening"
+        },
+        {
+          "src": "S05E18",
+          "start": 133.334,
+          "end": 1268.73,
+          "desc": "106 · Main story"
+        },
+        {
+          "src": "S05E19",
+          "start": 0,
+          "end": 298.365,
+          "desc": "107 · Before the opening"
+        },
+        {
+          "src": "S05E19",
+          "start": 388.322,
+          "end": 1268.4,
+          "desc": "107 · Main story"
+        },
+        {
+          "src": "S05E20",
+          "start": 0,
+          "end": 166.367,
+          "desc": "108 · Before the opening"
+        },
+        {
+          "src": "S05E20",
+          "start": 256.322,
+          "end": 1207.74,
+          "desc": "108 · Main story"
+        },
+        {
+          "src": "S05E21",
+          "start": 0,
+          "end": 139.006,
+          "desc": "109 · Before the opening"
+        },
+        {
+          "src": "S05E21",
+          "start": 229.029,
+          "end": 1206.41,
+          "desc": "109 · Main story"
+        },
+        {
+          "src": "S05E22",
+          "start": 0,
+          "end": 242.976,
+          "desc": "110 · Before the opening"
+        },
+        {
+          "src": "S05E22",
+          "start": 332.999,
+          "end": 1206.41,
+          "desc": "110 · Main story"
+        },
+        {
+          "src": "S05E23",
+          "start": 0,
+          "end": 133.0,
+          "desc": "111 · Before the opening"
+        },
+        {
+          "src": "S05E23",
+          "start": 223.023,
+          "end": 1268.4,
+          "desc": "111 · Main story"
+        },
+        {
+          "src": "S05E24",
+          "start": 90.023,
+          "end": 1268.4,
+          "desc": "112 · Main story"
+        },
+        {
+          "src": "S05E24",
+          "start": 1268.4,
+          "end": 1358.42,
+          "desc": "112 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

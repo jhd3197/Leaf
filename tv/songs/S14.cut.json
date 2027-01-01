@@ -1,0 +1,185 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s14-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S14 - The Five Kage Summit - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S14.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E14. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S10E01": {
+      "duration": 1391.806
+    },
+    "S10E02": {
+      "duration": 1390.483
+    },
+    "S10E03": {
+      "duration": 1391.144
+    },
+    "S10E04": {
+      "duration": 1390.418
+    },
+    "S10E05": {
+      "duration": 1390.484
+    },
+    "S10E06": {
+      "duration": 1391.571
+    },
+    "S10E07": {
+      "duration": 1390.847
+    },
+    "S10E08": {
+      "duration": 1390.611
+    },
+    "S10E09": {
+      "duration": 1391.7
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S14 - The Five Kage Summit - With songs",
+      "segments": [
+        {
+          "src": "S10E01",
+          "start": 0,
+          "end": 112.779,
+          "desc": "197 · Before the opening"
+        },
+        {
+          "src": "S10E01",
+          "start": 112.779,
+          "end": 202.494,
+          "desc": "197 · Opening credits"
+        },
+        {
+          "src": "S10E01",
+          "start": 202.494,
+          "end": 1265.975,
+          "desc": "197 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S10E02",
+          "start": 55.678,
+          "end": 224.891,
+          "desc": "198 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S10E02",
+          "start": 314.606,
+          "end": 1266.85,
+          "desc": "198 · Main story"
+        },
+        {
+          "src": "S10E03",
+          "start": 0,
+          "end": 346.888,
+          "desc": "199 · Before the opening"
+        },
+        {
+          "src": "S10E03",
+          "start": 436.645,
+          "end": 1267.56,
+          "desc": "199 · Main story"
+        },
+        {
+          "src": "S10E04",
+          "start": 0,
+          "end": 518.852,
+          "desc": "200 · Before the opening"
+        },
+        {
+          "src": "S10E04",
+          "start": 608.107,
+          "end": 1266.68,
+          "desc": "200 · Main story"
+        },
+        {
+          "src": "S10E05",
+          "start": 0,
+          "end": 64.855,
+          "desc": "201 · Before the opening"
+        },
+        {
+          "src": "S10E05",
+          "start": 154.613,
+          "end": 1266.77,
+          "desc": "201 · Main story"
+        },
+        {
+          "src": "S10E06",
+          "start": 0,
+          "end": 275.942,
+          "desc": "202 · Before the opening"
+        },
+        {
+          "src": "S10E06",
+          "start": 365.657,
+          "end": 1267.81,
+          "desc": "202 · Main story"
+        },
+        {
+          "src": "S10E07",
+          "start": 0,
+          "end": 378.044,
+          "desc": "203 · Before the opening"
+        },
+        {
+          "src": "S10E07",
+          "start": 467.467,
+          "end": 1267.18,
+          "desc": "203 · Main story"
+        },
+        {
+          "src": "S10E08",
+          "start": 0,
+          "end": 276.902,
+          "desc": "204 · Before the opening"
+        },
+        {
+          "src": "S10E08",
+          "start": 366.658,
+          "end": 1266.93,
+          "desc": "204 · Main story"
+        },
+        {
+          "src": "S10E09",
+          "start": 0,
+          "end": 370.036,
+          "desc": "205 · Before the opening"
+        },
+        {
+          "src": "S10E09",
+          "start": 459.709,
+          "end": 1267.93,
+          "desc": "205 · Main story"
+        },
+        {
+          "src": "S10E09",
+          "start": 1267.93,
+          "end": 1357.11,
+          "desc": "205 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

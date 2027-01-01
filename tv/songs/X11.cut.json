@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-x11-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut X11 - The Rivals - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/X11.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S00E24. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S12E15": {
+      "duration": 1389.971
+    },
+    "S12E16": {
+      "duration": 1389.553
+    },
+    "S12E17": {
+      "duration": 1389.053
+    },
+    "S12E18": {
+      "duration": 1390.18
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut X11 - The Rivals - With songs",
+      "segments": [
+        {
+          "src": "S12E15",
+          "start": 0,
+          "end": 216.967,
+          "desc": "257 · Before the opening"
+        },
+        {
+          "src": "S12E15",
+          "start": 216.967,
+          "end": 306.932,
+          "desc": "257 · Opening credits"
+        },
+        {
+          "src": "S12E15",
+          "start": 306.932,
+          "end": 1264.85,
+          "desc": "257 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S12E16",
+          "start": 30.28,
+          "end": 131.006,
+          "desc": "258 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S12E16",
+          "start": 221.012,
+          "end": 1264.68,
+          "desc": "258 · Main story"
+        },
+        {
+          "src": "S12E17",
+          "start": 0,
+          "end": 170.087,
+          "desc": "259 · Before the opening"
+        },
+        {
+          "src": "S12E17",
+          "start": 260.051,
+          "end": 1264.39,
+          "desc": "259 · Main story"
+        },
+        {
+          "src": "S12E18",
+          "start": 0,
+          "end": 216.091,
+          "desc": "260 · Before the opening"
+        },
+        {
+          "src": "S12E18",
+          "start": 306.056,
+          "end": 1265.51,
+          "desc": "260 · Main story"
+        },
+        {
+          "src": "S12E18",
+          "start": 1265.51,
+          "end": 1355.44,
+          "desc": "260 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

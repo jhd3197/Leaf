@@ -1,0 +1,144 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s09-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S09 - The Hunt - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S09.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E09. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S06E09": {
+      "duration": 1390.718
+    },
+    "S06E10": {
+      "duration": 1396.499
+    },
+    "S06E11": {
+      "duration": 1388.414
+    },
+    "S06E12": {
+      "duration": 1390.013
+    },
+    "S06E13": {
+      "duration": 1389.374
+    },
+    "S06E14": {
+      "duration": 1397.395
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S09 - The Hunt - With songs",
+      "segments": [
+        {
+          "src": "S06E09",
+          "start": 0,
+          "end": 408.342,
+          "desc": "121 · Before the opening"
+        },
+        {
+          "src": "S06E09",
+          "start": 408.342,
+          "end": 498.298,
+          "desc": "121 · Opening credits"
+        },
+        {
+          "src": "S06E09",
+          "start": 498.298,
+          "end": 1208.74,
+          "desc": "121 · Main story"
+        },
+        {
+          "src": "S06E10",
+          "start": 0,
+          "end": 205.005,
+          "desc": "122 · Before the opening"
+        },
+        {
+          "src": "S06E10",
+          "start": 295.028,
+          "end": 1206.41,
+          "desc": "122 · Main story"
+        },
+        {
+          "src": "S06E11",
+          "start": 0,
+          "end": 27.945,
+          "desc": "123 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E11",
+          "start": 134.922,
+          "end": 1262.67,
+          "desc": "123 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E12",
+          "start": 48.198,
+          "end": 148.015,
+          "desc": "124 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S06E12",
+          "start": 238.038,
+          "end": 1267.4,
+          "desc": "124 · Main story"
+        },
+        {
+          "src": "S06E13",
+          "start": 0,
+          "end": 197.998,
+          "desc": "125 · Before the opening"
+        },
+        {
+          "src": "S06E13",
+          "start": 288.021,
+          "end": 1267.4,
+          "desc": "125 · Main story"
+        },
+        {
+          "src": "S06E14",
+          "start": 0,
+          "end": 63.997,
+          "desc": "126 · Before the opening"
+        },
+        {
+          "src": "S06E14",
+          "start": 154.021,
+          "end": 1207.41,
+          "desc": "126 · Main story"
+        },
+        {
+          "src": "S06E14",
+          "start": 1207.41,
+          "end": 1297.43,
+          "desc": "126 · Closing credits"
+        }
+      ]
+    }
+  ]
+}

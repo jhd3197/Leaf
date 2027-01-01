@@ -1,0 +1,279 @@
+{
+  "schema": 2,
+  "kind": "timeline",
+  "id": "leaf-tv-s03-songs",
+  "version": "0.1.1-draft",
+  "type": "movie",
+  "title": "Leaf Cut S03 - The Hundred Puppets - With songs",
+  "series": {
+    "title": "Leaf II",
+    "tvdb_id": 79824
+  },
+  "poster": "https://raw.githubusercontent.com/jhd3197/leaf/HEAD/tv/art/S03.jpg",
+  "credits": {
+    "author": "jhd3197",
+    "based_on": "Chapter timings from the second series",
+    "license": "CC-BY-4.0"
+  },
+  "notes": [
+    "TV edition draft. S02E03. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+  ],
+  "sources": {
+    "S01E19": {
+      "duration": 1389.054
+    },
+    "S01E20": {
+      "duration": 1394.394
+    },
+    "S01E21": {
+      "duration": 1389.075
+    },
+    "S01E22": {
+      "duration": 1390.418
+    },
+    "S01E23": {
+      "duration": 1387.053
+    },
+    "S01E24": {
+      "duration": 1395.095
+    },
+    "S01E25": {
+      "duration": 1388.136
+    },
+    "S01E26": {
+      "duration": 1388.414
+    },
+    "S01E27": {
+      "duration": 1388.053
+    },
+    "S01E28": {
+      "duration": 1396.99
+    },
+    "S01E29": {
+      "duration": 1388.414
+    },
+    "S01E30": {
+      "duration": 1390.418
+    },
+    "S01E31": {
+      "duration": 1388.388
+    },
+    "S01E32": {
+      "duration": 1398.398
+    }
+  },
+  "parts": [
+    {
+      "title": "Leaf Cut S03 - The Hundred Puppets - With songs",
+      "segments": [
+        {
+          "src": "S01E19",
+          "start": 0,
+          "end": 172.038,
+          "desc": "19 · Before the opening"
+        },
+        {
+          "src": "S01E19",
+          "start": 172.038,
+          "end": 261.995,
+          "desc": "19 · Opening credits"
+        },
+        {
+          "src": "S01E19",
+          "start": 261.995,
+          "end": 1207.07,
+          "desc": "19 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E20",
+          "start": 51.385,
+          "end": 181.982,
+          "desc": "20 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E20",
+          "start": 272.005,
+          "end": 1204.975,
+          "desc": "20 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E21",
+          "start": 26.135,
+          "end": 274.007,
+          "desc": "21 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E21",
+          "start": 363.964,
+          "end": 1207.07,
+          "desc": "21 · Main story"
+        },
+        {
+          "src": "S01E22",
+          "start": 0,
+          "end": 224.024,
+          "desc": "22 · Before the opening"
+        },
+        {
+          "src": "S01E22",
+          "start": 314.047,
+          "end": 1188.868,
+          "desc": "22 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E23",
+          "start": 47.131,
+          "end": 373.974,
+          "desc": "23 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E23",
+          "start": 463.997,
+          "end": 1205.07,
+          "desc": "23 · Main story"
+        },
+        {
+          "src": "S01E24",
+          "start": 0,
+          "end": 187.987,
+          "desc": "24 · Before the opening"
+        },
+        {
+          "src": "S01E24",
+          "start": 278.011,
+          "end": 664.217,
+          "desc": "24 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E24",
+          "start": 703.056,
+          "end": 1205.07,
+          "desc": "24 · Main story",
+          "note": "Continue after the omitted replay.",
+          "audio": {
+            "fade_in": 0.012
+          }
+        },
+        {
+          "src": "S01E25",
+          "start": 0,
+          "end": 331.998,
+          "desc": "25 · Before the opening"
+        },
+        {
+          "src": "S01E25",
+          "start": 422.022,
+          "end": 1206.14,
+          "desc": "25 · Main story"
+        },
+        {
+          "src": "S01E26",
+          "start": 0,
+          "end": 117.05,
+          "desc": "26 · Before the opening"
+        },
+        {
+          "src": "S01E26",
+          "start": 207.007,
+          "end": 1206.47,
+          "desc": "26 · Main story"
+        },
+        {
+          "src": "S01E27",
+          "start": 0,
+          "end": 159.026,
+          "desc": "27 · Before the opening"
+        },
+        {
+          "src": "S01E27",
+          "start": 248.982,
+          "end": 1206.07,
+          "desc": "27 · Main story"
+        },
+        {
+          "src": "S01E28",
+          "start": 0,
+          "end": 298.031,
+          "desc": "28 · Before the opening"
+        },
+        {
+          "src": "S01E28",
+          "start": 387.988,
+          "end": 1207.01,
+          "desc": "28 · Main story"
+        },
+        {
+          "src": "S01E29",
+          "start": 0,
+          "end": 299.032,
+          "desc": "29 · Before the opening"
+        },
+        {
+          "src": "S01E29",
+          "start": 388.989,
+          "end": 1206.34,
+          "desc": "29 · Main story"
+        },
+        {
+          "src": "S01E30",
+          "start": 0,
+          "end": 205.005,
+          "desc": "30 · Before the opening"
+        },
+        {
+          "src": "S01E30",
+          "start": 295.028,
+          "end": 1208.41,
+          "desc": "30 · Main story"
+        },
+        {
+          "src": "S01E31",
+          "start": 90.023,
+          "end": 1206.41,
+          "desc": "31 · Main story"
+        },
+        {
+          "src": "S01E32",
+          "start": 0,
+          "end": 203.003,
+          "desc": "32 · Before the opening"
+        },
+        {
+          "src": "S01E32",
+          "start": 293.026,
+          "end": 1208.41,
+          "desc": "32 · Main story"
+        },
+        {
+          "src": "S01E32",
+          "start": 1208.41,
+          "end": 1298.43,
+          "desc": "32 · Closing credits"
+        }
+      ]
+    }
+  ]
+}
