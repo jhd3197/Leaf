@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s09-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S09 - The Hunt - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E09. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S06E09": {
@@ -105,14 +106,30 @@
         {
           "src": "S06E12",
           "start": 238.038,
-          "end": 1267.4,
-          "desc": "124 · Main story"
+          "end": 405.851,
+          "desc": "124 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S06E12",
+          "start": 494.426,
+          "end": 1263.195,
+          "desc": "124 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S06E13",
-          "start": 0,
+          "start": 73.562,
           "end": 197.998,
-          "desc": "125 · Before the opening"
+          "desc": "125 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S06E13",

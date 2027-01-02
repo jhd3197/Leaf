@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s07",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S07 - Shikamaru’s Plan",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E07. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S04E12": {
@@ -55,14 +56,20 @@
         {
           "src": "S04E12",
           "start": 193.994,
-          "end": 1206.0,
-          "desc": "83 · Main story"
+          "end": 1195.832,
+          "desc": "83 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S04E13",
-          "start": 0,
+          "start": 67.207,
           "end": 122.322,
-          "desc": "84 · Before the opening"
+          "desc": "84 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E13",
@@ -92,38 +99,56 @@
         {
           "src": "S04E14",
           "start": 151.017,
-          "end": 1267.07,
-          "desc": "85 · Main story"
+          "end": 1235.256,
+          "desc": "85 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S04E15",
-          "start": 0,
+          "start": 106.852,
           "end": 204.003,
-          "desc": "86 · Before the opening"
+          "desc": "86 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E15",
           "start": 294.027,
-          "end": 1207.41,
-          "desc": "86 · Main story"
+          "end": 1193.293,
+          "desc": "86 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S04E16",
-          "start": 0,
+          "start": 92.55,
           "end": 125.325,
-          "desc": "87 · Before the opening"
+          "desc": "87 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E16",
           "start": 215.348,
-          "end": 1207.41,
-          "desc": "87 · Main story"
+          "end": 1185.239,
+          "desc": "87 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S04E17",
-          "start": 0,
+          "start": 42.829,
           "end": 154.354,
-          "desc": "88 · Before the opening"
+          "desc": "88 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E17",

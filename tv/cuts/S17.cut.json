@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s17",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S17 - The Island",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E17. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E17. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S12E01": {
@@ -78,14 +79,20 @@
         {
           "src": "S12E03",
           "start": 240.198,
-          "end": 1264.89,
-          "desc": "245 · Main story"
+          "end": 1263.269,
+          "desc": "245 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S12E04",
-          "start": 0,
+          "start": 8.639,
           "end": 188.021,
-          "desc": "246 · Before the opening"
+          "desc": "246 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S12E04",

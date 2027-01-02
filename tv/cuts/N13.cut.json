@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n13",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N13 - The Final Valley",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E13. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E13. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S03E45": {
@@ -105,33 +106,19 @@
         {
           "src": "S03E47",
           "start": 206.837,
-          "end": 1265.311,
+          "end": 1253.762,
           "desc": "130B · A father takes an interest in his younger son's training",
-          "anchors": {
-            "start": {
-              "a": "a1:4aVOWrfUtErdaXqz3Btyha60blpzIZra9Op226j1hMuZ0a1VhJurUa1Jmq3qy5lVcaur2Z5haPWSlEjRUoztUmsipWqs2LVMRJVWUzJVbjlKnSsrVLcy10cdlrWUUvUxtbSqqyZpqpI4uaqlxFJGpMMSRZWJFRwWyWubFumJV0qs1rXTiyY2mqaObK0rqbZnZJdpxNlLV1XK6qWmFaHa0kq3wqws62iY7FPUkXVYi3M21XW1qvprWScaVm6yvVhKWpKiNpKLK2va1qUVpkSZWe9STWV3pSaUqJxsJMj5LMhjpVVmX2bpOnTvdXcqp1NTq1soaa1iWyi68tLTUF6lXkqdN2MUqR4lqKNGo1L61VkGbVYkxLbJimmSYlO1FMU1WbZpqdA1KRSrOkVGyh63Tuw7VVLJfFWltUdKNqypwyremUqnkydRUEZ0x6LVTW1jItLm2hanqq3KJVaqVZKhmVZJ11buXFM0YJMy1KKkRk2zaXQqYmtoydbdZFKA",
-              "v": "v1:M1pJRYkRIUEzUllBixMhQTMS2UGLEyFBMxLRQ4sTIUEzMtFDixIhQzMyUUOLAiNDMjJRU4sCA0MyMlFTigIDQzIyEVKKCgNDNzIRUo4GAwM3NhFShgYDATc2FVKGBgMBNzYVUgYGAwE3NjVSRgYDAzc2NVKGBgcDJTQ0UoYGBwPn1ry789e2/udWXNnz09r2915e2XvLWnbxf15ZeWtbdvNrXll5a1t/8SsubHllfzv5ry5sOWUtO/i/Liw8NS07ebUuLjy1LT99lZe2vLW9PXzXl7a+spad/NaXlp6alp283peXHtqWnzzKS5te2t6ePmtL297Z285+a0vLj8nLzg=="
-            },
-            "end": {
-              "a": "a1:RKpa6syriraqCuVp9jnccZUqy5Tq2i8Yr620ctOOWNGRSWlcskSwYo1vMFZSlbrqrmHSR6rMVaVUVEjtMRjNSKsroqzsT7Ki09q2WU0OTUm1FtSWhyrlROiZuJaspVpVTfxF1TW3TWqGsk0OrqsilwpparZLqcxLYqPVatUZSzlIs6UtsjRjEgdzSqUqSbZpUlvqcxCptvisrpuz3aMxFSYVVGKbNAAAAAAAAAAAAAAAAAAAHOuO2qOxrZyl5FZT5LVZGS7daq8yRlSWXTTGGxVznMSiqxM8xy1WKMoGMvRUFW5toUyTppUqKytECp5dNWTRVlOiqdWktWNVqy67UouifDqSi1lVSJ8Wp+ZTFMmypNSTtEiqGwSpZmSdrRRtUoGtLC0VuVmrbTVrFaIpa5Sa2lleWSVGUlwtVNONqlsqRrk20pTLmNqtUrkTtRSk9NZ0msWRsS2JK2GiOZa8ExbNdWpwU3klZTalsm7WrSpSqbIsqyJQzEdWki0A",
-              "v": "v1:O5tjZWUzIyc7G3NpZWcjJx+Tc2VlMyMnG5tjZWVzIyc/m2NlZWcjJx+DY2V1cyMnH5tjZWVjYyc/OnNpbWdjJx+jY2VlcyMnHzJzYXFjIyc/umlpZWdjJx+jYWVlcyMnG3NzYXFjIycfsmltZWdhJwMjYWVlcSEjAAAAAAAAAAAICIyAQEBAIAgMgMBAQEAgBIDAQEBAYCBAwEBAQGAgIEBAQEBAICAAQEBAQCAgIABAQGBgICAAAGBgICAggIAAYCAgIKCAgAAgICCgoICAACAgIKCAgAAAICCgkICAAAAgIJCAgIAAACAwkICAAAAAMBCQgIAAAAAQEICAQAAAAA=="
-            }
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
           "src": "S03E48",
-          "start": 90.095,
+          "start": 98.023,
           "end": 102.607,
           "desc": "131A · The younger brother remembers that night",
-          "anchors": {
-            "start": {
-              "a": "a1:NUuyrWbNl1lUyyJJ0oqsYqbbNNrZXMy4u3SVtqdUS17dTViGua0y6tOlGprFrVS1rllqai0ZmNbFU0alVVLaQ47GrOrti6UWVtnKskpSc9Y5tqi0RbXVNJ11mbq9KutqHiyoPVSXczRkLZy1KYptZnMUWM2Mox0qZy7KrcrK3VMpK2Fc7c5W2TmbMLFaj1ztuJMauy0IpBnMSVpj64yylKeUsWnVdR3pVqQtq2MJK2NOdNb1I5xprWpAAAAAAAAAAAAAAAAAAAEylyzMuxbFOVV7dUPMz0KnpyiKGiulKJj0mytFm1ZQ61zUko6T4da3LEOGLTVTgf2M42eiblphm/ZKk2hzd8WGUsNi1xbuIltyVrRkUKi1WyyksN0uDq09bLIuXb4bJdaVOt1bXKFTGyadJS2S0Y3uk5GlmqtB9F2s6ZGzolVbe7KGLpbtFdMnGZmjpM1kWywaXO1Hcl1pYwpGcoZrdNsrKVdXJnRmUiyTVXbWiydKrkZS430A",
-              "v": "v1:WOjgkJiYyMgQ4OCQmLjIyFDg0JCYmOhAUODQkJiY6EBQ4NCQmJjoQFDg0JCYmOhAUODQkJiY6EBQ4NCQmJjoQFDg0JCYmOhAUODQkJiY6EBQ4NCQmJjoQFDg0JCYmOhAUODQkJiY6EBQ4NCQmJjoQFDg0JCYmOhAUODQkJiY6EAXAwMDw8DA4JEYOPj4SUgA8fh4OHgYCAD5uLg4yMgIAAGAiNjo6cjAE5mwMPBQktBSGTCw8dGSgDExOTkxsZWZ4GTs5OzfGxvp8OTw2dzXp+Hw5PDYnLe34fTk8Nicpjfg5eHw0ZyuJ2Ll4OCxvK9nZmTg4LG4L2cRKWhQwNTclg=="
-            },
-            "end": {
-              "a": "a1:lJK2zN6qpmyJN62ypW0Rd01q2kgkVVsW+mra5tLZKk5LFiRakk6wq5bWtJdrJKzVaXEplY+rk1tOml0LWZlqUxmbU5Mqk7KSUka2krjydUltcpIpZqUUNhrA0jSr2kUrulEU+pSFcS5Zcpaq3JCrZnmbIjVMMo10sheSmllu32zDdcmtpYTblTJZYr6lZeLKnZofC4mOaipYrVu3FtEtkuVZlkqTIq4qJbZDu5aVs15lI1MnJYy4s9RHSVKzI0zLNRKuDLaVpVJSWSmyok4lXa6WMtabVaTHKy1JLpotTrxs1GKMm6WF5KUmSIXJTUuJqqpKZpkUVMLNQ7COVCpr1SixUmm12qNu2zlYpLVas5pORRJq1HmLFNW5oJonUtqZ44ylSzuqsRy4rmEzGFVqFCq0Td2pW2rMdQZnzEkJTtZcke7VbKtVmHKuV6rlVFzbDa1UUrVmKqik4shk090bccmVbXeHXVrVkTTWZAsyoorLKiMqpk0VcpumVmyA",
-              "v": "v1:82Nji5uH6vLzY0MrOxOamPNjQys7E5qYgoKEJTEzgYGCgqQlMTOBkYKChCUxM4GRgoKEJTEzgZGCgqQlMTOBkYKCpCUxM4GRgoKkJTEzgZGCgqQlMTOBkYKiJCUxM4GRgqJkJTEzgZGC5mQlMTOBkaLmZSUxM4GRosYEJTEzgZEeH5NjZScjJx4fk2NtJycnH5+DY2UzIycen5NjZScjJx6fk2NtZyMnP5+jY2UzIyc/n7NjZScjJz+/s2NlZyMnO5+jY2UzIyc/n7NhZScjJz+/s2llZyMnO5+jY2UzIyc7n7NhZWcjJz+/s2llZyMnO48jZWVzIyc7n3NhZWcjJw=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

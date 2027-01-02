@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n03-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N03 - The Chunin Exams - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S01E03. The original scene edit, adapted for the TV edition. Check changed joins before building.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S01E20": {
@@ -98,18 +99,20 @@
         {
           "src": "S01E21",
           "start": 91.047,
-          "end": 186.893,
+          "end": 93.093,
           "desc": "21A · The strangers have a permit",
           "xfade_ms": 300,
-          "anchors": {
-            "start": {
-              "a": "a1:HGViXY07x2SKjibrVx/MzZqsjYHVVrkbLOyM0k25kS2qkVFWzVVNGZuZHNwzdJK5b5s4lwzLM1SjKFGTCmbWgxSW1UyB6eTspVNuxpUl0k2la0yzakynCkSto0zVaxNFSabsrSqEvqd6c6zGSWtVdQintOvI5lRWKqPNqylVFlLGsbigyVFKqcGSprVIvckpWpn7tXTu1HhZatWZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATkukqm4LFunQjpbhbtUVRqpN5SGk2mSrC2k0iUts/BZ1FuxZLOoNbS6JtKvKmRtpm0llplRIldlS6amLLSauVWy6jtrfa1MVy+hVFW5WZtprrtUaq0xsiSa22tVCyVquWolmJRlqS7qma3WNVWiVWdFaVlGW+pxMq2uslCy65VVqTJoaaaVVTXKzWqlallJUqlKk0rVS06a3LSu0bJVyqSMlIyUXHo5nlUs1JsZlar1WNqzvzqbFalWcxWJK1eNU0tsiA",
-              "v": "v1:GDgYOLCwsJA4GBgYsLCQkDg4GBiQkJCQODgYEJCQkJAYOBgwEJCQkBg4ODAQkLCwGBgwMDCQsJAAEBAQMLAwkAAAEBAQEBCQAAAQEBAQAAAAABAQEBAAAAAAEBAQEAAAAAAQEBAQAAAAABAQEBAAAAAAEBAQEAAAAAAQEBAQAAAAAAAAAAAAAC8zN5fpb1eJLzM3l+1vV4kvMzeX7W9XjS8zN5ftb1eNLzM3l+1vV40vMzeX7W9XjS8zN5ftb1eNDcnLCz/8/ARMjA3Jyws//ExMzIxNycsLBExMTIyMTclERARMTEyMjBRURAwMTExMMFRUREQETExwMHBUREQETA=="
-            },
-            "end": {
-              "a": "a1:83alHTimn3I65HrFB4sdcNc/FrzV6yZZdT6SyarIPWO0nSjVlOkUnIp5asVqmeaqkdUyXNlhZyBUXRqA8cSUeqHBmquXedm2ty1xcyVJ8k3ZtWBOODNqYbxkXKhnVx84ehmOLM1XJqNGJrdVBgxKpik4OZVEWjzWUGc16c2qSqaLq1w4aVmWpvQHHEmv7Hh5tV4P8+ccdF4XM2t2n5qTLiubaypenJo1qsZzV2tdlVyRYVUzWxbG2qabHq5JEywxrLM13aaaayKqWWkznVtkElJil506bK2rTy2plWovGp1XWuVKmVJVOlWXVN1jRBammkaYqp544V71xLTjmaNSK0otOzQ1U1Nyh8mLKlELYt70JujZm2jL6DGiNBbei5psO1lTNL/E1+VvfopKg0pq/M3IVcQbYcyo3RLCmajPArViXs/SdEQu0g+KMMbAPh7tfAZ0yfDY4BaTwlv+LlzVHvwMUSryEeOcq0A/hytXEB0blLK24uZIJf2vhKLA",
-              "v": "v1:aSEzMXBTkSlpITMxcFORKWkhMzFwU5EpaSEzMXBTkSnscHlx+cPjjexwaXH5w+ON7HBpcfnD443scHlx+cPjjexweXH5w+ON7HBpcfnD443scGlx+cPjjexwaXH5w+ON7HBpcfnD443scGlx+cPjjexwaXH5w+ON7HBpcfnD443k8LDxwcPjj+TwsPHBw+OP5PCw8cHD44/k8LDxwcPjj+TwsPHBw+OP5PCw8cHD44/k8LDxwcPjj+TwsPHBw+OP5PCw8cHD44/k8LDxwcPjj+TwsPHBw+OP5PCw8cHD44/k8LDxwcPjj+TwsPHBw+OP5PCw8cHD44/k8LDxwcPjjw=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S01E21",
+          "start": 98.182,
+          "end": 186.893,
+          "desc": "21A · The strangers have a permit",
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

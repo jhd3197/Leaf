@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x02-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut X02 - The Siege - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S00E15. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S03E11": {
@@ -76,14 +77,20 @@
         {
           "src": "S03E12",
           "start": 491.958,
-          "end": 1206.41,
-          "desc": "65 · Main story"
+          "end": 1202.635,
+          "desc": "65 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S03E13",
-          "start": 0,
+          "start": 29.751,
           "end": 197.998,
-          "desc": "66 · Before the opening"
+          "desc": "66 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S03E13",
@@ -125,19 +132,19 @@
           "src": "S03E16",
           "start": 167.033,
           "end": 1205.07,
-          "desc": "69 · Main story"
-        },
-        {
-          "src": "S03E17",
-          "start": 0,
-          "end": 31.031,
-          "desc": "70 · Before the opening"
+          "desc": "69 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S03E17",
           "start": 120.988,
           "end": 1205.0,
-          "desc": "70 · Main story"
+          "desc": "70 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S03E18",

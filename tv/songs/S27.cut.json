@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s27-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S27 - The Ten-Tails - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E27. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S17E17": {
@@ -128,22 +129,18 @@
           "end": 1264.14,
           "desc": "383 · Main story",
           "audio": {
-            "fade_in": 0.012
+            "fade_in": 0.012,
+            "fade_out": 0.012
           }
         },
         {
           "src": "S17E23",
-          "start": 0,
-          "end": 89.047,
-          "desc": "384 · Before the opening"
-        },
-        {
-          "src": "S17E23",
-          "start": 179.054,
+          "start": 184.768,
           "end": 1265.22,
           "desc": "384 · Main story",
           "audio": {
-            "fade_out": 0.012
+            "fade_out": 0.012,
+            "fade_in": 0.012
           }
         },
         {
@@ -168,14 +165,30 @@
         {
           "src": "S17E26",
           "start": 90.632,
-          "end": 1264.97,
-          "desc": "387 · Main story"
+          "end": 1261.274,
+          "desc": "387 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E27",
-          "start": 90.632,
+          "start": 125.35,
+          "end": 131.022,
+          "desc": "388 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E27",
+          "start": 148.331,
           "end": 1264.01,
-          "desc": "388 · Main story"
+          "desc": "388 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E27",

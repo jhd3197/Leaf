@@ -2,7 +2,7 @@
 
 [Current TV guide](tv/README.md) · [Watch order](#watch-order) · [Main volumes](#main-volumes) · [Side stories](#optional-side-stories) · [Import an archived cut](#import-an-archived-cut)
 
-These earlier cuts cover **only the first series**, across 220 episodes. The [current TV edition](tv/README.md) covers both series and includes the [62 replay edits](tv/edits.md#replay-edit). If you're starting today, begin with [S01E01](tv/cuts/N01.cut.json).
+These earlier cuts cover **only the first series**, across 220 episodes. The [current TV edition](tv/README.md) covers both series and includes both rounds of [replay edits](tv/edits.md#replay-edit). If you're starting today, begin with [S01E01](tv/cuts/N01.cut.json).
 
 This archive keeps the original watch order, scene guides and Community imports available. Volume I and S01E01 share a title. **Volume I** uses episodes 1–19 and runs 5 h 35 min. **S01E01** uses episodes 1–5 and runs 91 minutes. The tables below match the longer volumes to the shorter TV films.
 

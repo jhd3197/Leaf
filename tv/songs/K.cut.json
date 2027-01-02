@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-k-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut K - Paint and Ash - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S00E11. The original scene edit, adapted for the TV edition. Check changed joins before building.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S05E24": {
@@ -58,33 +59,19 @@
         {
           "src": "S05E24",
           "start": 91.054,
-          "end": 1265.561,
+          "end": 1255.594,
           "desc": "203A · A girl paints rain into the sky. A teacher leaves her squad. The guards at the cottage",
-          "anchors": {
-            "start": {
-              "a": "a1:qnqpmht49Ka1vVozVSkZHCWLO2KbGrGF2xM9k0u9MzNnm7QzVuJWG2pWZSsssbbKTdJ2pyqajitg1SSzK6qlVX16G66jMnUyWqkaazK1MjI2pVtY1G1st6c0pXGrDjVap1lxoqc5E9WlbnaYoSp0NbFLVq2lsRDTMStpe6fLZDJ3NV7VqnOomKqS2+sm0ay1VE3tWxrauly0qbbc3zNWnNCOdq05oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFWJu1wrlypuzdKrVJXKwTd5ROqScq0rQGLEmuTVxrNaWNMoaVatmAUVrLVbmp2prV1sSkpy0VVNGW6qLqaItJsu7WxlQ9lXXJ82jmtKKuaoRTzBZNdJJgY2VK5MtCWqSmXmfqpGh0ptnUVgfnUeazLaSZpqQxqtFlNymxKWmrGVbWqyt1m06zWIkSrTKyKRXv5bhatYs1VFbqUWpqlDjXVPA",
-              "v": "v1:GSgoOBg4KMYZKCgYGDgoxBkoKBiYOCjEKSgYmJiQkGkpKBiYkJCQSSkoGJiQkJBJGSgYmJCQkEkZKBiYkJCQSRkoGJiQkJBJGSgYmJCQkEkZKBiYkJCQSRkoGJiQkJBJGCgYmJCQkEkYKBiYkJCQSRgoGJiQkJBJGCgYmJCQkEkAAAAAAAAAAHtpZSUODg+/e2llJQ4PD797aWUlDg4Pv3tpZSUODg+/e2llJQ4ODr57aWUlDg4OvntpZSUODg6+e2llJQ4ODr57aWUlDg4OvntpZSUODg6+e2llJQ4ODr57aWUlDg4OvntpZSUODg6ue2llJQ4ODq57aWUlDg4Org=="
-            },
-            "end": {
-              "a": "a1:rWtdkpNYnpVNHwR3aJXdFRKru6QqJW2oyikhVbFdWupJWs+a7tWRslRVW6v4tc2rlWLLU5GspsLLc1pWs7q2NOalS1S4ZaqVYzLVqdqmEuWUr3OluSmVe1UqrWcw5RdPWsLIpJKPVZMoyrTYxHWZ6OnJyVOSpzEtV7Skmpq1KHM8qx9RZaUy/qUaWRjL/MlzNWprFSlFlNWSrxta2WtaIqUz1lMRTYZM21WLLMW2mkWerkLGXbNHjYypZoyxbIi/o2bNVpNDjJrZmXSRbLqi1WjdEWpskqY01Kl0irnRUqUlWZtSrZTLT3VjbNqzKkzk42JSW7J2ZJai7ErGuoUoUO0WpWbV20zg2Su2lFkqsVFNLtihXbCpVQSKuVbo1LFxSk2ra2sWRTTEOmRuUZpajNWrLtOVKlWmkULpVzCpMVKtVdQ+PGq1eihky6qqVqlVTxmqarJXVT6UkY1rTpVJaNKxam/ad2rW0lyt0bWkpwuNuXjLHCkozVe6clKA",
-              "v": "v1:o6Ozc3M5OzOjo7Nzczk7M6Ojs3NzOTszo6Ozc3M5OzOjo7Nzczk7M6Ons3MzOTszoafzczM5OzOhpbNzczk7M6Ojs3MzOTszoaOzc3M5OzOho7Nzc7k7M6CgMTMzOTszgKAwMDE5MxOAIDAwMDkREwAAEDAQCBgQAAAAAAAAAAAAAAgYMGDIkAAAAAgYMODQAAAACBgwYMgAAAAACBgwYAAAAAAACBhwAAAAAAAIGDAAAAAAAAAIGAAAAAAAAAgYwAAAAAAAAAhgAAAgAAAACAjAACAAAAAICECAAAAAAAgICKAAAAAICAgIMKAAAAgIiAgIIAAACAAICCgwgAAIAA=="
-            }
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
           "src": "S05E25",
-          "start": 163.418,
+          "start": 171.343,
           "end": 198.787,
           "desc": "204A · A disguise comes undone",
-          "anchors": {
-            "start": {
-              "a": "a1:KZbaqez7KQax31mihWqIkkTO0sGTZMzVszaI1bp6LF0yc3CtkxLy4k+ON6RMsaMlaJrGzsjypdH3aGmdpUSUAZucmvgTuSLM3+FIxpkqzYlyRtWGRLkrVN3bczarpm+OZqcq1ybPUScmzMroRbDc6jNjZMbXVm3jmpJadwIlVLj6lTQo2jLzOi7U1KUFSqNGmwiYWmVtq7ErVQubVpJmTNk5co5RkjWJZK2+7arLMeIL1QzbFFmSuXx80ypIkSqy1Jsrh29EnVcVVTUZ3DLpalqybZsylMdNSnatLMyxGWp6Ul06WTKmeJS0MrFzbKZ2pRZ1XOlIlMbkJNOlIp5KUSVazTShSraNVGN0paacyqkuCvc7ixtlhVJSRMRrk5lHGtOvMp1ciZasibQ5TPmW8UKl6Y9Zls3RCKbyvKcqSOT4NoO16TVtFpY4n6czLFEtSupVPY4qlm5nMEdVWirkza6lYyrNKptmXZpxauh6ylUrZqGWOk7VWkXyijTA",
-              "v": "v1:IGTE4GLi2tIgZMTgYuLa0iBkxOBi4trSIGTE4GLi2tIgZMTgYuLa0iBkxOBi4trSIGTE4GLi2tIgZMTgYuLa0iBkxOBi4trSIGTE4GLi2tIgZMTgYuLa0mBkRCAiIhpSIGREYCIiGpIQMLCYGIjE0JmY1IyM5srsmZjcjI7m7uz4mKWhUlZURPjY5ZFSViQk6OjpqbI0DJTo6OmJUjYUzOjo6YnSNhRM6OjpidpUFDSwMShsJCQwOTAxKCRkNDQ5ELGopGQ0NDkQsaikZDQ0Of/z80NHS8vD//PjQ0dDw8P/8+NjR0PDw//z42NHQ8PD//PjY0dDw8P/8+NjR0PDww=="
-            },
-            "end": {
-              "a": "a1:WWpobtFaXhpmlHVebGSqzVZ86TYqlnzNTbaMfNquRDccntrkxjqaUm6WjTSVXC0GBnathVstoDeLUmLBoxaWjjdhyec89kG3zs1gyslJTnNMkJdmydplrZKbFss2TTYXkm2JVatltp0rlKpnXMcqJTfKUawyMpilEm2rbgtrNbSjaXJIUVIvUskC9F6kGp0XSKa5lGzZjV2otu1N7RUMko+pLotrJVz5KKaieXJVSUbOmUzXb7k2OajFVGddpWO1xqnJp1wxiwLktPLmMWreFjG1BL01I9qG5Gdtpeiitl3ptFyiSWiVnWSaWczJdshRsZLtIJzZmtzqtTQ10dtMGTRhVtoSdU6YstqkMl2KvSms2T2cuSSQWUp6XoNJE1mrFppulzVixzkLQ+8uYDda0GyZWdcR3LKz1tC3YntiPFZTGqS5JOYzVZTWhvLtEyFSzLEuiKC1orSytMmkwWVpoaamR7JZrYmiRWHpNlmqm62zl3r12yrVRdkrObXA",
-              "v": "v1:/NwcGBg4MlD83BwYGDgyUPzcHBgYODJQ/NwcGBg4MlD83BwYGDgyUBgwMLAwMHxpGDAwsDA4fGEYMDCwMDh8YRgwMLAwOHxhGDAwsDA4fGEYMDCwMDh8YTgoYODw8Pj4sHDIwODw8PBg4OCAxuDg4BCAgADEGBiMwMAAAJwYPPwAD9uaujs5eQAn576iIyMhAAfntrIiIyMAB8e6sjIjIwAHx5qyMjMzAA/fsrIyMyMAB9+ysjIzIwAH17KyMjMzAAfXtrIyMzMAB9e2tjIzMwAH17a2MjMzAA7XtrYyMzMKCtaWtjIzMwoa1pa2MjMzChrWtpYyMzMKGta2tjIzMw=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {
