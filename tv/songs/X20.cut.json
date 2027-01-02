@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x20-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut X20 - The New Chunin Exams - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S00E33. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S18E01": {
@@ -106,14 +107,20 @@
         {
           "src": "S18E06",
           "start": 90.632,
-          "end": 1264.47,
-          "desc": "399 · Main story"
+          "end": 1247.537,
+          "desc": "399 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S18E07",
           "start": 90.632,
           "end": 1265.35,
-          "desc": "400 · Main story"
+          "desc": "400 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S18E08",

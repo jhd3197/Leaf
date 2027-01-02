@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n12",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N12 - The Pursuit",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S01E12. The original scene edit, adapted for the TV edition. Check changed joins before building."
+    "TV edition draft. S01E12. The original scene edit, adapted for the TV edition. Check changed joins before building.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S03E35": {
@@ -196,22 +197,9 @@
               "a": "a1:pUrKtbG6VaXqzqrslTUVQvVqtOVNWUmpbPJmr0zhTWqWpFdanWaOKktTLU7GXWVXd4aSq1dt1Fruoq+qrMWmnK4dS2mxXFaqhWrXElFeF2zNXWtMwTK6ZypswtZRpuMc1mxVSzCoi2ZipcJOqlErWt1OZEr1hJlLU1OaosxUqSWa+ZiS1WSeqXdJtqSbBrZZrRZU2qxpp2km20dGqrFI2m9ZaJiq/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB2dqWYcbbvVTomZqdolXzNCjU68YV3tSpEzpUpVAqpcSM6dcGpStfmWrZUa8yVap2QkylWoq8J/WObWoNSlakLaqlTFtRKZMlVmtTqkaSwkV6SqIyu3bktNRizclTB8It5Tm1XUtaM1KrSy2zLR7Sl2M7MclJO2vSpTty1yhKWseqlZ0RmHUnZqWwJetRaM7JVaORpLKiqrtEzalpaXMxUlFjtOpSqthVOqdLMWhVl92ym+lmA",
               "v": "v1:sjBw4eHpaWmycHDh4elpebJwceHh6Wl5snBx4eHpaXkycHHh4WlpeTJwceHhaWl5MnBx8eFpaXsycHHh4WlpOTJwYfHpaWk7MnBh8elpaTsycGHh6WFpOzJwYeHpaWk7MnBh4elpaTswcOHh6WlpGTBwYeHpaCkZAAAAAAAgAABIcDDQ4HBwcEhwMNDgcHBwSHAw0OBwcHBIcDDQYHBwcEhwMNBgcHBwSHAwUGBwcHBIcDBQYHBw8AhwMFBgcHDwSHAwUGBwcPAIcDBQYHBw8AhwMHBgcHCwSHAwcGBwcLBIcDBwYHBwoIhwMHBgcHCgSHAwcGBwMKBIcDBwYHAwoA=="
             }
-          }
-        },
-        {
-          "src": "S03E41",
-          "start": 90.262,
-          "end": 99.271,
-          "desc": "124A · The chase goes on without him",
-          "anchors": {
-            "start": {
-              "a": "a1:rJ21iozatW1WSUkoUpvO9FrNtto4eqFKrnT8UtWXrFhp5VZOfKlaqUxdW6pSorqyVJVTUSUa5WSktq2vGqihxW61VcsBzVMLtmp3stZl00paFTp3XHSqU0qUlbaedVp1Z7qEpGttwyqep0qhzWlS1VM0yWjrzc7Y1ejKTRiXEOoc0S4zVOtSVOVVHuLHKyyedKb2iqSI1u9Nr1q9HZUblRduh1LSzNXKkLXRiqMttKqWVpSqpcdmQQUWpqzEDGHq1O1jpKcZ0sU5Ru4pY0zntzTCsnIaWgrN9aWszmrT9pcSLQHtLFR20LErjQToa0uvZqAb1ZqPxgetqF6fg74Z8NWDS6clqcJGmlJI7A1pDrTd5KTW3EpTW6W0kE2UrSqmmnlo1NKVL1t0dYo/0rSrT9TYoR6fodUgmnqmz0vVtV3KllMTadR2rG2o5aaYh0WbQyaRDyBMHIoasFVng9Ku64VTl6zLRvM1SVUa9GXAsPk5GprjpjKUM04SlbTA",
-              "v": "v1:AGBgcGBgcGAAYGBgYHBwIABgYGhgcHAgAGBoaGBwMCAAYGhoYHAwIIhoaGhgcCAYiGhoaGAwIBgIaGBoYDAgGBgYWBiYGBgYoMjY8EQIGADI0NDwRAgYAODQ0PBECBgA4NDQ8EQIGADg0NDwRAgYAODQ0PBECBgA4NDQ8EQIGACGsuHpjKuQgIay4emOuZGAhLLh6Y65kYCIlrLpjjmxgICGsuHpjrmRGIiWsumOMZEcGIay4emKsRwcnZay6Y6xHBwYlrLh7IsYHByctqPpjhgcHBiWsumOGBwcGJay6Y4YHBwclrLpjhgcHBiWsumOpsOrNlZ1Z2emy7s0ZHVnZw=="
-            },
-            "end": {
-              "a": "a1:pnsSnNT8hNVEdRoaYaQtaUanYluZUmxmOrO1ZWaWW5ZGbzZ6p8py6ukzImS2ReLWN0kO0SwtlmimLg1RxrsUBaasNWQLHGlJLd1qTTIv0okbs1qXUtOlRfbFVVmUipWk4Sy0K+qKPlGKTVlszxFW9RuY1oi6NnCqp0kVpS1Jeyq1jLr6bi/alDdVmZ00LjTVq6RDNYVHTo9NCw7esSFiJtXLD9PEjTdbp2qYq2tqzBnIkWbSodNT3cQHEDubwDtEdwrlshuundtatg0bp2XTXIr0paWKkedjS1Srb28rFV7mMlaWMUljIz5gGydipHJq4rNOb9NKZkQrVHUqcsq21kZvXqik6ZTUppnsLdVJZUmNZaaae0jMWiZnmglkp2i6iqsrdWGKxndaEjVaZiwScOaunbdAnrUvd3wZ41djbYUbQoIrM3Krc2Ui08TKSpCHHJIvEwiq1laI4YWNDZjf2O7B0TuV9c2dNpj6uzs10Tdo6mVSZvCTCagqZEZA",
-              "v": "v1:psOTJGxtZ2emw710ZFVnd6aDm15e6nNzpqObXl7qc3Omo5teXupzc6aDm15e6nNzYjY2+vjxshIiNnb88POylmZm9vjhZmUsZOzk8OFmbDlk7PTw42ZsOGb2+OFnZiQcNvb48fOytpw29vjx87K2nDb2+PHzsracNvb48fOytpw29vTx4/KyDDb29PHj8jIMNvb08ePyMgw29vTx4/IyDDb29PHj8jIMNvb08ePyMgw29vTx4/IyDDb29PHj8jIMNvb08ePyMgw29vTx4/IyDDb29PHj8jIMNvb08ePyMg029vTx4/IyDDb29PHj8jINNvb08ePyMgw29vTx4/IyDA=="
-            }
+          },
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
@@ -228,6 +216,9 @@
               "a": "a1:xorHiWlesxcnUI12hcrLIzThNJFaYedN+xToYim6ptDmWlOtRmVaMUy8ihLFyWLPV1GZ1ZS0aLrS22bRxaWlerWNcqokK9rlMs6UmtVyrxY0qqzVsZMmu4lHBhVIs6Q2axLEoPWqvSprqtd29U8dVbam2Q6JrYmSulI1ZblJJwjdqpJG6uWzQkjNy1WHZRnFJxaPSlJLMlmTqMmWMq5x0yYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABnxD5S6JbvVqomZscmtHztSpUq8ZEnNypEzpUoVBOpcTO5NcEpStWmWrZWa0y1ap2Qm6tUqqdpWWfaeINSzKkuaqlTFtZOIOlX2pRLkaC0jVz6qIWq2bktLRmxclDB8YM5TO1XMta8VKjSS2zLRbSU2JLMclpO2tSoTJy1ypaXMSql5UZnHVnJo2wYejIWc7K1aORpNKzTLtMxal9ZTOxUtVipOpSit5VNqUjMShVl92ym21nA",
               "v": "v1:Lq6OtrIyNl0uro62sjI2XS6ujrayMjZdbq6OtrKyNl1uro62srI2fW4ujraysjZ9bi6OtrKyNn1uLo62srI2fW4urraysjZ9bi6utrKyNm1uLq62srI2fU4uqraysjY8bi6qtrKyNjzOLqq2srI2LEYAALaykgQEAAAAAAAAAABIcDDQ4HBwcEhwMNDgcHBwSHAw0OBwcHBIcDDQYHBwcEhwMNBgcHBwSHAwUGBwcHBIcDBQYHBw8AhwMFBgcHDwSHAwUGBwcPAIcDBQYHBw8AhwMHBgcHCwSHAwcGBwcLBIcDBwYHBwoIhwMHBgcHCgSHAwcGBwMKBIcDBwYHAwoA=="
             }
+          },
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

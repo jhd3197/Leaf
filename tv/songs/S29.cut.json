@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s29-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S29 - Itachi’s Story - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E29. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S21E01": {
@@ -64,14 +65,20 @@
         {
           "src": "S21E01",
           "start": 117.534,
-          "end": 1264.05,
-          "desc": "451 · Main story"
+          "end": 1257.55,
+          "desc": "451 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S21E02",
-          "start": 0,
+          "start": 24.448,
           "end": 33.033,
-          "desc": "452 · Before the opening"
+          "desc": "452 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S21E02",

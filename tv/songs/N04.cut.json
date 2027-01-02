@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n04-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N04 - The Forest of Death - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S01E04. The original scene edit, adapted for the TV edition. Check changed joins before building.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S01E27": {
@@ -68,34 +69,19 @@
         {
           "src": "S01E27",
           "start": 191.147,
-          "end": 1262.718,
+          "end": 1258.881,
           "desc": "27A · The forest of death: two scrolls, five days",
-          "anchors": {
-            "start": {
-              "a": "a1:uo60bFgpNKNYsHVpSpuuSnyzMxZZHhTGZRYHqIzTTw8za5eSYsSYrkDVG1OZm1YlT0as7Fry2NERK9SUsObV4sqTv2HIqps1VOSjRmsB0WYcqgjt5GSpOLtCiWLVra5hy2kXjQImtrUeeODtKcXzYbSznlU8SWs9LNkplK7UlpNZic3mMbh1ieNrOmK7xGQ4tFL00rd3Es1FVYYtabVrN8qIqrzm0TEeVRmUaZMcUTQ1KqupNUnRzrduqhdzeSxaNVTiqba49tWpkzOtqdomajAx8VLoaG3XUtDk1Vu0R0aJp5SuDFOZOmwZ2bGxcGKpmW5BjMktfT41OZJGqMVKyk1zTTmWNVqkfozq0us1dMblblVuFJNlKHy1bsunUWuUytaHpiGaq5JNSpSzYGURzXKjg1WqoHEDrLbQsydVVVtY00UlVDNimq2ozI6pbuESN5FPxizGr1k4dRs6qOWP9dkTim6RlG1ZWziucVZkibJDuuraTk1CBZW6UzcA",
-              "v": "v1:5rbg2OCgAADmtuDY4KAAAOa24NjgoAAA5rbg2OCgAADmtuDY4KAAAOa24NjgoAAA5rbg2OCgAADmtuDY4KAAAOa24NjgoAAA5rbg2OCgAADmtuDY4KAAAOa24NjgoAAA5rbg2OCgAADmtuDY4KAAAOa24NjgoAAA5rbg2OCgAAB3MYOLx+fnamZjg5uG5udeZmOHl4bmR1zmYweWDs7N1MznBzYMzM+0zMcOLg3MjrjNxw4sHZ2eqZnPDGwZGZ7pmY8cTBuZHHGbjhxYG7scUjMfHNgyMjzSMh84mTIyOPIyHjixNnY4pHY+ObF0dGikZT5xMmRleeRlPnFzbGVxSA=="
-            },
-            "end": {
-              "a": "a1:GUmsU9WyKdYipqmWTyysk2ktTWVspVdNRLNTyc8rTymxSycotVK7TqFqrXKJVgxTWVVKXZTcqqmK0lFa1qik2bF41U2rtlVzDckuCpabRTHZusyyclRtkWr1NVNtFWHe1ljhEWuYJ+pKuCeTSprwyuhXVgkpss6kltdaopbMaSOTdHIjA2bIxFJU2qGbcpUxOsq0qXJRtRkbNUSaLlK8pSublS5qJZUuROSNau2KdV6pYuTizFVZVSVhymTySsKqqoVGVElCVvSpYtWswTTBIkVWVI0rGuWseDs2hrnSV89upq2bMezZ1EpSU2Vs1LXk4sz3ao66pVVRSDWvKNVTV16w4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABVU2JsMqqgVEQmuzByTL01YsqtTJqKlu1cZlQ9yuzDLVOVqOXNStVc6cqVrV3opUUaqXXF2qA",
-              "v": "v1:4Jg4OTk8eFjkTD04O748WTiY2dncPFhcOJnZ2dw8WFw4mdnZ3DxYXDiY2dncPFhcOJjZ2dw8WFw4mNnZ3DxYXDiY2dncPFhcOJnZ2dw8WFw4mdnZ3DxYXDiZ2dncPFhcOJnZ2dw8WFw4mdnZ3DxYXDiZ2dncPFhcOJiZ2dw8WFw6mdnZ3DxYXDiY2dncPFhcOJjZ2dw8WFw4mJnZ3DxYXDiYmdncPBgcABAAEAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYGBgYGBgYGBgYGBgYGBgYGBgYaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGA=="
-            }
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
           "src": "S01E28",
-          "start": 254.169,
+          "start": 257.089,
           "end": 1263.802,
           "desc": "28A · The password, the giant snake, and somebody who smells of death",
-          "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:NqtJ0tPY6tdFaTGZY6tQylPWpFo1mlKWtNVjoibWq0pJZe3bfbVotZbWSElVm9Uq1sy3aqirmRSnYZTJRlUpVbKpK1WlUsqbyas1U6KqqlyZ11iagZlNKcWJmzpaisPahxVleZOGsdZzpSMqK3IlRjKidWmSTWNjaoQyNqJFNNZw1Pj/HyEitlwubmVME55Y7TElgubsPr2VxkizaeglLWeJsPJrWmvzy0qDKXoazZoTPjTTFHCy1EmPY1c10R1ZNkps0lK2squXmyXUVNLR9ZNrKpfDnvS0M/Wrg9Wj6tU1pTNpxZzKZJkrGK3XmsecrMsQ+Z1Y5ZTYmUyrflnKmUP0nJYV0qn08jM5s4xTMjXaVBZjmXDPsYcSUqqmSKasU7mto9rVU1dpcyUbnJIs9q8wk+uLkqUrm1NvDVsp1FUrk1iW10azQaaqlbLsaaonZ9HlFUjVbtNyYsbolSWIIpS0WjnKXSNt0NVpiNjQnIkimFmusdwYsUupadcA",
-              "v": "v1:jKWnk9PTg4KEAJoYGBjMrGuLgswsDIyM4dPTczOCIGDDg4KC0gbGx4iGh4eDjiMbisqOj4cPFw1sCY2NJTsTR6RGRldVFxNLJhIWLyc3RyPGdGRMSDhaHphuTKypo5Oz2S5MjIiTlZNYLkzM2dfVk/g+TMjZx9XRuZ6sSMnv7VGHx2Ny1t10eAY+drV1b83Yh8djZsvNe3kOOjatbnvZkIfHZX7ZmXJ2DibrvXt5saWHx09X2bdzYx4vW51zc6WtPBQSmoymhtQWGhP0MbLLyhlG0FQxse3NSU5YsLC05ORJSUYZMXFzGbmiIikxc1tZ+YMjMXJzO5F5SQIxM3NZEQ=="
-            },
-            "end": {
-              "a": "a1:pWLHeLa7oqZZTR5V5GibFvVi0slvrEk8kqZiMlaXRY07VGalJlKsrUkXdrZlFS5ILUKZpqxvU6lSl2qZ6WFWVqrolSa01JK6yrVVtaipLKmllJUrtWlK2k0hVmavImmYzpWKWWTVS2zZLsWzmQbJlapZJySiKTpFLrPKmUsZVlcS8yUty8Kn2pWVlj1zeVuNZta7q4rJMyaxqa6qlJpbSldFUJVVjE6kstotbLWm61rVa45SKsiTNcuVuSZrNQAAAAAAAAAAAAAAAAAAA+bly5jilUiyicRkaOWcdarVJVqtdBctkVmUqHuVQ0dS5yvQ685VpqHTtStaOnVKznVm64s1RhZTVWKrW1Wqu+Wu2qp42pqxmfVNFrFWnkYkrUqpzWlatcfLVlRVuZqylWmjUtKqm1mio1k1Mco3FStyVaYqVrSrTWTYuKWqzqYpUtadXkqFpVqnkl7VqpZFqUqVxGbQlVOazVNs6ZzdrTlTOxhaSknUkZMUsktiE2SA",
-              "v": "v1:ZmNpyeKwkMlmY2nJ4rCQyWZjacnisJDJZmNp6fKwkMlmY2nJ4rCQyWZhacnisJDJ5mFpyeKwkMnmYWnJ8rCQyeZhbenysJDJ5mFt6fKwkMnmaW3p8rCQyeZpbenysJDJZmlt6fKwgMniaezp8rCQyGIobODysICIIAAMIBAggMAAGBgYGBgYGBgYGBgYGBgYGBgYGGg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGBgYGAhoOBgYGBgYCGgYGBgYGBgYaEgYGBgYGBhgSBgYGBgYGGBIGBgYGDgYYEgYGBgYOBhgSBgYGBg4GGBIGBgYGBgYcEgYGA=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

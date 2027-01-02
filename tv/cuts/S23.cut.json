@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s23",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S23 - Brothers in Arms",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E23. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S15E02": {
@@ -143,19 +144,29 @@
           "src": "S15E15",
           "start": 294.002,
           "end": 1264.18,
-          "desc": "335 · Main story"
+          "desc": "335 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S15E16",
-          "start": 91.008,
+          "start": 121.997,
           "end": 1265.6,
-          "desc": "336 · Main story"
+          "desc": "336 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S15E17",
-          "start": 0,
+          "start": 54.555,
           "end": 308.975,
-          "desc": "337 · Before the opening"
+          "desc": "337 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S15E17",

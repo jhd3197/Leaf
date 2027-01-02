@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s28-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S28 - The Eighth Gate - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E28. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S17E30": {
@@ -81,19 +82,19 @@
           "src": "S17E30",
           "start": 377.002,
           "end": 1263.89,
-          "desc": "391 · Main story"
-        },
-        {
-          "src": "S17E31",
-          "start": 0,
-          "end": 38.038,
-          "desc": "392 · Before the opening"
+          "desc": "391 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E31",
           "start": 128.044,
           "end": 1266.1,
-          "desc": "392 · Main story"
+          "desc": "392 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E32",
@@ -105,19 +106,19 @@
           "src": "S17E32",
           "start": 182.015,
           "end": 1263.89,
-          "desc": "393 · Main story"
-        },
-        {
-          "src": "S19E01",
-          "start": 0,
-          "end": 89.047,
-          "desc": "414 · Before the opening"
+          "desc": "393 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S19E01",
           "start": 178.512,
           "end": 1264.89,
-          "desc": "414 · Main story"
+          "desc": "414 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S19E02",
@@ -134,14 +135,20 @@
         {
           "src": "S19E05",
           "start": 0,
-          "end": 74.032,
-          "desc": "418 · Before the opening"
+          "end": 0.25,
+          "desc": "418 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S19E05",
           "start": 163.538,
           "end": 1265.06,
-          "desc": "418 · Main story"
+          "desc": "418 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S19E06",
@@ -158,38 +165,46 @@
           "end": 1264.64,
           "desc": "420 · Main story",
           "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S19E08",
+          "start": 5.794,
+          "end": 172.047,
+          "desc": "421 · Before the opening",
+          "audio": {
             "fade_in": 0.012
           }
         },
         {
           "src": "S19E08",
-          "start": 0,
-          "end": 172.047,
-          "desc": "421 · Before the opening"
-        },
-        {
-          "src": "S19E08",
           "start": 261.511,
           "end": 1264.3,
-          "desc": "421 · Main story"
-        },
-        {
-          "src": "S19E11",
-          "start": 0,
-          "end": 113.071,
-          "desc": "424 · Before the opening"
+          "desc": "421 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S19E11",
           "start": 202.661,
-          "end": 1264.81,
-          "desc": "424 · Main story"
+          "end": 1258.385,
+          "desc": "424 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S19E12",
-          "start": 0,
+          "start": 25.024,
           "end": 30.03,
-          "desc": "425 · Before the opening"
+          "desc": "425 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S19E12",
