@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s08",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S08 - The Serpent’s Pupil",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E08. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E08. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S06E01": {
@@ -105,14 +106,20 @@
         {
           "src": "S06E05",
           "start": 392.993,
-          "end": 1206.41,
-          "desc": "117 · Main story"
+          "end": 1198.3,
+          "desc": "117 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S06E06",
-          "start": 0,
+          "start": 43.007,
           "end": 294.361,
-          "desc": "118 · Before the opening"
+          "desc": "118 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S06E06",

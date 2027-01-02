@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s20",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S20 - Two Suns",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E20. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S13E12": {
@@ -73,20 +74,30 @@
         {
           "src": "S13E13",
           "start": 330.038,
-          "end": 1265.01,
-          "desc": "273 · Main story"
+          "end": 1257.385,
+          "desc": "273 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S13E14",
-          "start": 91.049,
+          "start": 98.23,
           "end": 1265.39,
-          "desc": "274 · Main story"
+          "desc": "274 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S13E15",
-          "start": 0,
+          "start": 62.062,
           "end": 62.312,
-          "desc": "275 · Before the opening"
+          "desc": "275 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S13E15",

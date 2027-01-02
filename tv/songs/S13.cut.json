@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s13-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S13 - The Two Students - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E13. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S08E12": {
@@ -74,14 +75,20 @@
         {
           "src": "S08E12",
           "start": 287.078,
-          "end": 1205.58,
-          "desc": "163 · Main story"
+          "end": 1197.948,
+          "desc": "163 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S08E13",
-          "start": 0,
+          "start": 105.522,
           "end": 232.983,
-          "desc": "164 · Before the opening"
+          "desc": "164 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S08E13",
@@ -156,8 +163,20 @@
         {
           "src": "S08E18",
           "start": 0,
+          "end": 67.604,
+          "desc": "169 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S08E18",
+          "start": 107.811,
           "end": 152.027,
-          "desc": "169 · Before the opening"
+          "desc": "169 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S08E18",

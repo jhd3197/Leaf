@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n08",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N08 - The Invasion",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S01E08. The original scene edit, adapted for the TV edition. Check changed joins before building.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S02E33": {
@@ -225,21 +226,21 @@
         {
           "src": "S02E36",
           "start": 709.999,
-          "end": 1266.054,
+          "end": 1199.449,
           "desc": "71C · The Monkey King. A face that isn't his",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:wpStNYyV4SsmFyqNZ5ilq1pac0ucinU1vROYmmJJtRU7KZa3K1IsUSq5EBjHPVMRRKkvoyaM9I2avHjG25309IsZG4gs9VvNHVmXW3U8atYEyVKZyk0bJlC2TMqkqOrKq009p1JZll525JP77RrUt6TeXaytuPmKGfZ1UplhTUwu07iGO9UG+MbmbJb8uplRKtGkqs7FTR2ambm6bZHSdLJZ0JHS5oyosq3LO9KthK0sXW2LWkSl2WRractBm7ZveDqueblZsZ8vu5NxhpFS82mJJdW2WTyiyHY7iUjtZt4WoMwtOe4Vyza2rPTXaUzHqlqhMh9EokDpIxZERZqajM1semOU7qjUsQjZ/mxaqzUomVjK60tM13E/Xs6c1nxcnXaLpcbWXWziTapVWGpzBarYNmYOJMxSJwtRvYtlUqXbMmtti1LGWGXL0N3aeJaVnrTsKzkMyOuly5stR1obwYhmOVaBWm0XsP36Riul+pVMWxbCVuxydAyomNHA",
-              "v": "v1:cMDo4GBkfGRwwOjgYGR8ZHDA6OBgbHx1cMDo4GBsfHVwwOjgYGx8ZXDA6OBgbHxlcMDo4GBIeGJwwOjgYEh4YnDA6OBIWHhicMDo4EhYeGJwwMjgyFhianDAyMDYeGJpcMDowtJwZGlwwODSsGVqa3DA4PDxZWpqcODg8OJuamlw4ODi4mRqaHDg4OTMbGhocODg5MhsaGhw4uDkyGxqaHDi5MTIbGpocOLkxMhsamjjw8aLkdTU1uPDxouR1NbWY8PHjciS1tZhw8eNyJLQ0GHJx4XImtDQYcnDh82KWtBg6cHWjMha2mDo4dKkzYrKcOjh06bEiUhw7ODDo8SNSQ=="
-            },
-            "end": {
-              "a": "a1:iis3NqtbNRLGMm9HLcy0kimlKlmQQ0qkrzdcWs2RttSHZUNkjuWSXLS1aWSa5UjCeks9KkySzKlVlkrVK3actVdLcXrcq1EtpVotLLKWimlpdXPHS0yGpNbWnSYkkNWsxSRo5ahrSPToWbJCRK2mVzZVXM11qum5dktJqrTa2RZZSjJsTNi1NcmLHDaLTso0ORqak6skUzSlRkinAAAAAAAAAAAAAAAAAAAAAAAAAAYy8jJBMaGitFpHIidoczdoagqMydKSWuUxiJW0w6uZO1WLNTIyqbm7MXasInJm7VMdFLtaRyS29kqq6Q2pttUpMHNUplCVZK2LUy9Wq2a8Si1SzNTUuqUl6Nm2tcq2rVqqd5qRLSDFI0rVNyXnlSpsR7RqStm7YI0qUy2pU1SpGlKiFtLRHVasmTIUrVZw5ataZtWtWJq1Gpl1JW68c5uYWyVYK2pcZjJ2lPRIZIllmWVbEstOyqZtiBoUiJKSzMkxLHWVLGJUmZPJrW6A",
-              "v": "v1:1lRc7MZSGTjWVFzsxlIZONZUXOzGUhk41lRc7MZSGTjWVFzsxlIZONZUXOzGUhk41lRM7MZSGTjWVFzsxlIZONZUTMzGUhk41lRc7MZSGTjWVFzMxlIZGNZUTMzGUggYVlRM7EJACBhCRARMAgAACAAAAAAAAAAAAAAAAAAAAAA4QLiYwKgIaDhAuJjAqAhoKES4mMSoGGgoRLiYxKiYaChEuJjEqJhoKES4mMSomGgoRLiYxKiYaChEuJjMqJjoKES4mMyokOgoRLiYzKiQqChEuJjMqJCoKES4mMyokKgoRLiYzKjQqChEuJjMqNCYKES4mMyo0JgoRLiYyKjQmA=="
-            }
-          },
           "audio": {
             "fade_out": 0.08
+          }
+        },
+        {
+          "src": "S02E36",
+          "start": 1224.849,
+          "end": 1266.054,
+          "desc": "71C · The Monkey King. A face that isn't his",
+          "audio": {
+            "fade_out": 0.08,
+            "fade_in": 0.012
           }
         },
         {

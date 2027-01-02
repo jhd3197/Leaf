@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s25-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S25 - The Founders - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E25. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S17E01": {
@@ -74,14 +75,20 @@
         {
           "src": "S17E02",
           "start": 91.008,
-          "end": 1265.06,
-          "desc": "363 · Main story"
+          "end": 1241.823,
+          "desc": "363 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E03",
-          "start": 91.008,
+          "start": 96.591,
           "end": 1265.39,
-          "desc": "364 · Main story"
+          "desc": "364 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E04",
@@ -116,14 +123,20 @@
         {
           "src": "S17E07",
           "start": 91.008,
-          "end": 1265.31,
-          "desc": "368 · Main story"
+          "end": 1262.1,
+          "desc": "368 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S17E08",
-          "start": 0,
+          "start": 27.112,
           "end": 52.052,
-          "desc": "369 · Before the opening"
+          "desc": "369 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E08",

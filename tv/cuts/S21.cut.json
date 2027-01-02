@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s21",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S21 - The Reanimated Kage",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E21. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S14E01": {
@@ -115,8 +116,20 @@
         {
           "src": "S14E06",
           "start": 188.98,
+          "end": 1216.471,
+          "desc": "301 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S14E06",
+          "start": 1237.575,
           "end": 1265.39,
-          "desc": "301 · Main story"
+          "desc": "301 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S14E07",

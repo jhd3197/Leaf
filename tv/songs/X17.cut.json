@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x17-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut X17 - Kakashi in the ANBU - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S00E30. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S16E01": {
@@ -98,13 +99,19 @@
           "src": "S16E04",
           "start": 89.756,
           "end": 1264.35,
-          "desc": "352 · Main story"
+          "desc": "352 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S16E05",
-          "start": 89.255,
+          "start": 124.5,
           "end": 1263.43,
-          "desc": "353 · Main story"
+          "desc": "353 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S16E06",

@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s30",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S30 - The First Chakra",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E30. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E30. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S21E08": {
@@ -66,20 +67,38 @@
         {
           "src": "S22E01",
           "start": 0,
+          "end": 103.269,
+          "desc": "459 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S22E01",
+          "start": 179.137,
           "end": 180.055,
-          "desc": "459 · Before the opening"
+          "desc": "459 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E01",
           "start": 269.978,
-          "end": 1264.64,
-          "desc": "459 · Main story"
+          "end": 1264.43,
+          "desc": "459 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E02",
-          "start": 0,
+          "start": 22.396,
           "end": 63.48,
-          "desc": "460 · Before the opening"
+          "desc": "460 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E02",
@@ -114,14 +133,30 @@
         {
           "src": "S22E12",
           "start": 0,
-          "end": 41.041,
-          "desc": "470 · Before the opening"
+          "end": 0.41,
+          "desc": "470 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E12",
-          "start": 130.964,
+          "start": 253.704,
+          "end": 271.597,
+          "desc": "470 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S22E12",
+          "start": 343.044,
           "end": 1260.09,
-          "desc": "470 · Main story"
+          "desc": "470 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E13",
@@ -133,37 +168,57 @@
           "src": "S22E13",
           "start": 156.99,
           "end": 1267.81,
-          "desc": "471 · Main story"
-        },
-        {
-          "src": "S22E14",
-          "start": 0,
-          "end": 55.055,
-          "desc": "472 · Before the opening"
+          "desc": "471 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E14",
           "start": 144.978,
           "end": 1264.26,
-          "desc": "472 · Main story"
+          "desc": "472 · Main story",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E15",
-          "start": 0,
+          "start": 43.21,
+          "end": 178.261,
+          "desc": "473 · Before the opening",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S22E15",
+          "start": 239.28,
           "end": 255.005,
-          "desc": "473 · Before the opening"
+          "desc": "473 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E15",
           "start": 344.97,
           "end": 1264.51,
-          "desc": "473 · Main story"
+          "desc": "473 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S22E16",
-          "start": 0,
+          "start": 36.953,
           "end": 166.041,
-          "desc": "474 · Before the opening"
+          "desc": "474 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S22E16",

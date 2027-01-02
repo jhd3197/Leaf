@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n05-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N05 - The Preliminary Fights - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S01E05. The original scene edit, adapted for the TV edition. Check changed joins before building.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S02E03": {
@@ -107,35 +108,20 @@
         {
           "src": "S02E03",
           "start": 336.876,
-          "end": 1264.803,
+          "end": 1246.954,
           "desc": "38C · The teachers talk about the mark. The first two names",
           "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:NFpHU2hErKWassWdUuVUyTqtgzqSciqXSyu1THJFNWrUquJZQq2UxqrcTGVnlY0durVslkJhUyKrrGemRWJIrs25nMtp6Sth3OHTWYzDSdmSshuZsqVYZ1M1MzKTyx1pnksydrxdFsOpW8mFmzMus8y5GjTXWbK2xySZMSUrIlp2zaZtmKpiSSamRsdHDKlLpYtJFxNp0JVKxdWAurKjOyXqVVZSV4Yy0nbtVSbItbVWnLStarN4jTsqxa1ZUBSVO7Kn9uliKrqsqVC06Q5aM/FVRDo1tTtMUSsy/KWzUmnTMytRka5hVa7Zs2sziZ1OFvZUxVTxqNCqpyctqNbrSVnpgcrNuXWy2VLQu0OaTJOmrpqMLbI1tSmxVGLq0WmqKaLatp00VKtadm2sVS6fKJtJtShJU6Vw6ZqU2VDXMymip3dnzULcpho6tWJvyON0zMlXlO2XWM6j2t9StK7ZlqT1UJSSVi1ViaZtC216qHVIubox7spReUaSlNrA",
-              "v": "v1:ByI7OxspIVAHZy00FBBRQQdHLTQ0NFVJA00tNDQ0dVADTS00NDR1UANNLTQ0NHVQA00tNDQ0dVADSS00NDR1UANJLTQ0NHVQA0ktNDQ0dVADSS00NDR1UANNLTQ0NHVQA00tNDQ0dVADSS00NDR1UANJLTQ0NHVQAg0NNDQ0NQBMbPLW0tLTc0xs8tbS0tNzTGzy1tLS03NMbPLW0tLTc0xs8tbW0tNzTGzy1tbW03NsbPLW1tbTc2xs8tbW1tNzbGzy1tbW03NsbPLW1tbTc2xs8tbW1tNzbGzy1tbW03NsbPLW1tbTc2xs8tbW1tNzwcLIzMnJycHBwsjMycnJwQ=="
-            },
-            "end": {
-              "a": "a1:QbKKSrGlNR0ZN0ptMZcunStDMHKWb6syRiqqfWZsZVpWTNZSG8lrlKTTPLdDW5Z7ZSh2UbbPWtZXZwpJJnWsRpLklVH1WWosU82abapmOrpfTYyyVmsqJcWY4thJLvVVWxqt1kki0s4qszKmSHVKbTbKZZa1R1XSiR3anmXNq3OsxdkgpxVpKXLLbJ5KvVMSW1O+8qUhjS70mpc0ZW1lVupUrM6rpV1KNqVWO1RtSqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAuVvzljhSlG1icxq4MWY+u7xKRrYpVortXTSqluVkVpS9yt4ra1SRqFTlStYsydKRrZy65s1Wi5XV2q0uXWqkw6sy6pVLVoxFPTFRrFWqQItbeiuLE1atcpLUtVJjdaytSmnWXKqkxXZpVU1Kdo3FSmi1aYqVlSrbXTO6NWqzqYtUkadTFaFrVqHgw7Nq0ZFqWqVxSrSlSvOzRFt6bnStTlS8Rp6aoLWsZOUtksmIyWA",
-              "v": "v1:8rq2tjooYuXyura2Oihi5fK6trY6KGLl8rq2tjooYuXyura2Oihi5fK6trY6KGLl8rq2tjooYuXyura2Oihi5fK6trY6KGLl8rq2tjooYuXyura2Oihi5fK6trY6KGKl8rq2tjooYqVyKqayOCgg5TIKBjIICCAgAAAAAAAAAAAAABgYGBgYGBgYGBgYGBgYGBgYGCg4GBgYGBhIaDgYGBgYGEhoOBgYGBgYSGg4GBgYGBhIaDgYGBgYGAhoOBgYGBgYCGgYGBgYGBgYaEgYGBgYGBhgSBgYGBgYGGBIGBgYGBgYYEgYGBgYOBhgSBgYGBg4GGBIGBgYGDgYcEgYGA=="
-            }
+          "audio": {
+            "fade_out": 0.012
           }
         },
         {
           "src": "S02E04",
-          "start": 224.347,
+          "start": 230.73,
           "end": 774.438,
           "desc": "39A · Sasuke without his eyes",
-          "xfade_ms": 250,
-          "anchors": {
-            "start": {
-              "a": "a1:a/gmmbVV8wyZoUUPU7tMozLBlUrK6bF25nS/Iq3Vmh45y1GBM2MqKZeHO1LgfzNk9nOiItj0TuxFkusVojTWRoNOGayUjwzKG6Uiz5xTVsHLkr/thYcln6xcc5dMC+GlKqCWj7Zw71q9j4WyGNS0HGaRoWGkkJulK6hzKxp9KZywbNjWHmObYBvnP0yNK180kMdVe6tNDoaTuaurarFbS0FlvCmZZqV4ooLDa2VZZq6MSWlSNlYqm3R06kjeTXSg1buqdpCNWoi5tSseWrKqWhk15bKfU0mUVpa3a2ylWrJUTS0prNBWapTIIqbKhZRK5oaMfuVo1EjulltWXt5rGOZqVcycZuoO6xTHBqyrqHxWLlvJ9KNZdE+st9dQWq0qmmaWLS0yrpQrVaoltVqqpl1MazecaqiVNdXJUytxzpbOc2zaSqVyWdWMpjjNmtkuZMqVU0VV6po1lmzVrqV64eeWWq0pmmz28vZSVtUnOaN3FmYmlqanKysiJcdA",
-              "v": "v1:crrUsiooIaFyutSyKighoXK61LIqKCGhcrrUsiooIaFyutSyKighoXK61LIqKCGhcrrUsiooI6FyutSyKighoXK61LIqKCGhcrrUsiooIaFyutSyKighoXK61LIqKCGhcrrUsiooIaFyutSyKighoXK61LIqKCGhcrrUsiooIaEAAAAAAAAAAAAAAAAAAAAAWphoigKTBw/amEiOFpcPj9rYyJ4SHw+PmljKlpMPD4+YSI4Wkw8PD5zInhaXDw8PWMiWkh8PDw5YjhaTDw8PD0iOFpMPDw8PyJYWlw8PDw/IFpIfDw8OT44Wkw8PDw9NnhaTDw8PD00WlhcPDw8PTQ=="
-            },
-            "end": {
-              "a": "a1:rUZ2ecjJlMsqpbwstZSe0ozSsbkvSSlYlKXEVLkpytapVzaVpcwT3Kcs2jM3WKSVsq1Jxa8jKpt1KiTFrStTc1YTY0bEzSsSthatkjVk5UtHJevOg7dq726i7tTY1WZiRerXVkSojKrM9XtZtbJqXe1KzKobkqSq2phalNVJkZVtitWbPIzkyp2rz01rokXaWNXJcKdbVjJj1pIiTFl3Eie1Mq11bky5ukdladUS7sbMGTZkLbpidkTkqkhmicm+3SVOrRRWZdjdDNkqgSg4M2uC3bsyVPkpJ3DJ1KeTcqjZHjppXLV4cSo525czWjYmPjJXkr46dqmHbrWXLLbbGi9Ru0et6ueEklvVpxLlatpu5ODE3eDZ0x0wRn5NTEi8mHLa1tLE0dalzI6clQ+TPTuVaKzwZKrBsyorVcRLNvLtqZtGZWnNfc1w0dmTluKSqyZqQbmasKU1tzsjNnMa59VWsSMrUhoyhGSqpClzQrOjHeZFYS1vmPE4m8ZA",
-              "v": "v1:CQUTNfXHxcMJBRMx1cfHwwkFEzX1x8XDCQUTNeXHxcMgoORgYGAxNCCg5GBgYDE0IKDkYGBgMTSgoGRgYGAxNKCgZGBgYDE0oOBkYHBgMTSg4GRgcGAxNLDgZHBwYDE0sOBkcHBgMTSw4HRwcCAxNLDwdHAwMDkUsPB0cDAwORRkZmZmLh9efGRmZmYuH158ZGZmZi4fXnxkZmZmLh9efGRmZmYuH158ZGZmZi4fXnxkZmZmLh9efGRmZmYuH158ZGZmZi4fXnxkZmZmLh9efGRmZmYuH158ZGZmZi4fXnxkZmZmLh9efGRmZmYuH158ZGZmZi4fXnxkZmZmLh9efA=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

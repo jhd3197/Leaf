@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s22",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S22 - The Masked Man",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E22. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E22. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S15E01": {
@@ -72,14 +73,20 @@
         {
           "src": "S15E04",
           "start": 180.595,
-          "end": 1264.77,
-          "desc": "324 · After the clash"
+          "end": 1249.575,
+          "desc": "324 · After the clash",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S15E05",
-          "start": 0,
+          "start": 86.782,
           "end": 346.012,
-          "desc": "325 · Before the opening"
+          "desc": "325 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S15E05",
@@ -96,14 +103,30 @@
         {
           "src": "S15E06",
           "start": 207.04,
-          "end": 1264.55,
-          "desc": "326 · Main story"
+          "end": 1254.155,
+          "desc": "326 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S15E07",
-          "start": 0,
+          "start": 18.926,
+          "end": 55.046,
+          "desc": "327 · Before the opening",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S15E07",
+          "start": 106.764,
           "end": 159.034,
-          "desc": "327 · Before the opening"
+          "desc": "327 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S15E07",
@@ -132,8 +155,20 @@
         {
           "src": "S15E10",
           "start": 224.015,
+          "end": 629.773,
+          "desc": "330 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S15E10",
+          "start": 667.723,
           "end": 1265.31,
-          "desc": "330 · Main story"
+          "desc": "330 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         }
       ]
     }

@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-n11-songs",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut N11 - A Promise to Keep - With songs",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S01E11. The original scene edit, adapted for the TV edition. Check changed joins before building.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S03E24": {
@@ -169,33 +170,29 @@
         {
           "src": "S03E28",
           "start": 90.262,
-          "end": 1262.475,
+          "end": 119.546,
           "desc": "111A · A pill to force the curse mark to change. The four carry their charge under a barrier and run into two more ninja",
-          "anchors": {
-            "start": {
-              "a": "a1:rJm1iozStW2WSUmoUpvO1FrNtto4fqFL7nS8UtWWrFhp5VZOfKlKqUxdW6pipriSVJVSULVa5mSulK2tGqih1Wa1VYsBzVkKtmp2stR100paVTpnXHaqU0rUlbaedVo1Z7qErWtl0yqWp0qhzWlCVVM06WhrTe7Y1OjKTBiXEMpU0S4zVOta1KVxXsrHayybXK72iqSJ1u9NrVo1ldUblZdux1JSjtXKlLTViqEttKaPlzGqrdcmY0UAAAAAAAAAAAAAiesmalG6dM6yNdhjZ3aqVszFMwo9U2pk1zScqTSXKyKsrdMpKSud0ltZ1SmY21VFTZlruajOlpELJopyZSJMFTU/8USUZ0lmD03VIi0pnMoTpnKqazTzyabVsWY1VrNNudtjmpG72qsfbdWbIaTajDcTQuSL02Vtm4c1Isxc1uiqZZFrYlLKpIRVZjg6UndRsyOrWZUVtrIrOVNxDOzmxao2W1q2SkxUlmH2ndaiwpaqqbJnNdStVTSA",
-              "v": "v1:AGBgcGBgcGAAYGBgYHBwIABgYGhgcHAgAGBoaGBwMCAAYGhoYHAwIIhoaGhgcCAYiGhoaGAwIBgIaGBoYDAgGBgYWBiYGBgYoMjY8EQIGADI0NDwRAgYAODQ0PBECBgA4NDQ8EQIGADg0NDwRAgYAODQ0PBECBgA4NDQ8EQIGAC2pozImsvOTpcWbA1oYW1OZmtLqryszEJmTG5qbnrPyzo0rY2YT93J0kZqCixtaI6EyODyskfd3g5uaiocEZKSNsasippbTcoStWxMWOhpLePErYk7PiyEG5VOTR3YWOThwayKaUgVnTNiagos7UjOptmtljN5z5Zn9u5KZKxsyg=="
-            },
-            "end": {
-              "a": "a1:21bOGuljIzZk0vLUxtbeJDsjKn49rElWqS0xNmKTGMaU1Slam11JmpVNrqlH1bKK0YyY00XK0bWVVL2pmjapcnNV6m1o0bVCaVYkrLNKUytplZazQskayqKzS7mPHbSlGl1FatEc8olaTlFKsVqpqi1S1mJRpDc1SWKptkrsPW1qinJdkrJVbON8TNKZzXQ2q2TqO6zlqu5VSVFF3DWVKmUcuipSqY7lOXdlldpiodfTNQsuzaqWc9mhciJboohsrNdFklpbrMyGraZJrdTKL41ZUbRzW66tSicmuyknGkXYyi2lDVmxW1apGTLI3VBWy8r1c6nSlc6rlqpm2RtcxIqlaWVNN1qYjMrc7E1ZlLXSwKuOlCrrSuWsPPcl21qzblJWpVdWZK2cd8y282qjkuHV00poy7NqQpW3d1WW1ijZFEq50ypiVTFm2seW3qlFkzETdKK2tqRK6VkuszSTqaVu3Wo7bNUwrdbZqKlbLFGwarNcs1lUv0bHslUA",
-              "v": "v1:gAAABBQQAADAgAAAFBQAAMAAAAQUFAAAgAAABBQQAADggAAAFBQAAMAAAAAUFAAAwAAABBQUAADAAAAAFBQAAMAAAAAUFAAAwAAAABQUAACAAAAAFBAAAIAAAAAEEAAAgAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4OAgICAgICOCYmKjISFhI8NAQKDjYgIB4sJCYYPCgyGhw8OBg4MCI4HBwMLDgoEigYPDwcOigSHCgoLCw4MCIMGDw8PCgyIgoYGDgwOjISChgYODA6GgYCGBg4MDI6EgoYGDgwMjISAhIYGDI6GgICAgoKEgICAgwGAggcFCQGA=="
-            }
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S03E28",
+          "start": 125.072,
+          "end": 1254.014,
+          "desc": "111A · A pill to force the curse mark to change. The four carry their charge under a barrier and run into two more ninja",
+          "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
           }
         },
         {
           "src": "S03E29",
-          "start": 149.821,
+          "start": 153.205,
           "end": 287.25,
           "desc": "112B · A trap in the path of the pursuit squad",
-          "anchors": {
-            "start": {
-              "a": "a1:I1ylytJLVHbG21KymZS02ZM1aWyVFkrs3YqRNtsqWyZELGr0qO1dNbNWuq5RZqV66WsmiSta9GUjVrLpzsvX1xLxU6UaraTEqiPiaqFLM2thSzJWdmTSVtY6WreWpha1aSjHJJOVu52dKtqTZUsUlQVqmi2pK66qiSnDVVNSW01lxtpbmZuZdJNpuSa1pLOQ2NyZWXEjatM0ZNakmmbJNtWmbFYpaVtcy2TAsUq2SsJqlHZksxkrvV1mcyU6q6ZKTrubjmydlQO0RG1TSY7cjKXVKMocbuxlpOuby5BZTp6mOV6BswCxqZWtU2qddKs1W1i9iOp3pk2FrrZpKdhVq0/SySdEOcuWZZKSVb29JXqmoWnbJU2pmytb3PuaFmVJIma93ZZRRO2qMUZlSVu0q0CpZTlDUzZVKlMNSqqyurpqy2eqjtVVJ1SdMupd1UtOqxqWk1pMuwyixNmmVzKdxUWqdfSZFmXJmqqIlZqrq2tr1FUTZsKU1VrRU6MA",
-              "v": "v1:bLy4cHgcjJKTkdHYeFBmTJOT0flxUFYckZPR2XhQVgyRkdF5eFBWDJOysfFxUVZctjRqaHj5YTJ2tGhoeXlgc7Y0aGh5+eHytrRqaHj4YDNJjbmzuWlp/VmZubG5eWnZSY2Zs7lpaf1Zmbmx+flp2cntOTs5KSk92Zk5+bn5adkAAAAAAAAAAICAgICAAIDAwICAgICAgMDAgICAgIDAwOCAgICAgICAwICAgICAwMDggICAgICAwMCAgICAgMDAwICAgICAgMDAgICAgIDA4ICAgICAgIDA4ICAgICAwMCAgICAgIDA4MCAgICAgMDAMHpyYhoSAw8wenJCWhIDDw=="
-            },
-            "end": {
-              "a": "a1:WoVTNqWuKdTNUizpqdt5NHlFqpFMWZ6ROK0TquHo0rtlIpHPJUSLqbJ2mzSbZSRqcboy1pSVlxxtSHUlrY65yqqKMs6VWSrUsKRmlZrqJNvmldVaZSqUmsicdIrKkkVRidjVaq3itXpKMZNsqlTS7eo0jTGybaas5Uw1q4iTK2jTKKpNITafFWpUvVlSsmmtqukVkcy0ty5bTVZdyZzM6SXU1Kik6M0LnkmUzqxdbpjItabdKbZEmpMbjaRlU7Ny/iUmZMmrIjVysTZpSnlTdLosl1q0Sj86dimqc0DHplUDlsVdVSLcsTqoUfQ5ORhWzDJW2t3rwzkU7O8eJKao3CorvE5UjWdlLoNWSsXFjQjAyWUyZlTIgsXMvZXHBja03Wqs7YmbquqcBVuV67lq01zKhCbXPVlSVKZekeSopxq7IZdWZRHlUUGTM12mhg75LnQYMyeKZ/GOR1RjHTVhVrO5SvOkoOGaQrVp85DKjdxpkmdyeFGZbZkmsRJA",
-              "v": "v1:8vKCpre3p5/k4EgNrc9ePpGEhI1cnL3zIwsZCiYmNvdHFzcpyUvEQ55OT1Ozl0tNHBgMBC4OlpIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADmDgcDA5MP32SOBgcHlw/aZI4GBgeXT9pszgYGB5dP2mzOhgYHl0/abM6GBgeXT9psxNIS0pNP2mzE0hLSk0/abMTSEtKTT9psxNIS0pNP2mzE0hLSk0/abMTSEtKTT9psxNIS0pNP2mzE0hLSk0/abMTSEtKTT9psxNIS0pNP2mzE0hLSk0/abMTSEtKTT9psxNIS0pNP2mzE0hLSk0/abMTSEtKTT9psxNIS0pNP2g=="
-            }
+          "audio": {
+            "fade_in": 0.012
           }
         },
         {

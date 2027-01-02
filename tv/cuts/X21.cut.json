@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x21",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut X21 - The Demon Desert",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E34. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E34. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S18E11": {
@@ -99,14 +100,20 @@
         {
           "src": "S18E15",
           "start": 90.465,
-          "end": 1264.3,
-          "desc": "408 · Main story"
+          "end": 1244.113,
+          "desc": "408 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S18E16",
           "start": 90.507,
           "end": 1263.97,
-          "desc": "409 · Main story"
+          "desc": "409 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S18E17",

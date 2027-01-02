@@ -27,7 +27,9 @@ Follow the [FansCut agent guide](https://github.com/jhd3197/FansCut/blob/main/AG
 
 ## Update an existing TV edition
 
-The [34 revised recipes](README.md#tv-update) use `0.1.1-draft`. The other 54 remain on `0.1.0-draft`. Check the version of the individual recipe before rebuilding. The [replay edit](tv/edits.md#replay-edit) records 62 changes with separate timestamps for each song choice. S06 and S13 intentionally advance picture without moving the audio cut. Review visible and audible transitions separately.
+The [latest update](README.md#tv-update) gives 43 films version `0.1.2-draft`. Another 8 still use `0.1.1-draft` and 37 use `0.1.0-draft`. Compare the requested film and song choice with the viewer's recipe before importing a new copy. The [replay edit](tv/edits.md#replay-edit) lists 88 new joins and the previous 62 at current recipe times. S06 and S13 intentionally advance picture without moving the audio cut.
+
+FansCut 0.1.25 can check each finished film for repeated picture, sound and subtitle phrases before requesting a Plex update. Inspect both timestamps, including the dialogue after a match. Keep deliberate callbacks and any new response. Review picture and audio separately.
 
 ## Changing the cut
 

@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s04",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S04 - Tenchi Bridge",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E04. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S02E01": {
@@ -82,14 +83,20 @@
         {
           "src": "S02E02",
           "start": 294.027,
-          "end": 1206.47,
-          "desc": "34 · Main story"
+          "end": 1196.927,
+          "desc": "34 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S02E03",
-          "start": 0,
+          "start": 52.152,
           "end": 243.977,
-          "desc": "35 · Before the opening"
+          "desc": "35 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S02E03",
@@ -118,14 +125,20 @@
         {
           "src": "S02E05",
           "start": 240.04,
-          "end": 1206.47,
-          "desc": "37 · Main story"
+          "end": 1199.273,
+          "desc": "37 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S02E06",
-          "start": 0,
+          "start": 22.9,
           "end": 200.0,
-          "desc": "38 · Before the opening"
+          "desc": "38 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S02E06",
@@ -181,17 +194,21 @@
         {
           "src": "S02E10",
           "start": 145.98,
-          "end": 1206.07,
+          "end": 1204.281,
           "desc": "42 · Main story",
           "audio": {
-            "fade_in": 0.012
+            "fade_in": 0.012,
+            "fade_out": 0.012
           }
         },
         {
           "src": "S02E11",
-          "start": 0,
+          "start": 65.701,
           "end": 265.999,
-          "desc": "43 · Before the opening"
+          "desc": "43 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S02E11",

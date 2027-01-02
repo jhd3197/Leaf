@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s15",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S15 - The Weight of a Choice",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E15. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S10E10": {
@@ -97,26 +98,36 @@
           "end": 1267.06,
           "desc": "208 · Main story",
           "audio": {
+            "fade_in": 0.012,
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S10E13",
+          "start": 43.789,
+          "end": 172.047,
+          "desc": "209 · Before the opening",
+          "audio": {
             "fade_in": 0.012
           }
         },
         {
           "src": "S10E13",
-          "start": 0,
-          "end": 172.047,
-          "desc": "209 · Before the opening"
-        },
-        {
-          "src": "S10E13",
           "start": 262.012,
-          "end": 1206.41,
-          "desc": "209 · Main story"
+          "end": 1198.736,
+          "desc": "209 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S10E14",
-          "start": 0,
+          "start": 40.833,
           "end": 48.882,
-          "desc": "210 · Before the opening"
+          "desc": "210 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S10E14",
@@ -158,13 +169,19 @@
           "src": "S10E18",
           "start": 528.862,
           "end": 1267.6,
-          "desc": "214 · Main story"
+          "desc": "214 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S10E19",
-          "start": 0,
+          "start": 132.934,
           "end": 186.853,
-          "desc": "215 · Before the opening"
+          "desc": "215 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S10E19",
@@ -175,8 +192,20 @@
         {
           "src": "S10E20",
           "start": 90.048,
+          "end": 109.16,
+          "desc": "216 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S10E20",
+          "start": 119.003,
           "end": 1266.85,
-          "desc": "216 · Main story"
+          "desc": "216 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         }
       ]
     }

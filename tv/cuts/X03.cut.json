@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-x03",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut X03 - The Crystal Labyrinth",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S00E16. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S00E16. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S05E02": {
@@ -124,19 +125,19 @@
           "src": "S05E07",
           "start": 196.997,
           "end": 1205.0,
-          "desc": "95 · Main story"
-        },
-        {
-          "src": "S05E08",
-          "start": 0,
-          "end": 95.028,
-          "desc": "96 · Before the opening"
+          "desc": "95 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S05E08",
           "start": 184.985,
           "end": 1206.0,
-          "desc": "96 · Main story"
+          "desc": "96 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S05E09",

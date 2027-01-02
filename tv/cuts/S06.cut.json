@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s06",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S06 - The Two Kings",
   "series": {
@@ -17,7 +17,8 @@
   },
   "notes": [
     "TV edition draft. S02E06. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
-    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition."
+    "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S04E01": {
@@ -164,14 +165,20 @@
         {
           "src": "S04E09",
           "start": 0,
-          "end": 112.045,
-          "desc": "80 · Before the opening"
+          "end": 67.327,
+          "desc": "80 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S04E09",
-          "start": 202.002,
+          "start": 203.53,
           "end": 1266.93,
-          "desc": "80 · Main story"
+          "desc": "80 · Main story",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S04E10",

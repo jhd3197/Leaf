@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s26-songs",
-  "version": "0.1.1-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S26 - Team Seven - With songs",
   "series": {
@@ -18,7 +18,8 @@
   "notes": [
     "TV edition draft. S02E26. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
     "Replay edit. See tv/edits.md for the changed joins. Compare the sound and picture with your edition.",
-    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins."
+    "With songs. One opening and one closing from your own episodes. Check the credit timings against your edition. Use the With songs column in tv/edits.md for revised joins.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S17E10": {
@@ -71,25 +72,21 @@
         {
           "src": "S17E11",
           "start": 125.961,
-          "end": 1263.68,
+          "end": 1257.05,
           "desc": "372 · Main story",
           "audio": {
-            "fade_in": 0.012
+            "fade_in": 0.012,
+            "fade_out": 0.012
           }
         },
         {
           "src": "S17E12",
-          "start": 0,
-          "end": 66.107,
-          "desc": "373 · Before the opening"
-        },
-        {
-          "src": "S17E12",
-          "start": 156.281,
+          "start": 216.636,
           "end": 1264.35,
           "desc": "373 · Main story",
           "audio": {
-            "fade_out": 0.012
+            "fade_out": 0.012,
+            "fade_in": 0.012
           }
         },
         {
@@ -104,8 +101,20 @@
         {
           "src": "S17E14",
           "start": 0,
+          "end": 0.708,
+          "desc": "375 · Before the opening",
+          "audio": {
+            "fade_out": 0.012
+          }
+        },
+        {
+          "src": "S17E14",
+          "start": 85.751,
           "end": 120.078,
-          "desc": "375 · Before the opening"
+          "desc": "375 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S17E14",

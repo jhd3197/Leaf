@@ -2,7 +2,7 @@
   "schema": 2,
   "kind": "timeline",
   "id": "leaf-tv-s24",
-  "version": "0.1.0-draft",
+  "version": "0.1.2-draft",
   "type": "movie",
   "title": "Leaf Cut S24 - Behind the Mask",
   "series": {
@@ -16,7 +16,8 @@
     "license": "CC-BY-4.0"
   },
   "notes": [
-    "TV edition draft. S02E24. Chapter-based cut. Check timings against your release. Internal recaps may remain."
+    "TV edition draft. S02E24. Chapter-based cut. Check timings against your release. Internal recaps may remain.",
+    "Whole-film replay review. See tv/edits.md for the revised timings. Check the picture and English audio with your source edition."
   ],
   "sources": {
     "S15E21": {
@@ -63,14 +64,20 @@
         {
           "src": "S15E22",
           "start": 218.552,
-          "end": 1264.6,
-          "desc": "342 · Main story"
+          "end": 1253.042,
+          "desc": "342 · Main story",
+          "audio": {
+            "fade_out": 0.012
+          }
         },
         {
           "src": "S15E23",
-          "start": 0,
+          "start": 4.708,
           "end": 273.023,
-          "desc": "343 · Before the opening"
+          "desc": "343 · Before the opening",
+          "audio": {
+            "fade_in": 0.012
+          }
         },
         {
           "src": "S15E23",
